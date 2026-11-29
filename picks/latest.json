@@ -1,43 +1,43 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-29",
   "artwork": {
-    "wikidata": "Q60497141",
-    "title": "Senecio (Klee)",
-    "interest": "surrealism"
+    "wikidata": "Q4924680",
+    "title": "Blam (Lichtenstein)",
+    "interest": "popart"
   },
   "wikis": {
     "wikipedia": [
       {
-        "url": "https://en.wikipedia.org/wiki/Intersection_number_(graph_theory)",
-        "title": "Intersection number (graph theory)",
+        "url": "https://en.wikipedia.org/wiki/De_quinque_corporibus_regularibus",
+        "title": "De quinque corporibus regularibus",
         "topic": "math"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Liverwort",
-        "title": "Liverwort",
-        "topic": "sci"
+        "url": "https://en.wikipedia.org/wiki/Summer_Days_(Georgia_O'Keeffe)",
+        "title": "Summer Days (Georgia O'Keeffe)",
+        "topic": "arthist"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Daniel_Vangarde",
-        "title": "Daniel Vangarde",
-        "topic": "arts"
+        "url": "https://en.wikipedia.org/wiki/Crested_auklet",
+        "title": "Crested auklet",
+        "topic": "sci"
       }
     ],
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/Samuel+compactification",
-      "title": "Samuel compactification"
+      "url": "https://ncatlab.org/nlab/show/coboundary",
+      "title": "coboundary"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/tarski/",
-      "title": "Tarski, Alfred"
+      "url": "https://plato.stanford.edu/entries/nonexistent-objects/",
+      "title": "nonexistent objects"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Subtle",
-      "title": "Subtle"
+      "url": "https://neugierde.github.io/cantors-attic/Remarkable",
+      "title": "Remarkable"
     },
     "oeis": {
-      "url": "https://oeis.org/A342246",
-      "title": "Numbers k such that k-1, k and k+1 are all composite with four, five and six (not necessarily distinct) prime factors respectively."
+      "url": "https://oeis.org/A000078",
+      "title": "Tetranacci numbers"
     }
   }
 }

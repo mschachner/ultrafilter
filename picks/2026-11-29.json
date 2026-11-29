@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-29",
+  "artwork": {
+    "wikidata": "Q4924680",
+    "title": "Blam (Lichtenstein)",
+    "interest": "popart"
+  },
+  "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/De_quinque_corporibus_regularibus",
+        "title": "De quinque corporibus regularibus",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Summer_Days_(Georgia_O'Keeffe)",
+        "title": "Summer Days (Georgia O'Keeffe)",
+        "topic": "arthist"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Crested_auklet",
+        "title": "Crested auklet",
+        "topic": "sci"
+      }
+    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/coboundary",
+      "title": "coboundary"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/nonexistent-objects/",
+      "title": "nonexistent objects"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Remarkable",
+      "title": "Remarkable"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A000078",
+      "title": "Tetranacci numbers"
+    }
+  }
+}
