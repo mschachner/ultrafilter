@@ -1,51 +1,51 @@
 {
-  "date": "2026-11-27",
-  "title": "Three albums for 27 November",
+  "date": "2026-11-29",
+  "title": "Three albums for 29 November",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Horace Silver",
-      "album": "Song for My Father",
-      "year": 1965,
+      "artist": "Hailu Mergia & the Walias Band",
+      "album": "Tche Belew",
+      "year": 1977,
       "genres": [
-        "hard bop",
-        "latin jazz"
+        "Ethio-jazz",
+        "instrumental funk"
       ],
-      "spotify_url": "https://open.spotify.com/album/4LEnATSqKeANOJ0mLUAuCE",
+      "spotify_url": "https://open.spotify.com/album/67ZrxrYM4ZErIrGYpA13Q0",
       "link_is_search": false,
-      "blurb": "Pianist Horace Silver was one of hard bop's chief architects, and this Blue Note set is his signature statement, recorded with two editions of his quintet between 1963 and 1964. The title track's bossa-tinged vamp — written after a trip to Brazil and dedicated to his Cape Verdean father — became his best-known composition, and its opening bass figure was later echoed almost note-for-note in the intro of Steely Dan's \"Rikki Don't Lose That Number.\"",
-      "reception": "AllMusic's Steve Huey awarded it five stars and called it \"one of Blue Note's greatest mainstream hard bop dates.\""
+      "blurb": "Hailu Mergia is an Ethiopian keyboardist and accordionist whose group, the Walias Band, spent the 1970s as the nightly house band at the Hilton in Addis Ababa, playing soul and Western dance music for the late crowd. Tche Belew, their 1977 all-instrumental LP, runs American funk and soul-jazz through Amharic melody and modal horn lines, and includes their best-known number, \"Musicawi Silt.\" Mergia later emigrated to Washington, D.C., where for years he drove a cab and practiced on a portable keyboard between fares.",
+      "reception": "Little heard outside Ethiopia for decades, the album got its first release abroad when Awesome Tapes From Africa reissued it worldwide in 2014, drawing reviews in outlets including All About Jazz and Songlines and helping relaunch Mergia's international touring career."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Ichiko Aoba",
-      "album": "Windswept Adan",
-      "year": 2020,
+      "artist": "Stevie Wonder",
+      "album": "Songs in the Key of Life",
+      "year": 1976,
       "genres": [
-        "ambient folk",
-        "chamber folk"
+        "soul",
+        "funk"
       ],
-      "spotify_url": "https://open.spotify.com/album/0LxeUCxtPfUtnHTKbW52MB",
+      "spotify_url": "https://open.spotify.com/album/6YUCc2RiXcEKS9ibuZxjt0",
       "link_is_search": false,
-      "blurb": "Ichiko Aoba is a Kyoto-born singer, guitarist and composer who spent a decade making sparse classical-guitar-and-voice records before this seventh album, the first released on her own hermine label and her international breakthrough. Conceived as the soundtrack to an imaginary film, it follows a girl sent away to a fictional island of adan trees, wrapping Aoba's fingerpicking and whispered vocals in strings, flute and field recordings arranged with composer Taro Umebayashi.",
-      "reception": "Pitchfork scored the album 8.0, and it holds a Metacritic rating of 82 out of 100 from reviews including Mojo and The Guardian."
+      "blurb": "The capstone of Wonder's run of 1970s classics, arriving after Talking Book, Innervisions and Fulfillingness' First Finale following two years of marathon sessions. It is a 21-track double album (originally packaged with a bonus EP) that moves through jazz, funk, gospel and orchestral pop, carrying \"Sir Duke,\" \"I Wish,\" \"Isn't She Lovely,\" \"As\" and \"Pastime Paradise\" in a single sprawling statement.",
+      "reception": "It debuted at number one on the Billboard 200 — the first album by an American artist to do so — spent thirteen weeks at the top, won Album of the Year at the 1977 Grammy Awards, and is certified Diamond by the RIAA."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "The Internet",
-      "album": "Ego Death",
-      "year": 2015,
+      "artist": "Lamp",
+      "album": "For Lovers",
+      "year": 2004,
       "genres": [
-        "neo-soul",
-        "alternative r&b"
+        "Japanese indie pop",
+        "bossa nova"
       ],
-      "spotify_url": "https://open.spotify.com/album/69g3CtOVg98TPOwqmI2K7Q",
+      "spotify_url": "https://open.spotify.com/album/0gwS2D9sukMLXNvleEnYr2",
       "link_is_search": false,
-      "blurb": "The Internet grew out of the Odd Future collective, led by vocalist Syd and producer Matt Martians, with a teenage Steve Lacy joining the lineup in time for this, their third album. Ego Death is where the group tightened from loose bedroom funk into a sleek live-band neo-soul unit, with guest turns from Janelle Monáe and Tyler, the Creator, and it launched the members' parallel solo careers.",
-      "reception": "It earned the band their first Grammy nomination, for Best Urban Contemporary Album at the 2016 awards, and debuted at number 89 on the Billboard 200."
+      "blurb": "Lamp are a Tokyo trio — Taiyo Someya, Yusuke Nagai and Kaori Sakakibara — formed in their college years, who have quietly self-produced a steady run of albums blending bossa nova, city pop and soft-rock harmony. For Lovers (恋人へ), their second record after the 2003 debut Soyokaze Apartment Room 201, set the template they still work from: hushed boy–girl vocals, nylon-string guitar and dense jazz chords floating over Brazilian rhythms.",
+      "reception": "Long a word-of-mouth favorite, the band broke internationally when their song \"Yume Utsutsu\" went viral on TikTok in 2021, and by late 2023 Lamp had passed 2.3 million monthly Spotify listeners, with the songs from For Lovers among those most popular with overseas audiences."
     }
   ]
 }

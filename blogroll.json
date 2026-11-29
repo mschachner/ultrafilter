@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-27T10:12:53.121Z",
+ "updated": "2026-11-29T10:11:48.599Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -913,6 +913,19 @@
    "added": "2026-11-27",
    "addedBy": "task",
    "note": "Asaf Karagila, set theorist, blogging on set theory, choice and the maths world - squarely matching the Cantor's Attic and set-theory likes"
+  },
+  {
+   "name": "Aquarium Drunkard",
+   "author": "Justin Gage et al.",
+   "site": "https://aquariumdrunkard.com",
+   "feed": "https://aquariumdrunkard.com/feed/",
+   "topics": [
+    "arts"
+   ],
+   "status": "active",
+   "added": "2026-11-29",
+   "addedBy": "task",
+   "note": "Long-running small-team music blog of psych, soul, jazz and reissue deep dives - squarely in the daily-album lane beside the liked soul and funk listening"
   }
  ]
 }
