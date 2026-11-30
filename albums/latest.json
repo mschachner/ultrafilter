@@ -1,51 +1,51 @@
 {
-  "date": "2026-11-29",
-  "title": "Three albums for 29 November",
+  "date": "2026-11-30",
+  "title": "Three albums for 30 November",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Hailu Mergia & the Walias Band",
-      "album": "Tche Belew",
-      "year": 1977,
+      "artist": "George Winston",
+      "album": "December",
+      "year": 1982,
       "genres": [
-        "Ethio-jazz",
-        "instrumental funk"
+        "solo piano",
+        "new age"
       ],
-      "spotify_url": "https://open.spotify.com/album/67ZrxrYM4ZErIrGYpA13Q0",
+      "spotify_url": "https://open.spotify.com/album/2qRsw7lFT8n3LKulqhmmDI",
       "link_is_search": false,
-      "blurb": "Hailu Mergia is an Ethiopian keyboardist and accordionist whose group, the Walias Band, spent the 1970s as the nightly house band at the Hilton in Addis Ababa, playing soul and Western dance music for the late crowd. Tche Belew, their 1977 all-instrumental LP, runs American funk and soul-jazz through Amharic melody and modal horn lines, and includes their best-known number, \"Musicawi Silt.\" Mergia later emigrated to Washington, D.C., where for years he drove a cab and practiced on a portable keyboard between fares.",
-      "reception": "Little heard outside Ethiopia for decades, the album got its first release abroad when Awesome Tapes From Africa reissued it worldwide in 2014, drawing reviews in outlets including All About Jazz and Songlines and helping relaunch Mergia's international touring career."
+      "blurb": "George Winston was a Montana-raised pianist and the flagship artist of Windham Hill, the label that defined the acoustic instrumental sound of the early 1980s. December, his fourth album, was recorded in the fall of 1982 and mixes carols (\"Carol of the Bells,\" \"The Holly and the Ivy\"), a set of variations on Pachelbel's Canon, and his own seasonal pieces like \"Thanksgiving\" and \"Peace,\" all played in the spacious, open-pedal style he called rural folk piano. The whole record is unaccompanied solo piano.",
+      "reception": "December became Winston's best-selling album, certified triple platinum by the RIAA, and its success helped carry Windham Hill from a small California label to international distribution."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Stevie Wonder",
-      "album": "Songs in the Key of Life",
-      "year": 1976,
+      "artist": "Emily King",
+      "album": "The Switch",
+      "year": 2015,
       "genres": [
-        "soul",
-        "funk"
+        "R&B",
+        "soul-pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/6YUCc2RiXcEKS9ibuZxjt0",
+      "spotify_url": "https://open.spotify.com/album/04VtAp2SJPVsutli1F3KjY",
       "link_is_search": false,
-      "blurb": "The capstone of Wonder's run of 1970s classics, arriving after Talking Book, Innervisions and Fulfillingness' First Finale following two years of marathon sessions. It is a 21-track double album (originally packaged with a bonus EP) that moves through jazz, funk, gospel and orchestral pop, carrying \"Sir Duke,\" \"I Wish,\" \"Isn't She Lovely,\" \"As\" and \"Pastime Paradise\" in a single sprawling statement.",
-      "reception": "It debuted at number one on the Billboard 200 — the first album by an American artist to do so — spent thirteen weeks at the top, won Album of the Year at the 1977 Grammy Awards, and is certified Diamond by the RIAA."
+      "blurb": "Emily King is a New York singer-songwriter raised by two jazz vocalists on the Lower East Side. Her 2007 major-label debut East Side Story earned a Grammy nomination, after which J Records dropped her and she went independent. The Switch, her second album and the first on her own Making Music Records, took shape over years of sessions with producer and co-writer Jeremy Most, trading the debut's live-band soul for tight, falsetto-led pop-funk miniatures like \"Distance\" and \"BYIMM.\"",
+      "reception": "Despite being self-released, The Switch reached No. 41 on Billboard's Top R&B/Hip-Hop Albums chart and No. 16 on the Heatseekers Albums chart."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Lamp",
-      "album": "For Lovers",
-      "year": 2004,
+      "artist": "Toro y Moi",
+      "album": "Anything in Return",
+      "year": 2013,
       "genres": [
-        "Japanese indie pop",
-        "bossa nova"
+        "chillwave",
+        "synth-pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/0gwS2D9sukMLXNvleEnYr2",
+      "spotify_url": "https://open.spotify.com/album/1WiKAuQmbYIxDv2UzMwrBq",
       "link_is_search": false,
-      "blurb": "Lamp are a Tokyo trio — Taiyo Someya, Yusuke Nagai and Kaori Sakakibara — formed in their college years, who have quietly self-produced a steady run of albums blending bossa nova, city pop and soft-rock harmony. For Lovers (恋人へ), their second record after the 2003 debut Soyokaze Apartment Room 201, set the template they still work from: hushed boy–girl vocals, nylon-string guitar and dense jazz chords floating over Brazilian rhythms.",
-      "reception": "Long a word-of-mouth favorite, the band broke internationally when their song \"Yume Utsutsu\" went viral on TikTok in 2021, and by late 2023 Lamp had passed 2.3 million monthly Spotify listeners, with the songs from For Lovers among those most popular with overseas audiences."
+      "blurb": "Toro y Moi is Chaz Bear, a South Carolina-born producer and songwriter whose 2010 debut Causers of This made him one of the defining figures of chillwave. Anything in Return, his third album for Carpark Records, was recorded at Different Fur in San Francisco after his move to the Bay Area, and steers the hazy bedroom sound toward house grooves and R&B songcraft on singles like \"So Many Details\" and \"Say That.\" He has since ranged across psych-rock, funk and ambient work under several names.",
+      "reception": "The album topped Billboard's Dance/Electronic Albums chart and reached No. 60 on the Billboard 200, with Pitchfork rating it 7.9."
     }
   ]
 }

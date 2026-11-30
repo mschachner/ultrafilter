@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-30",
+  "artwork": {
+    "wikidata": "Q673984",
+    "title": "A Bigger Splash",
+    "interest": "contemporary"
+  },
+  "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cairo_pentagonal_tiling",
+        "title": "Cairo pentagonal tiling",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hadropithecus",
+        "title": "Hadropithecus",
+        "topic": "sci"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Peckforton_Castle",
+        "title": "Peckforton Castle",
+        "topic": "arthist"
+      }
+    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/model+structure+on+enriched+categories",
+      "title": "model structure on enriched categories"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/negation/",
+      "title": "negation"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Partition_property",
+      "title": "Partition property"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A069629",
+      "title": "a(1) = 2; a(2n) = smallest prime starting (most significant digits) with a(2n-1). a(2n+1) = smallest prime ending (least significant digits)in a(2n)."
+    }
+  }
+}

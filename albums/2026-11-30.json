@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "title": "Three albums for 30 November",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "George Winston",
+      "album": "December",
+      "year": 1982,
+      "genres": [
+        "solo piano",
+        "new age"
+      ],
+      "spotify_url": "https://open.spotify.com/album/2qRsw7lFT8n3LKulqhmmDI",
+      "link_is_search": false,
+      "blurb": "George Winston was a Montana-raised pianist and the flagship artist of Windham Hill, the label that defined the acoustic instrumental sound of the early 1980s. December, his fourth album, was recorded in the fall of 1982 and mixes carols (\"Carol of the Bells,\" \"The Holly and the Ivy\"), a set of variations on Pachelbel's Canon, and his own seasonal pieces like \"Thanksgiving\" and \"Peace,\" all played in the spacious, open-pedal style he called rural folk piano. The whole record is unaccompanied solo piano.",
+      "reception": "December became Winston's best-selling album, certified triple platinum by the RIAA, and its success helped carry Windham Hill from a small California label to international distribution."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Emily King",
+      "album": "The Switch",
+      "year": 2015,
+      "genres": [
+        "R&B",
+        "soul-pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/04VtAp2SJPVsutli1F3KjY",
+      "link_is_search": false,
+      "blurb": "Emily King is a New York singer-songwriter raised by two jazz vocalists on the Lower East Side. Her 2007 major-label debut East Side Story earned a Grammy nomination, after which J Records dropped her and she went independent. The Switch, her second album and the first on her own Making Music Records, took shape over years of sessions with producer and co-writer Jeremy Most, trading the debut's live-band soul for tight, falsetto-led pop-funk miniatures like \"Distance\" and \"BYIMM.\"",
+      "reception": "Despite being self-released, The Switch reached No. 41 on Billboard's Top R&B/Hip-Hop Albums chart and No. 16 on the Heatseekers Albums chart."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Toro y Moi",
+      "album": "Anything in Return",
+      "year": 2013,
+      "genres": [
+        "chillwave",
+        "synth-pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/1WiKAuQmbYIxDv2UzMwrBq",
+      "link_is_search": false,
+      "blurb": "Toro y Moi is Chaz Bear, a South Carolina-born producer and songwriter whose 2010 debut Causers of This made him one of the defining figures of chillwave. Anything in Return, his third album for Carpark Records, was recorded at Different Fur in San Francisco after his move to the Bay Area, and steers the hazy bedroom sound toward house grooves and R&B songcraft on singles like \"So Many Details\" and \"Say That.\" He has since ranged across psych-rock, funk and ambient work under several names.",
+      "reception": "The album topped Billboard's Dance/Electronic Albums chart and reached No. 60 on the Billboard 200, with Pitchfork rating it 7.9."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T10:11:48.599Z",
+ "updated": "2026-11-30T10:17:02.924Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -926,6 +926,19 @@
    "added": "2026-11-29",
    "addedBy": "task",
    "note": "Long-running small-team music blog of psych, soul, jazz and reissue deep dives - squarely in the daily-album lane beside the liked soul and funk listening"
+  },
+  {
+   "name": "Skulls in the Stars",
+   "author": "Greg Gbur",
+   "site": "https://skullsinthestars.com/",
+   "feed": "https://skullsinthestars.com/feed/",
+   "topics": [
+    "sci"
+   ],
+   "status": "active",
+   "added": "2026-11-30",
+   "addedBy": "task",
+   "note": "Greg Gbur, optical physicist, blogging weekly on physics, optics and the history of science - curiosity-cabinet pieces beside the liked microbiology and natural-history posts"
   }
  ]
 }
