@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-01",
+  "title": "Three albums for 1 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Dirty Three",
+      "album": "Ocean Songs",
+      "year": 1998,
+      "genres": [
+        "post-rock",
+        "instrumental rock"
+      ],
+      "spotify_url": "https://open.spotify.com/album/0syzN7KIjMYIAakohoO32i",
+      "link_is_search": false,
+      "blurb": "Dirty Three are a Melbourne trio with no vocalist and no bassist: Warren Ellis on violin, Mick Turner on guitar and Jim White on drums. Ocean Songs, their fourth album, was recorded with Steve Albini at his Electrical Audio studio in Chicago and released by Touch and Go in March 1998, trading the stormier attack of their early records for a hushed, slow-swelling suite of sea pieces. Ellis later became Nick Cave's closest collaborator in the Bad Seeds and in film scoring.",
+      "reception": "Paste placed it at No. 36 on its list of the 50 best post-rock albums, and in 2010 it was included in the book 100 Best Australian Albums."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Daft Punk",
+      "album": "Random Access Memories",
+      "year": 2013,
+      "genres": [
+        "disco",
+        "electronic pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/4m2880jivSbbyEGAKfITCa",
+      "link_is_search": false,
+      "blurb": "The French duo's fourth and final studio album was a deliberate about-face: rather than building tracks from samples, Thomas Bangalter and Guy-Manuel de Homem-Christo hired the session players behind the records they once sampled, cutting much of it live in Los Angeles studios. Guests include Nile Rodgers, Giorgio Moroder, Paul Williams and Pharrell Williams, who sings the single Get Lucky.",
+      "reception": "It won five Grammy Awards in 2014, including Album of the Year, and is the duo's only album to top the US Billboard 200."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Mildlife",
+      "album": "Automatic",
+      "year": 2020,
+      "genres": [
+        "jazz-funk",
+        "psychedelic disco"
+      ],
+      "spotify_url": "https://open.spotify.com/album/4l8HTiPwY1GrY3WNUNOZ8q",
+      "link_is_search": false,
+      "blurb": "Mildlife are a Melbourne four-piece who sit somewhere between jazz fusion, krautrock and disco, working with long grooves, analogue synths and flute. Automatic, released in September 2020, is their second album, tightening the loose jams of their 2018 debut Phase into six slow-burning dancefloor tracks.",
+      "reception": "It won Best Jazz Album at the 2021 ARIA Awards and reached No. 8 on the ARIA albums chart, the band's first top-100 placing."
+    }
+  ]
+}

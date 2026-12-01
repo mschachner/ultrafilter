@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T10:17:02.924Z",
+ "updated": "2026-12-01T10:17:35.907Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -939,6 +939,19 @@
    "added": "2026-11-30",
    "addedBy": "task",
    "note": "Greg Gbur, optical physicist, blogging weekly on physics, optics and the history of science - curiosity-cabinet pieces beside the liked microbiology and natural-history posts"
+  },
+  {
+   "name": "Open Mind",
+   "author": "Tamino (Grant Foster)",
+   "site": "https://tamino.wordpress.com/",
+   "feed": "https://tamino.wordpress.com/feed/",
+   "topics": [
+    "climate"
+   ],
+   "status": "active",
+   "added": "2026-12-01",
+   "addedBy": "task",
+   "note": "Statistician Grant Foster's climate-data blog - rigorous time-series analysis of temperature and sea-level records, a math-first take on climate for the set-theory crowd"
   }
  ]
 }
