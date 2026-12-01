@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-25T14:29:48.005Z",
+ "updated": "2026-12-01T23:54:06.168Z",
  "items": [
   {
    "kind": "album",
@@ -1127,6 +1127,19 @@
    "kind": "album",
    "key": "freddie hubbard::red clay",
    "when": "2026-11-24"
+  },
+  {
+   "artist": "Dirty Three",
+   "album": "Ocean Songs",
+   "genres": [
+    "post-rock",
+    "instrumental rock"
+   ],
+   "listened": "2026-12-01",
+   "liked": false,
+   "kind": "album",
+   "key": "dirty three::ocean songs",
+   "when": "2026-12-01"
   },
   {
    "title": "The Poppy Field near Argenteuil",
