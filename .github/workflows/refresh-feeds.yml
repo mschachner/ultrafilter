@@ -18,10 +18,12 @@ concurrency:
   group: pages-deploy
   cancel-in-progress: false
 
-# The job never commits — it builds the site and hands it to Pages directly,
-# so `main` only ever contains human commits.
+# The job never commits to `main` — it builds the site and hands it to Pages
+# directly, so `main` only ever contains human commits. It also pushes the
+# built site to the `site` branch (see "Publish to the site branch"), which
+# is what `contents: write` is for.
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -70,6 +72,21 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+      # The built site as the only commit of the `site` branch: cuboid pulls
+      # that branch and serves it at ultrafilter.mark-schachner.com. Each run
+      # replaces the commit with a force-push, so the branch never grows.
+      - name: Publish to the site branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          cd _site
+          git init -q -b site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Build of ${GITHUB_SHA::7} at $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
 
   # Deploying from its own job (GitHub's Pages template) rather than right
   # after the upload in the same job: deploy-pages looks the artifact up by
