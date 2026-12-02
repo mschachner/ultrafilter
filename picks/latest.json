@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "artwork": {
-    "wikidata": "Q28452444",
-    "title": "Twenty Four Hours (sculpture)",
-    "interest": "sculpture"
+    "wikidata": "Q18210019",
+    "title": "Three Beauties of the Present Day",
+    "interest": "ukiyoe"
   },
   "wikis": {
     "wikipedia": [
       {
-        "url": "https://en.wikipedia.org/wiki/Tessellation",
-        "title": "Tessellation",
+        "url": "https://en.wikipedia.org/wiki/Prince_Rupert's_cube",
+        "title": "Prince Rupert's cube",
         "topic": "math"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Red-tailed_hawk",
-        "title": "Red-tailed hawk",
+        "url": "https://en.wikipedia.org/wiki/Surface_diffusion",
+        "title": "Surface diffusion",
         "topic": "sci"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
-        "title": "Nausicaä of the Valley of the Wind (film)",
+        "url": "https://en.wikipedia.org/wiki/Marie_Antoinette_and_Her_Children",
+        "title": "Marie Antoinette and Her Children",
         "topic": "arthist"
       }
     ],
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/braided+monoidal+category",
-      "title": "braided monoidal category"
+      "url": "https://ncatlab.org/nlab/show/first+uncountable+ordinal",
+      "title": "first uncountable ordinal"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/japanese-aesthetics/",
-      "title": "Japanese Philosophy: aesthetics"
+      "url": "https://plato.stanford.edu/entries/reverse-mathematics/",
+      "title": "reverse mathematics"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Superstrong",
-      "title": "Superstrong"
+      "url": "https://neugierde.github.io/cantors-attic/Transitive_ZFC_model",
+      "title": "Transitive ZFC model"
     },
     "oeis": {
-      "url": "https://oeis.org/A082104",
-      "title": "Number of distinct characteristic polynomials among all simple undirected graphs on n nodes."
+      "url": "https://oeis.org/A006626",
+      "title": "Zarankiewicz's problem k_4(n,n+1)."
     }
   }
 }

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "title": "Three albums for 2 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Grover Washington Jr.",
+      "album": "Mister Magic",
+      "year": 1975,
+      "genres": [
+        "soul-jazz",
+        "jazz-funk"
+      ],
+      "spotify_url": "https://open.spotify.com/album/466TvIM5QDQGCajXwA1rnq",
+      "link_is_search": false,
+      "blurb": "Grover Washington Jr. was a Philadelphia saxophonist and one of the defining voices of 1970s soul-jazz, later famous for “Just the Two of Us” with Bill Withers. Mister Magic, his fourth album, was made for Creed Taylor’s Kudu label with Bob James on keyboards and arrangements, Eric Gale on guitar, Harvey Mason on drums and Ralph MacDonald on percussion. Its four long tracks, from the twelve-minute “Earth Tones” to a reading of Billy Strayhorn’s “Passion Flower”, are entirely instrumental.",
+      "reception": "The album topped both Billboard’s soul and jazz album charts in 1975 and crossed over to number ten on the pop albums chart."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "The Strokes",
+      "album": "Room On Fire",
+      "year": 2003,
+      "genres": [
+        "garage rock revival",
+        "indie rock"
+      ],
+      "spotify_url": "https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh",
+      "link_is_search": false,
+      "blurb": "The Strokes’ second album, released two years after Is This It, was cut with the debut’s producer Gordon Raphael after early sessions with Nigel Godrich were scrapped. It packs eleven songs into 33 minutes, takes its title from a lyric in “Reptilia”, and led with the singles “12:51” and “Reptilia”, with Julian Casablancas’s filtered vocals and interlocking Valensi–Hammond guitars kept deliberately close to the debut’s blueprint.",
+      "reception": "It peaked at number four on the Billboard 200, was certified gold in the US within two months of release, and holds a Metacritic score of 77."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Polo & Pan",
+      "album": "Caravelle",
+      "year": 2017,
+      "genres": [
+        "French electro-pop",
+        "tropical house"
+      ],
+      "spotify_url": "https://open.spotify.com/album/50ZFAeGxaNWSMjHfQOkzJK",
+      "link_is_search": false,
+      "blurb": "Polo & Pan are the Parisian duo of Paul Armand-Delille and Alexandre Grynszpan, DJs who met behind the decks of the Paris club Le Baron and whose music splices vintage exotica, chanson and easy-listening samples into sunlit electronic pop. Caravelle, released in May 2017, is their debut album and is framed as a voyage, hopping from bossa-tinged “Côme” to the hit “Canopée”; a deluxe edition with extra tracks followed in 2018.",
+      "reception": "Caravelle was certified gold in France in 2018."
+    }
+  ]
+}

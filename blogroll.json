@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T10:17:35.907Z",
+ "updated": "2026-12-02T10:18:15.115Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -952,6 +952,19 @@
    "added": "2026-12-01",
    "addedBy": "task",
    "note": "Statistician Grant Foster's climate-data blog - rigorous time-series analysis of temperature and sea-level records, a math-first take on climate for the set-theory crowd"
+  },
+  {
+   "name": "My Daily Art Display",
+   "author": "My Daily Art Display",
+   "site": "https://mydailyartdisplay.uk/",
+   "feed": "https://mydailyartdisplay.uk/feed/",
+   "topics": [
+    "arthist"
+   ],
+   "status": "active",
+   "added": "2026-12-02",
+   "addedBy": "task",
+   "note": "One-person blog of long essays on a single painter or painting at a time, still posting after 15 years - sits right beside the liked Lines and Colors art history reading"
   }
  ]
 }
