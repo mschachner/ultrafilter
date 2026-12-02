@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T23:54:06.168Z",
+ "updated": "2026-12-02T00:41:55.523Z",
  "items": [
   {
    "kind": "album",
@@ -1136,9 +1136,22 @@
     "instrumental rock"
    ],
    "listened": "2026-12-01",
-   "liked": false,
+   "liked": true,
    "kind": "album",
    "key": "dirty three::ocean songs",
+   "when": "2026-12-01"
+  },
+  {
+   "artist": "George Winston",
+   "album": "December",
+   "genres": [
+    "solo piano",
+    "new age"
+   ],
+   "listened": "2026-12-01",
+   "liked": false,
+   "kind": "album",
+   "key": "george winston::december",
    "when": "2026-12-01"
   },
   {
