@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 /**
- * Post-deploy freshness check, run once a day by the workflow's 9:45 UTC
+ * Post-publish freshness check, run once a day by the workflow's 9:45 UTC
  * schedule. A daily section that had to fall back to previously-published
  * data (`stale: true`, or a bare `status: "failed"`) fails the run — after
- * the deploy, so the page still updates with whatever did build — which
- * makes GitHub send its run-failed email instead of the section going
- * quietly stale for days.
+ * the site branch is pushed, so the page still updates with whatever did
+ * build — which makes GitHub send its run-failed email instead of the
+ * section going quietly stale for days.
  *
- * Reads the assembled site (_site/data), i.e. exactly what was deployed.
+ * Reads the published site (the `site` branch, checked out into _site).
  */
 
 import { readFile } from "node:fs/promises";

@@ -1,6 +1,6 @@
 # Ultrafilter
 
-A personal daily feed on GitHub Pages, in five sections: a hand-picked
+A personal daily feed, served at ultrafilter.mark-schachner.com, in five sections: a hand-picked
 blogroll, the weather, a tabbed wikis section (Wikipedia's featured
 article and quality picks, and a few entries a day from the nLab, the
 Stanford Encyclopedia of Philosophy, Cantor's Attic, and the OEIS, plus the
@@ -8,7 +8,8 @@ week's MathOverflow questions and the newest arXiv listings), the day's
 three album picks, and a daily artwork.
 
 The architecture is one-directional. A scheduled GitHub Action builds every
-section's data file and deploys the site (page + data) straight to Pages —
+section's data file and publishes the site (page + data) as the single
+commit of the `site` branch, which the server hosting the page pulls —
 nothing is committed back to `main`, so it only ever contains your own
 commits. Everything editorial lives on a second, orphan branch of the same
 repository, `data` — the *store*: the morning task's album, artwork, and
@@ -471,8 +472,10 @@ colour simply shows.
 
 1. **Create a repository** and copy these files into it (push to `main`).
 
-2. **Turn on Pages.** Settings → Pages → Source: *GitHub Actions*. Your page
-   will be at `https://<username>.github.io/<repo>/`.
+2. **Serve the `site` branch.** The workflow pushes the built site there, and
+   any static host that pulls the branch will do. This one is a checkout on
+   cuboid, updated by a 2-minute pull timer and served by Caddy behind the
+   Cloudflare tunnel.
 
 3. **Create the store.** The workflow checks out a `data` branch, so it
    must exist before the first run — even empty:
@@ -496,17 +499,17 @@ colour simply shows.
    fails the section otherwise.
 
 4. **Run it once by hand** (or just push). Actions tab → *Build and deploy* →
-   *Run workflow*. Every run builds all sections and deploys the site with
-   fresh data; until the first one finishes there's nothing at the URL.
+   *Run workflow*. Every run builds all sections and publishes the site with
+   fresh data; until the first one finishes there is no `site` branch.
 
 After that it refreshes every two hours on its own, plus once at 9:45 UTC to
 pick up the morning's albums shortly after the Claude task lands them.
 
 ### Putting it inside an existing site instead
 
-The workflow deploys its build as the *entire* Pages site, so it wants a repo
+The workflow publishes its build as a whole branch, so it wants a repo
 of its own. To embed this page in a site repo you already have, don't reuse
-the workflow as-is — it would replace your whole site. Either have your
+the workflow as-is. Either have your
 site's own build pipeline run `scripts/build.mjs` and include the output
 in its deploy, or fall back to committing `data/` to the branch your site
 deploys from.
@@ -519,10 +522,10 @@ results.
 
 Two caveats worth being clear about:
 
-- **This is not privacy.** A GitHub Pages site is publicly readable by anyone
+- **This is not privacy.** The page is publicly readable by anyone
   who knows the URL. `noindex` prevents listing, not access. If you need actual
-  privacy, GitHub Pages is the wrong host — you'd want a private server with
-  authentication, or just run the build locally and open the file from disk.
+  privacy, put authentication in front of it, or just run the build locally
+  and open the file from disk.
 - **Don't add a `robots.txt` `Disallow` rule for this page.** It sounds like
   belt-and-braces but is counterproductive: `Disallow` stops crawlers from
   *fetching* the page, so they never see the `noindex` tag, and the URL can
@@ -564,8 +567,9 @@ and without it the blog's posts arrive with the next scheduled build.
 One-time setup per browser: the dialog asks for a fine-grained PAT with
 read-and-write **Contents** permission on this repository only, kept in
 `localStorage` (`ultrafilter:ghToken`) — it never travels anywhere but
-api.github.com. Off GitHub Pages (localhost, a custom domain) the dialog
-also asks which repository to commit to, since it can't be read off the URL.
+api.github.com. Off GitHub Pages (localhost, a custom domain, which is where
+this page now lives) the dialog also asks which repository to commit to,
+since it can't be read off the URL.
 
 ## Reading the ledger
 

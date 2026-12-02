@@ -10,22 +10,20 @@ on:
     - cron: "45 9 * * *"
   workflow_dispatch: # lets you trigger a refresh by hand from the Actions tab
   push:
-    branches: [main] # any push redeploys the site with fresh data
+    branches: [main] # any push republishes the site with fresh data
 
-# Deploys are serialized; a run already in flight finishes rather than being
-# cancelled, so a deploy is never half-done.
+# Runs are serialized; a run already in flight finishes rather than being
+# cancelled, so the site branch is never pushed by two runs at once.
 concurrency:
-  group: pages-deploy
+  group: site-publish
   cancel-in-progress: false
 
-# The job never commits to `main` — it builds the site and hands it to Pages
-# directly, so `main` only ever contains human commits. It also pushes the
-# built site to the `site` branch (see "Publish to the site branch"), which
-# is what `contents: write` is for.
+# The job never commits to `main`. It builds the site and pushes it to the
+# `site` branch (see "Publish to the site branch"), which is what
+# `contents: write` is for; cuboid pulls that branch and serves it at
+# ultrafilter.mark-schachner.com.
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 jobs:
   build:
@@ -57,7 +55,7 @@ jobs:
       - name: Build section data
         run: node scripts/build.mjs
 
-      # Only what the site actually serves goes into the artifact —
+      # Only what the site actually serves goes into the branch —
       # no node_modules, scripts, the store, or repo housekeeping.
       - name: Assemble the site
         run: |
@@ -65,17 +63,9 @@ jobs:
           cp index.html albums.html likes.js favicon.svg favicon.png apple-touch-icon.png _site/
           cp -r data _site/
 
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload site artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-
       # The built site as the only commit of the `site` branch: cuboid pulls
-      # that branch and serves it at ultrafilter.mark-schachner.com. Each run
-      # replaces the commit with a force-push, so the branch never grows.
+      # that branch every 2 minutes and serves it. Each run replaces the
+      # commit with a force-push, so the branch never grows.
       - name: Publish to the site branch
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -88,31 +78,13 @@ jobs:
           git commit -q -m "Build of ${GITHUB_SHA::7} at $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
 
-  # Deploying from its own job (GitHub's Pages template) rather than right
-  # after the upload in the same job: deploy-pages looks the artifact up by
-  # name, and a lookup a fraction of a second after the upload can come back
-  # empty ("No artifacts named github-pages"). By the time a new job starts,
-  # the artifact is listed.
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
-      - name: Deploy to Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
-
-  # Once a day (the 9:45 UTC run only), after the deploy: fail the run if
-  # a daily section had to fall back to stale data, so a broken query or
-  # dead token emails you instead of the page rotting quietly. The deploy
-  # has already happened by this point, so a red run never blocks the
-  # page from updating with whatever did build.
+  # Once a day (the 9:45 UTC run only), after the site is published: fail the
+  # run if a daily section had to fall back to stale data, so a broken query
+  # or dead token emails you instead of the page rotting quietly. The site
+  # branch has already been pushed by this point, so a red run never blocks
+  # the page from updating with whatever did build.
   freshness:
-    needs: deploy
+    needs: build
     if: github.event.schedule == '45 9 * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -121,18 +93,12 @@ jobs:
       - name: Check out the repository
         uses: actions/checkout@v4
 
-      # The check reads exactly what was deployed: the Pages artifact is a
-      # tarball of _site inside the github-pages artifact.
-      - name: Fetch the deployed site
-        uses: actions/download-artifact@v4
+      # The check reads exactly what was published: the `site` branch.
+      - name: Check out the published site
+        uses: actions/checkout@v4
         with:
-          name: github-pages
-          path: _pages
-
-      - name: Unpack the site
-        run: |
-          mkdir _site
-          tar -xf _pages/artifact.tar -C _site
+          ref: site
+          path: _site
 
       - name: Freshness check
         run: node scripts/check-freshness.mjs
