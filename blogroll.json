@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02T10:18:15.115Z",
+ "updated": "2026-12-03T10:19:05.169Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -965,6 +965,19 @@
    "added": "2026-12-02",
    "addedBy": "task",
    "note": "One-person blog of long essays on a single painter or painting at a time, still posting after 15 years - sits right beside the liked Lines and Colors art history reading"
+  },
+  {
+   "name": "Chalkdust",
+   "author": "Chalkdust team",
+   "site": "https://chalkdustmagazine.com/",
+   "feed": "https://chalkdustmagazine.com/feed/",
+   "topics": [
+    "math"
+   ],
+   "status": "active",
+   "added": "2026-12-03",
+   "addedBy": "task",
+   "note": "Volunteer-run magazine for the mathematically curious - puzzles, features and interviews, right beside the liked Aperiodical and OEIS reading"
   }
  ]
 }

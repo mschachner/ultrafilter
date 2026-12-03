@@ -1,51 +1,42 @@
 {
-  "date": "2026-12-02",
-  "title": "Three albums for 2 December",
+  "date": "2026-12-03",
+  "title": "Three albums for 3 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Grover Washington Jr.",
-      "album": "Mister Magic",
-      "year": 1975,
-      "genres": [
-        "soul-jazz",
-        "jazz-funk"
-      ],
-      "spotify_url": "https://open.spotify.com/album/466TvIM5QDQGCajXwA1rnq",
+      "artist": "Stars of the Lid",
+      "album": "The Tired Sounds of Stars of the Lid",
+      "year": 2001,
+      "genres": ["ambient", "drone"],
+      "spotify_url": "https://open.spotify.com/album/2TnJPCSX9i2etg8jbaMcbl",
       "link_is_search": false,
-      "blurb": "Grover Washington Jr. was a Philadelphia saxophonist and one of the defining voices of 1970s soul-jazz, later famous for “Just the Two of Us” with Bill Withers. Mister Magic, his fourth album, was made for Creed Taylor’s Kudu label with Bob James on keyboards and arrangements, Eric Gale on guitar, Harvey Mason on drums and Ralph MacDonald on percussion. Its four long tracks, from the twelve-minute “Earth Tones” to a reading of Billy Strayhorn’s “Passion Flower”, are entirely instrumental.",
-      "reception": "The album topped both Billboard’s soul and jazz album charts in 1975 and crossed over to number ten on the pop albums chart."
+      "blurb": "Stars of the Lid are the Texas duo of Adam Wiltzie and Brian McBride, who build long, slow-moving drones from heavily processed guitar, strings and horns rather than synthesizers — there are no vocals or percussion anywhere on the record. Released on the Chicago label Kranky in 2001, this roughly two-hour double album was their sixth, and it marks the turn from their hissier early tape work toward the quasi-orchestral style they completed on And Their Refinement of the Decline in 2007; Wiltzie later carried the sound into A Winged Victory for the Sullen.",
+      "reception": "Pitchfork scored the album 8.6 and later ranked it sixth on its list of the 50 best ambient albums of all time, while Drowned in Sound gave it a 10/10."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "The Strokes",
-      "album": "Room On Fire",
-      "year": 2003,
-      "genres": [
-        "garage rock revival",
-        "indie rock"
-      ],
-      "spotify_url": "https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh",
+      "artist": "Vampire Weekend",
+      "album": "Modern Vampires of the City",
+      "year": 2013,
+      "genres": ["indie rock", "art pop"],
+      "spotify_url": "https://open.spotify.com/album/1GXMNFfoHF4sN7lG8gZq1j",
       "link_is_search": false,
-      "blurb": "The Strokes’ second album, released two years after Is This It, was cut with the debut’s producer Gordon Raphael after early sessions with Nigel Godrich were scrapped. It packs eleven songs into 33 minutes, takes its title from a lyric in “Reptilia”, and led with the singles “12:51” and “Reptilia”, with Julian Casablancas’s filtered vocals and interlocking Valensi–Hammond guitars kept deliberately close to the debut’s blueprint.",
-      "reception": "It peaked at number four on the Billboard 200, was certified gold in the US within two months of release, and holds a Metacritic score of 77."
+      "blurb": "Vampire Weekend's third album, released on XL in May 2013, closes the loose trilogy begun with their 2008 debut and was the last they made with co-founder Rostam Batmanglij as a full member, working alongside outside producer Ariel Rechtshaid. It swaps the bright Afropop guitars of the first two records for pianos, organs, pitch-shifted vocals and sampled drums, with Ezra Koenig's lyrics turning to faith, mortality and New York — the cover is a 1966 photograph of the city's smoggiest day on record.",
+      "reception": "It debuted at number one on the Billboard 200, the band's second straight chart-topper, and won the Grammy Award for Best Alternative Music Album at the 2014 ceremony."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Polo & Pan",
-      "album": "Caravelle",
-      "year": 2017,
-      "genres": [
-        "French electro-pop",
-        "tropical house"
-      ],
-      "spotify_url": "https://open.spotify.com/album/50ZFAeGxaNWSMjHfQOkzJK",
+      "artist": "The Staple Singers",
+      "album": "Be Altitude: Respect Yourself",
+      "year": 1972,
+      "genres": ["soul", "gospel"],
+      "spotify_url": "https://open.spotify.com/album/2xgg09ABX0ZKAxmxCHEiKG",
       "link_is_search": false,
-      "blurb": "Polo & Pan are the Parisian duo of Paul Armand-Delille and Alexandre Grynszpan, DJs who met behind the decks of the Paris club Le Baron and whose music splices vintage exotica, chanson and easy-listening samples into sunlit electronic pop. Caravelle, released in May 2017, is their debut album and is framed as a voyage, hopping from bossa-tinged “Côme” to the hit “Canopée”; a deluxe edition with extra tracks followed in 2018.",
-      "reception": "Caravelle was certified gold in France in 2018."
+      "blurb": "The Staple Singers were a Chicago family group led by guitarist and patriarch Roebuck \"Pops\" Staples, with his daughter Mavis on lead vocals; after two decades as gospel performers they moved to Stax and turned their church harmonies toward message-driven soul. This 1972 album, produced by label head Al Bell and cut with the Muscle Shoals Sound rhythm section in Alabama, is the summit of that second act, arriving between The Staple Swingers (1971) and Be What You Are (1973).",
+      "reception": "\"I'll Take You There\" topped the Billboard Hot 100 and spent four weeks at number one on the R&B singles chart, \"Respect Yourself\" reached number 12 on the Hot 100, and the album peaked at number 19 on the Billboard 200."
     }
   ]
 }

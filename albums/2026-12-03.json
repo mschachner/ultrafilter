@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "title": "Three albums for 3 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Stars of the Lid",
+      "album": "The Tired Sounds of Stars of the Lid",
+      "year": 2001,
+      "genres": ["ambient", "drone"],
+      "spotify_url": "https://open.spotify.com/album/2TnJPCSX9i2etg8jbaMcbl",
+      "link_is_search": false,
+      "blurb": "Stars of the Lid are the Texas duo of Adam Wiltzie and Brian McBride, who build long, slow-moving drones from heavily processed guitar, strings and horns rather than synthesizers — there are no vocals or percussion anywhere on the record. Released on the Chicago label Kranky in 2001, this roughly two-hour double album was their sixth, and it marks the turn from their hissier early tape work toward the quasi-orchestral style they completed on And Their Refinement of the Decline in 2007; Wiltzie later carried the sound into A Winged Victory for the Sullen.",
+      "reception": "Pitchfork scored the album 8.6 and later ranked it sixth on its list of the 50 best ambient albums of all time, while Drowned in Sound gave it a 10/10."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Vampire Weekend",
+      "album": "Modern Vampires of the City",
+      "year": 2013,
+      "genres": ["indie rock", "art pop"],
+      "spotify_url": "https://open.spotify.com/album/1GXMNFfoHF4sN7lG8gZq1j",
+      "link_is_search": false,
+      "blurb": "Vampire Weekend's third album, released on XL in May 2013, closes the loose trilogy begun with their 2008 debut and was the last they made with co-founder Rostam Batmanglij as a full member, working alongside outside producer Ariel Rechtshaid. It swaps the bright Afropop guitars of the first two records for pianos, organs, pitch-shifted vocals and sampled drums, with Ezra Koenig's lyrics turning to faith, mortality and New York — the cover is a 1966 photograph of the city's smoggiest day on record.",
+      "reception": "It debuted at number one on the Billboard 200, the band's second straight chart-topper, and won the Grammy Award for Best Alternative Music Album at the 2014 ceremony."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "The Staple Singers",
+      "album": "Be Altitude: Respect Yourself",
+      "year": 1972,
+      "genres": ["soul", "gospel"],
+      "spotify_url": "https://open.spotify.com/album/2xgg09ABX0ZKAxmxCHEiKG",
+      "link_is_search": false,
+      "blurb": "The Staple Singers were a Chicago family group led by guitarist and patriarch Roebuck \"Pops\" Staples, with his daughter Mavis on lead vocals; after two decades as gospel performers they moved to Stax and turned their church harmonies toward message-driven soul. This 1972 album, produced by label head Al Bell and cut with the Muscle Shoals Sound rhythm section in Alabama, is the summit of that second act, arriving between The Staple Swingers (1971) and Be What You Are (1973).",
+      "reception": "\"I'll Take You There\" topped the Billboard Hot 100 and spent four weeks at number one on the R&B singles chart, \"Respect Yourself\" reached number 12 on the Hot 100, and the album peaked at number 19 on the Billboard 200."
+    }
+  ]
+}
