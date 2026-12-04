@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-03",
-  "title": "Three albums for 3 December",
+  "date": "2026-12-04",
+  "title": "Three albums for 4 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Stars of the Lid",
-      "album": "The Tired Sounds of Stars of the Lid",
-      "year": 2001,
-      "genres": ["ambient", "drone"],
-      "spotify_url": "https://open.spotify.com/album/2TnJPCSX9i2etg8jbaMcbl",
+      "artist": "Bonobo",
+      "album": "Animal Magic",
+      "year": 2000,
+      "genres": ["downtempo", "trip-hop"],
+      "spotify_url": "https://open.spotify.com/album/4fwdKlGLJuEB9UuCHaNKql",
       "link_is_search": false,
-      "blurb": "Stars of the Lid are the Texas duo of Adam Wiltzie and Brian McBride, who build long, slow-moving drones from heavily processed guitar, strings and horns rather than synthesizers — there are no vocals or percussion anywhere on the record. Released on the Chicago label Kranky in 2001, this roughly two-hour double album was their sixth, and it marks the turn from their hissier early tape work toward the quasi-orchestral style they completed on And Their Refinement of the Decline in 2007; Wiltzie later carried the sound into A Winged Victory for the Sullen.",
-      "reception": "Pitchfork scored the album 8.6 and later ranked it sixth on its list of the 50 best ambient albums of all time, while Drowned in Sound gave it a 10/10."
+      "blurb": "Bonobo is Simon Green, a British producer then working out of Brighton. Animal Magic is his debut, released in July 2000 on the Brighton indie label Tru Thoughts — ten instrumental tracks of warm bass, dusty drum breaks and jazzy texture, with \"Terrapin\" becoming his early calling card. It opened the path to Ninja Tune, the label where he has spent the rest of his career building toward festival-scale electronica.",
+      "reception": "Pitchfork rated the album 7.6, praising Green's smooth and calming sound, and its reception won him a deal with Ninja Tune, which reissued it in 2001."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Vampire Weekend",
-      "album": "Modern Vampires of the City",
-      "year": 2013,
-      "genres": ["indie rock", "art pop"],
-      "spotify_url": "https://open.spotify.com/album/1GXMNFfoHF4sN7lG8gZq1j",
+      "artist": "Luiz Bonfá",
+      "album": "Introspection",
+      "year": 1972,
+      "genres": ["bossa nova", "solo guitar"],
+      "spotify_url": "https://open.spotify.com/album/4WBpgGCVdeXpk7QxN42wD4",
       "link_is_search": false,
-      "blurb": "Vampire Weekend's third album, released on XL in May 2013, closes the loose trilogy begun with their 2008 debut and was the last they made with co-founder Rostam Batmanglij as a full member, working alongside outside producer Ariel Rechtshaid. It swaps the bright Afropop guitars of the first two records for pianos, organs, pitch-shifted vocals and sampled drums, with Ezra Koenig's lyrics turning to faith, mortality and New York — the cover is a 1966 photograph of the city's smoggiest day on record.",
-      "reception": "It debuted at number one on the Billboard 200, the band's second straight chart-topper, and won the Grammy Award for Best Alternative Music Album at the 2014 ceremony."
+      "blurb": "Bonfá is the Rio guitarist-composer whose \"Manhã de Carnaval,\" from the film Black Orpheus, helped carry bossa nova to the world. Introspection, recorded at RCA's New York studios in 1972 after two RCA albums that sold below hopes, is the opposite of a commercial bid: eight of his own compositions played completely alone on nylon-string, twelve-string and electric guitar. Bonfá called the material \"descriptive-impressionistic,\" comparing it to Debussy and Ravel, and it has since become a collectors' favorite in his large discography.",
+      "reception": "AllMusic gives it five stars, with reviewer Thom Jurek writing that almost no Bonfá recording \"reaches the dizzying – if gently stated – heights of his art the way Introspection does.\""
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "The Staple Singers",
-      "album": "Be Altitude: Respect Yourself",
-      "year": 1972,
-      "genres": ["soul", "gospel"],
-      "spotify_url": "https://open.spotify.com/album/2xgg09ABX0ZKAxmxCHEiKG",
+      "artist": "Nick Drake",
+      "album": "Bryter Layter",
+      "year": 1971,
+      "genres": ["folk", "chamber folk"],
+      "spotify_url": "https://open.spotify.com/album/0B2E1w5T7PEbZIctZnnt9K",
       "link_is_search": false,
-      "blurb": "The Staple Singers were a Chicago family group led by guitarist and patriarch Roebuck \"Pops\" Staples, with his daughter Mavis on lead vocals; after two decades as gospel performers they moved to Stax and turned their church harmonies toward message-driven soul. This 1972 album, produced by label head Al Bell and cut with the Muscle Shoals Sound rhythm section in Alabama, is the summit of that second act, arriving between The Staple Swingers (1971) and Be What You Are (1973).",
-      "reception": "\"I'll Take You There\" topped the Billboard Hot 100 and spent four weeks at number one on the R&B singles chart, \"Respect Yourself\" reached number 12 on the Hot 100, and the album peaked at number 19 on the Billboard 200."
+      "blurb": "The middle of the English songwriter's three albums and the most fully arranged: producer Joe Boyd surrounded Drake's guitar with Fairport Convention's rhythm section, Richard Thompson, Robert Kirby's string and brass charts, and John Cale of the Velvet Underground on viola, celeste and organ. Where the debut Five Leaves Left is stark and Pink Moon is completely bare, Bryter Layter leans into jazz horns and even two instrumentals; arranger Kirby said Drake wanted it to evoke Pet Sounds. Drake died in 1974 having seen almost no audience for any of it.",
+      "reception": "The album sold poorly on release and never charted in the UK, but was later ranked No. 245 on Rolling Stone's 500 Greatest Albums of All Time (2003) and No. 23 on Q's 100 Greatest British Albums Ever (2000)."
     }
   ]
 }

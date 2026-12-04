@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03T10:19:05.169Z",
+ "updated": "2026-12-04T10:15:35.192Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -978,6 +978,19 @@
    "added": "2026-12-03",
    "addedBy": "task",
    "note": "Volunteer-run magazine for the mathematically curious - puzzles, features and interviews, right beside the liked Aperiodical and OEIS reading"
+  },
+  {
+   "name": "Flow State",
+   "author": "Flow State",
+   "site": "https://www.flowstate.fm/",
+   "feed": "https://www.flowstate.fm/feed",
+   "topics": [
+    "arts"
+   ],
+   "status": "active",
+   "added": "2026-12-04",
+   "addedBy": "task",
+   "note": "Daily newsletter recommending instrumental music for deep work - one artist per issue, squarely beside the focus-album habit and A Closer Listen"
   }
  ]
 }
