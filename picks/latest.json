@@ -1,19 +1,26 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "artwork": {
-    "wikidata": "Q20487351",
-    "title": "Portrait of Pablo Picasso",
-    "interest": "modern"
+    "wikidata": "Q3220784",
+    "title": "The Canal Saint-Martin (painting)",
+    "interest": "implandscape"
   },
   "wikis": {
-    "wikipedia": [
-      { "url": "https://en.wikipedia.org/wiki/Summa_de_arithmetica", "title": "Summa de arithmetica", "topic": "math" },
-      { "url": "https://en.wikipedia.org/wiki/Symbiosis", "title": "Symbiosis", "topic": "sci" },
-      { "url": "https://en.wikipedia.org/wiki/Typhoon_Yunya_(1991)", "title": "Typhoon Yunya (1991)", "topic": "climate" }
-    ],
-    "nlab": { "url": "https://ncatlab.org/nlab/show/strict+2-functor", "title": "strict 2-functor" },
-    "sep": { "url": "https://plato.stanford.edu/entries/spacetime-convensimul/", "title": "conventionality of simultaneity" },
-    "attic": { "url": "https://neugierde.github.io/cantors-attic/Mahlo", "title": "Mahlo" },
-    "oeis": { "url": "https://oeis.org/A004435", "title": "Positive integers that are not the sum of 2 distinct square integers." }
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/dependent+linear+type+theory",
+      "title": "dependent linear type theory"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/logic-fuzzy/",
+      "title": "Fuzzy Logic"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/I4",
+      "title": "I4"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A214216",
+      "title": "List of minimal forbidden subwords of the Fibonacci word A003482."
+    }
   }
 }
