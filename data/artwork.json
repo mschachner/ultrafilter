@@ -1,0 +1,125 @@
+{
+ "generated": "2026-12-05T10:42:50.289Z",
+ "date": "2026-12-05",
+ "interests": [
+  {
+   "id": "modern",
+   "label": "Modern art",
+   "movements": [
+    "Q38166"
+   ],
+   "weight": 3,
+   "viaCreator": true
+  },
+  {
+   "id": "implandscape",
+   "label": "Impressionist landscapes",
+   "movements": [
+    "Q40415"
+   ],
+   "genres": [
+    "Q191163"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "abex",
+   "label": "Abstract Expressionism",
+   "movements": [
+    "Q177725"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "surrealism",
+   "label": "Surrealism",
+   "movements": [
+    "Q39427"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "ukiyoe",
+   "label": "Ukiyo-e",
+   "genres": [
+    "Q185905"
+   ],
+   "classes": [
+    "Q3305213",
+    "Q11060274",
+    "Q28913685",
+    "Q18219090",
+    "Q19960510"
+   ]
+  },
+  {
+   "id": "popart",
+   "label": "Pop Art",
+   "movements": [
+    "Q134147"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "contemporary",
+   "label": "Contemporary",
+   "movements": [
+    "Q186030"
+   ],
+   "from": 1960,
+   "viaCreator": true
+  },
+  {
+   "id": "sculpture",
+   "label": "Sculpture",
+   "classes": [
+    "Q860861"
+   ],
+   "from": 1900
+  }
+ ],
+ "interestId": "surrealism",
+ "interestLabel": "Surrealism",
+ "picked": false,
+ "pickKey": "",
+ "recent": [
+  "Q4924680",
+  "Q673984",
+  "Q673984",
+  "Q19885126",
+  "Q19885126",
+  "Q28452444",
+  "Q28452444",
+  "Q3539573",
+  "Q3539573",
+  "Q18210019",
+  "Q18210019",
+  "Q5412116",
+  "Q5412116",
+  "Q20487351",
+  "Q20487351",
+  "Q49829654",
+  "Q49829654",
+  "Q3220784",
+  "Q3220784",
+  "Q537640"
+ ],
+ "artwork": {
+  "wikidata": "Q537640",
+  "title": "Angelus Novus",
+  "description": "Painting by Paul Klee",
+  "extract": "Angelus Novus is a 1920 monoprint by the Swiss-German artist Paul Klee, created using the oil transfer method he invented. It is now in the collection of the Israel Museum in Jerusalem.",
+  "url": "https://en.wikipedia.org/wiki/Angelus_Novus",
+  "year": 1920,
+  "location": "Israel Museum",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelus%20Novus%2C%201920%20-%20Paul%20Klee.jpg?width=1100",
+  "imageLarge": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelus%20Novus%2C%201920%20-%20Paul%20Klee.jpg?width=1800"
+ },
+ "artist": {
+  "name": "Paul Klee",
+  "wikidata": "Q44007",
+  "description": "Swiss-German painter (1879–1940)",
+  "extract": "Paul Klee was a Swiss-born German artist. His highly individual style was influenced by movements in art that included expressionism, cubism, and surrealism.",
+  "url": "https://en.wikipedia.org/wiki/Paul_Klee"
+ }
+}

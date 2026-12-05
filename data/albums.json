@@ -1,0 +1,62 @@
+{
+ "generated": "2026-12-05T18:30:31.622Z",
+ "status": "ok",
+ "date": "2026-12-04",
+ "title": "Three albums for 4 December",
+ "albums": [
+  {
+   "category": "focus",
+   "header": "Focus",
+   "artist": "Bonobo",
+   "album": "Animal Magic",
+   "year": 2000,
+   "genres": [
+    "downtempo",
+    "trip-hop"
+   ],
+   "spotify_url": "https://open.spotify.com/album/4fwdKlGLJuEB9UuCHaNKql",
+   "link_is_search": false,
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dcaf8002f79ec69e045319de",
+   "blurb": "Bonobo is Simon Green, a British producer then working out of Brighton. Animal Magic is his debut, released in July 2000 on the Brighton indie label Tru Thoughts — ten instrumental tracks of warm bass, dusty drum breaks and jazzy texture, with \"Terrapin\" becoming his early calling card. It opened the path to Ninja Tune, the label where he has spent the rest of his career building toward festival-scale electronica.",
+   "reception": "Pitchfork rated the album 7.6, praising Green's smooth and calming sound, and its reception won him a deal with Ninja Tune, which reissued it in 2001.",
+   "listened": false,
+   "liked": false
+  },
+  {
+   "category": "familiar_artist",
+   "header": "Enjoy",
+   "artist": "Luiz Bonfá",
+   "album": "Introspection",
+   "year": 1972,
+   "genres": [
+    "bossa nova",
+    "solo guitar"
+   ],
+   "spotify_url": "https://open.spotify.com/album/4WBpgGCVdeXpk7QxN42wD4",
+   "link_is_search": false,
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023e675545232f670a2798b7ad",
+   "blurb": "Bonfá is the Rio guitarist-composer whose \"Manhã de Carnaval,\" from the film Black Orpheus, helped carry bossa nova to the world. Introspection, recorded at RCA's New York studios in 1972 after two RCA albums that sold below hopes, is the opposite of a commercial bid: eight of his own compositions played completely alone on nylon-string, twelve-string and electric guitar. Bonfá called the material \"descriptive-impressionistic,\" comparing it to Debussy and Ravel, and it has since become a collectors' favorite in his large discography.",
+   "reception": "AllMusic gives it five stars, with reviewer Thom Jurek writing that almost no Bonfá recording \"reaches the dizzying – if gently stated – heights of his art the way Introspection does.\"",
+   "listened": false,
+   "liked": false
+  },
+  {
+   "category": "new_artist",
+   "header": "Explore",
+   "artist": "Nick Drake",
+   "album": "Bryter Layter",
+   "year": 1971,
+   "genres": [
+    "folk",
+    "chamber folk"
+   ],
+   "spotify_url": "https://open.spotify.com/album/0B2E1w5T7PEbZIctZnnt9K",
+   "link_is_search": false,
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022062d15bea2602a8a2cfe8b7",
+   "blurb": "The middle of the English songwriter's three albums and the most fully arranged: producer Joe Boyd surrounded Drake's guitar with Fairport Convention's rhythm section, Richard Thompson, Robert Kirby's string and brass charts, and John Cale of the Velvet Underground on viola, celeste and organ. Where the debut Five Leaves Left is stark and Pink Moon is completely bare, Bryter Layter leans into jazz horns and even two instrumentals; arranger Kirby said Drake wanted it to evoke Pet Sounds. Drake died in 1974 having seen almost no audience for any of it.",
+   "reception": "The album sold poorly on release and never charted in the UK, but was later ranked No. 245 on Rolling Stone's 500 Greatest Albums of All Time (2003) and No. 23 on Q's 100 Greatest British Albums Ever (2000).",
+   "listened": false,
+   "liked": false
+  }
+ ]
+}

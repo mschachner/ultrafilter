@@ -1,0 +1,12 @@
+{
+ "generated": "2026-12-05T18:30:31.921Z",
+ "config": {
+  "place": "Ithaca",
+  "latitude": 42.444,
+  "longitude": -76.502,
+  "timezone": "America/New_York",
+  "temperatureUnit": "celsius",
+  "windSpeedUnit": "mph",
+  "days": 5
+ }
+}

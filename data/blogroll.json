@@ -1,0 +1,4046 @@
+{
+ "generated": "2026-12-05T18:30:31.201Z",
+ "topics": [
+  {
+   "id": "math",
+   "label": "Mathematics",
+   "color": "#4756A8"
+  },
+  {
+   "id": "sci",
+   "label": "Sciences",
+   "color": "#1F7A70"
+  },
+  {
+   "id": "arthist",
+   "label": "Art history",
+   "color": "#A2731F"
+  },
+  {
+   "id": "arts",
+   "label": "Arts",
+   "color": "#94456F"
+  },
+  {
+   "id": "climate",
+   "label": "Climate",
+   "color": "#557A33"
+  }
+ ],
+ "policy": {
+  "targetSize": 40,
+  "trialDays": 42
+ },
+ "roll": {
+  "updated": "2026-12-04T10:15:35.192Z",
+  "source": "store",
+  "feeds": [
+   {
+    "name": "Joel David Hamkins",
+    "author": "Joel David Hamkins",
+    "site": "https://jdh.hamkins.org",
+    "feed": "https://jdh.hamkins.org/feed/",
+    "topics": [
+     "math"
+    ],
+    "status": "pinned",
+    "added": "2026-09-18",
+    "addedBy": "mark"
+   },
+   {
+    "name": "Combinatorics and more",
+    "author": "Gil Kalai",
+    "site": "https://gilkalai.wordpress.com",
+    "feed": "https://gilkalai.wordpress.com/feed/",
+    "topics": [
+     "math"
+    ],
+    "status": "pinned",
+    "added": "2026-09-18",
+    "addedBy": "mark"
+   },
+   {
+    "name": "What's new",
+    "author": "Terence Tao",
+    "site": "https://terrytao.wordpress.com",
+    "feed": "https://terrytao.wordpress.com/feed/",
+    "topics": [
+     "math"
+    ],
+    "status": "pinned",
+    "added": "2026-09-18",
+    "addedBy": "mark"
+   },
+   {
+    "name": "Azimuth",
+    "author": "John Baez",
+    "site": "https://johncarlosbaez.wordpress.com",
+    "feed": "https://johncarlosbaez.wordpress.com/feed/",
+    "topics": [
+     "math",
+     "climate"
+    ],
+    "status": "pinned",
+    "added": "2026-09-18",
+    "addedBy": "mark"
+   },
+   {
+    "name": "The n-Category Café",
+    "author": "John Baez et al.",
+    "site": "https://golem.ph.utexas.edu/category/",
+    "feed": "https://golem.ph.utexas.edu/category/atom10.xml",
+    "topics": [
+     "math"
+    ],
+    "status": "pinned",
+    "added": "2026-09-18",
+    "addedBy": "mark"
+   },
+   {
+    "name": "Not Even Wrong",
+    "author": "Peter Woit",
+    "site": "https://www.math.columbia.edu/~woit/wordpress/",
+    "feed": "https://www.math.columbia.edu/~woit/wordpress/?feed=rss2",
+    "topics": [
+     "math",
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Peter Cameron's Blog",
+    "author": "Peter Cameron",
+    "site": "https://cameroncounts.wordpress.com",
+    "feed": "https://cameroncounts.wordpress.com/feed/",
+    "topics": [
+     "math"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "In the Pipeline",
+    "author": "Derek Lowe",
+    "site": "https://www.science.org/blogs/pipeline",
+    "feed": "https://www.science.org/blogs/pipeline/feed",
+    "topics": [
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Of Particular Significance",
+    "author": "Matt Strassler",
+    "site": "https://profmattstrassler.com",
+    "feed": "https://profmattstrassler.com/feed/",
+    "topics": [
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Small Things Considered",
+    "author": "Roberto, Christoph et al.",
+    "site": "https://smallthingsconsidered.blog",
+    "feed": "https://smallthingsconsidered.blog/feed/",
+    "topics": [
+     "sci"
+    ],
+    "status": "active",
+    "added": "2026-09-18",
+    "addedBy": "mark"
+   },
+   {
+    "name": "Astrobites",
+    "author": "Astro PhD students",
+    "site": "https://astrobites.org",
+    "feed": "https://astrobites.org/feed/",
+    "topics": [
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Smarthistory",
+    "author": "Harris, Zucker et al.",
+    "site": "https://smarthistory.org",
+    "feed": "https://smarthistory.org/feed/",
+    "altFeeds": [
+     "https://smarthistory.org/?feed=rss2"
+    ],
+    "topics": [
+     "arthist"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Art History News",
+    "author": "Bendor Grosvenor",
+    "site": "https://www.arthistorynews.com",
+    "feed": "https://www.arthistorynews.com/rss/articles.rss",
+    "topics": [
+     "arthist"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Journal18",
+    "author": "Editorial board",
+    "site": "https://www.journal18.org",
+    "feed": "https://www.journal18.org/feed/",
+    "topics": [
+     "arthist"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Observations on Film Art",
+    "author": "Kristin Thompson",
+    "site": "https://www.davidbordwell.net/blog/",
+    "feed": "https://www.davidbordwell.net/blog/feed/",
+    "topics": [
+     "arts"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "The Rest Is Noise",
+    "author": "Alex Ross",
+    "site": "https://therestisnoise.com",
+    "feed": "https://www.therestisnoise.com/atom.xml",
+    "topics": [
+     "arts"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "HowlRound",
+    "author": "Theater commons",
+    "site": "https://howlround.com",
+    "feed": "https://howlround.com/feed",
+    "topics": [
+     "arts"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "DanceViewTimes",
+    "author": "Adams, Cargill, Sum",
+    "site": "https://www.danceviewtimes.net",
+    "feed": "https://www.danceviewtimes.net/feed/",
+    "topics": [
+     "arts"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Two Coats of Paint",
+    "author": "Sharon Butler",
+    "site": "https://twocoatsofpaint.com",
+    "feed": "https://twocoatsofpaint.com/feed/",
+    "topics": [
+     "arts"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "RealClimate",
+    "author": "Climate scientists",
+    "site": "https://www.realclimate.org",
+    "feed": "https://www.realclimate.org/index.php/feed/",
+    "topics": [
+     "climate"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Carbon Brief",
+    "author": "Carbon Brief staff",
+    "site": "https://www.carbonbrief.org",
+    "feed": "https://www.carbonbrief.org/feed/",
+    "topics": [
+     "climate"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Legal Planet",
+    "author": "UCLA/Berkeley law",
+    "site": "https://legal-planet.org",
+    "feed": "https://legal-planet.org/feed/",
+    "topics": [
+     "climate"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Left for the Reader",
+    "author": "Left for the Reader",
+    "site": "https://kkapulkin.github.io/blog/",
+    "feed": "https://kkapulkin.github.io/feed.xml",
+    "topics": [
+     "math"
+    ],
+    "status": "archived",
+    "added": "2026-09-18",
+    "addedBy": "mark",
+    "archived": "2026-10-30",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Spoon & Tamago",
+    "author": "Johnny Waldman",
+    "site": "https://www.spoon-tamago.com/",
+    "feed": "https://spoon-tamago.com/feed/",
+    "topics": [
+     "arts",
+     "arthist"
+    ],
+    "status": "archived",
+    "added": "2026-09-20",
+    "addedBy": "task",
+    "note": "Long-running personal blog on Japanese art, design and craft - fits the ukiyo-e and Japanese-culture thread in the likes",
+    "archived": "2026-11-01",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Shtetl-Optimized",
+    "author": "Scott Aaronson",
+    "site": "https://scottaaronson.blog",
+    "feed": "https://scottaaronson.blog/?feed=rss2",
+    "topics": [
+     "math",
+     "sci"
+    ],
+    "status": "pinned",
+    "added": "2026-09-21",
+    "addedBy": "task",
+    "note": "Scott Aaronson's long-running personal blog on quantum computing, complexity theory and math - matches the logic-leaning wiki likes"
+   },
+   {
+    "name": "The Climate Brink",
+    "author": "Zeke Hausfather & Andrew Dessler",
+    "site": "https://www.theclimatebrink.com",
+    "feed": "https://www.theclimatebrink.com/feed",
+    "topics": [
+     "climate"
+    ],
+    "status": "archived",
+    "added": "2026-09-22",
+    "addedBy": "task",
+    "note": "Two climate scientists writing plainly about warming trends and climate risk, posting steadily",
+    "archived": "2026-11-03",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "John D. Cook",
+    "author": "John D. Cook",
+    "site": "https://www.johndcook.com/blog/",
+    "feed": "https://www.johndcook.com/blog/feed/",
+    "topics": [
+     "math",
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-09-23",
+    "addedBy": "task",
+    "note": "Daily short essays on applied math, probability and computation from a consultant mathematician, posting for nearly two decades",
+    "archived": "2026-09-24",
+    "archivedBy": "mark",
+    "reason": "removed"
+   },
+   {
+    "name": "Lines and Colors",
+    "author": "Charley Parker",
+    "site": "https://linesandcolors.com/",
+    "feed": "https://linesandcolors.com/feed/",
+    "topics": [
+     "arthist",
+     "arts"
+    ],
+    "status": "active",
+    "added": "2026-09-24",
+    "addedBy": "task",
+    "note": "Charley Parker's long-running blog on painting, drawing and illustration, one artwork at a time - fits the Impressionist likes"
+   },
+   {
+    "name": "The Renaissance Mathematicus",
+    "author": "Thony Christie",
+    "site": "https://thonyc.wordpress.com",
+    "feed": "https://thonyc.wordpress.com/feed/",
+    "topics": [
+     "math",
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-09-25",
+    "addedBy": "task",
+    "note": "Thony Christie's long-running history of mathematics and science blog - fits the Lakatos/Turing history-of-ideas thread in the likes",
+    "archived": "2026-11-09",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Logic Matters",
+    "author": "Peter Smith",
+    "site": "https://www.logicmatters.net/blog/",
+    "feed": "https://www.logicmatters.net/blog/index.xml",
+    "topics": [
+     "math"
+    ],
+    "status": "archived",
+    "added": "2026-09-27",
+    "addedBy": "task",
+    "note": "Peter Smith's logic blog - proof theory, Godel and philosophy of logic, matching the set-theory and logic likes",
+    "archived": "2026-11-09",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "In the Dark",
+    "author": "Peter Coles",
+    "site": "https://telescoper.blog/",
+    "feed": "https://telescoper.blog/feed/",
+    "topics": [
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-09-28",
+    "addedBy": "task",
+    "note": "Peter Coles's daily astrophysics-and-everything blog, posting since 2008 - cosmology, open-access publishing, music and mathematics on the side",
+    "archived": "2026-11-09",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Sustainability by Numbers",
+    "author": "Hannah Ritchie",
+    "site": "https://hannahritchie.substack.com",
+    "feed": "https://www.sustainabilitybynumbers.com/feed",
+    "topics": [
+     "climate",
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-09-29",
+    "addedBy": "task",
+    "note": "Hannah Ritchie's data-driven essays on climate, energy and environment - concrete numbers over doom, posting steadily",
+    "archived": "2026-11-10",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "The Honest Broker",
+    "author": "Ted Gioia",
+    "site": "https://www.honest-broker.com",
+    "feed": "https://www.honest-broker.com/feed",
+    "topics": [
+     "arts"
+    ],
+    "status": "archived",
+    "added": "2026-09-30",
+    "addedBy": "task",
+    "note": "Ted Gioia, the jazz critic and music historian, on music, culture and the state of the arts - fits the daily-jazz-album habit",
+    "archived": "2026-11-11",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "The Frame Blog",
+    "author": "Lynn Roberts",
+    "site": "https://theframeblog.com/",
+    "feed": "https://theframeblog.com/feed/",
+    "topics": [
+     "arthist"
+    ],
+    "status": "archived",
+    "added": "2026-10-01",
+    "addedBy": "task",
+    "note": "Lynn Roberts's specialist online magazine on the history of picture frames, 13th century to today - active, scholarly and visual, in research partnership with the National Gallery",
+    "archived": "2026-11-12",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "11011110",
+    "author": "David Eppstein",
+    "site": "https://11011110.github.io/blog/",
+    "feed": "https://11011110.github.io/blog/feed.xml",
+    "topics": [
+     "math"
+    ],
+    "status": "archived",
+    "added": "2026-10-02",
+    "addedBy": "task",
+    "note": "David Eppstein's combinatorics and computational geometry blog - matches the liked graph-theory articles (circle packing, pseudoforest, Keller's conjecture)",
+    "archived": "2026-11-15",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "VolcanoCafe",
+    "author": "Albert Zijlstra et al.",
+    "site": "https://www.volcanocafe.org/",
+    "feed": "https://www.volcanocafe.org/feed/",
+    "topics": [
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-10-04",
+    "addedBy": "task",
+    "note": "Small-group volcanology blog, active weekly - ties to the liked Misti article and the earth-science thread in the wiki likes",
+    "archived": "2026-11-15",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Volts",
+    "author": "David Roberts",
+    "site": "https://www.volts.wtf",
+    "feed": "https://www.volts.wtf/feed",
+    "topics": [
+     "climate"
+    ],
+    "status": "archived",
+    "added": "2026-10-05",
+    "addedBy": "task",
+    "note": "David Roberts's clean-energy and climate-politics newsletter - deep, plainspoken explainers on decarbonization, posting weekly",
+    "archived": "2026-11-16",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Paint Here",
+    "author": "James Gurney",
+    "site": "https://jamesgurney.substack.com",
+    "feed": "https://jamesgurney.substack.com/feed",
+    "topics": [
+     "arts",
+     "arthist"
+    ],
+    "status": "archived",
+    "added": "2026-10-06",
+    "addedBy": "task",
+    "note": "James Gurney, the Dinotopia painter, writing weekly on painting practice, light and art history - continues his long-running Gurney Journey blog",
+    "archived": "2026-11-17",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Computational Complexity",
+    "author": "Lance Fortnow & Bill Gasarch",
+    "site": "https://blog.computationalcomplexity.org/",
+    "feed": "https://blog.computationalcomplexity.org/feeds/posts/default",
+    "topics": [
+     "math"
+    ],
+    "status": "archived",
+    "added": "2026-10-07",
+    "addedBy": "task",
+    "note": "Fortnow and Gasarch's long-running computational complexity blog, posting weekly - matches the logic and combinatorics thread in the wiki likes",
+    "archived": "2026-11-18",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Tetrapod Zoology",
+    "author": "Darren Naish",
+    "site": "https://tetzoo.com/",
+    "feed": "https://tetzoo.com/blog?format=rss",
+    "topics": [
+     "sci"
+    ],
+    "status": "archived",
+    "added": "2026-10-08",
+    "addedBy": "task",
+    "note": "Darren Naish's long-running zoology blog - vertebrate natural history and palaeontology, matching the tardigrade and microbiology likes",
+    "archived": "2026-11-19",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Art Herstory",
+    "author": "Erika Gaffney & guest scholars",
+    "site": "https://artherstory.net/",
+    "feed": "https://artherstory.net/feed/",
+    "topics": [
+     "arthist"
+    ],
+    "status": "archived",
+    "added": "2026-10-09",
+    "addedBy": "task",
+    "note": "Erika Gaffney's blog on early modern women artists, with guest essays by scholars - active monthly and adjacent to the liked art-history reading",
+    "archived": "2026-11-20",
+    "archivedBy": "task",
+    "reason": "no liked posts in 42 days"
+   },
+   {
+    "name": "Transitional Technology",
+    "author": "Ethan Iverson",
+    "site": "https://iverson.substack.com/",
+    "feed": "https://iverson.substack.com/feed",
+    "topics": [
+     "arts"
+    ],
+    "status": "active",
+    "added": "2026-10-30",
+    "addedBy": "task",
+    "note": "Ethan Iverson, pianist formerly of The Bad Plus, writing deeply on jazz and classical music - continues his Do the Math blog, fits the daily-album habit"
+   },
+   {
+    "name": "Tanya Khovanova's Math Blog",
+    "author": "Tanya Khovanova",
+    "site": "https://blog.tanyakhovanova.com/",
+    "feed": "https://blog.tanyakhovanova.com/feed/",
+    "topics": [
+     "math"
+    ],
+    "status": "active",
+    "added": "2026-11-01",
+    "addedBy": "task",
+    "note": "Tanya Khovanova's long-running recreational math blog - puzzles, integer sequences and OEIS curiosities, matching the liked OEIS and puzzle-flavored wiki entries"
+   },
+   {
+    "name": "The Public Domain Review",
+    "author": "Adam Green et al.",
+    "site": "",
+    "feed": "https://publicdomainreview.org/rss.xml",
+    "topics": [
+     "arthist",
+     "arts"
+    ],
+    "status": "active",
+    "added": "2026-11-02",
+    "addedBy": "task",
+    "note": "Small editorial team publishing essays and curiosities from the history of art, literature and ideas - fits the Lines and Colors likes and the art-history thread"
+   },
+   {
+    "name": "Bad Astronomy",
+    "author": "Phil Plait",
+    "site": "https://badastronomy.beehiiv.com/",
+    "feed": "https://rss.beehiiv.com/feeds/t0Uscv6JDz.xml",
+    "topics": [
+     "sci"
+    ],
+    "status": "active",
+    "added": "2026-11-03",
+    "addedBy": "task",
+    "note": "Phil Plait's long-running astronomy newsletter, posting several times a week - approachable deep dives on planets, comets and the night sky"
+   },
+   {
+    "name": "The Crucial Years",
+    "author": "Bill McKibben",
+    "site": "https://billmckibben.substack.com",
+    "feed": "https://billmckibben.substack.com/feed",
+    "topics": [
+     "climate"
+    ],
+    "status": "active",
+    "added": "2026-11-04",
+    "addedBy": "task",
+    "note": "Bill McKibben's weekly newsletter on the climate fight and clean energy - a veteran voice, posting steadily"
+   },
+   {
+    "name": "Muddy Colors",
+    "author": "Dan dos Santos et al.",
+    "site": "https://www.muddycolors.com/",
+    "feed": "https://www.muddycolors.com/feed/",
+    "topics": [
+     "arts",
+     "arthist"
+    ],
+    "status": "active",
+    "added": "2026-11-05",
+    "addedBy": "task",
+    "note": "Group blog by working illustrators on craft, process and picture-making - fits the liked Lines and Colors drawing posts"
+   },
+   {
+    "name": "The Universe of Discourse",
+    "author": "Mark Dominus",
+    "site": "https://blog.plover.com/",
+    "feed": "https://blog.plover.com/index.rss",
+    "topics": [
+     "math"
+    ],
+    "status": "active",
+    "added": "2026-11-09",
+    "addedBy": "task",
+    "note": "Mark Dominus's long-running math-and-everything blog - combinatorics, number curiosities and etymology, matching the OEIS and puzzle likes"
+   },
+   {
+    "name": "Scientist Sees Squirrel",
+    "author": "Stephen Heard",
+    "site": "https://scientistseessquirrel.wordpress.com",
+    "feed": "https://scientistseessquirrel.wordpress.com/feed/",
+    "topics": [
+     "sci"
+    ],
+    "status": "active",
+    "added": "2026-11-10",
+    "addedBy": "task",
+    "note": "Stephen Heard, an evolutionary ecologist, writing weekly on ecology, insects and the practice of science - fits the natural-history likes alongside Small Things Considered"
+   },
+   {
+    "name": "A Closer Listen",
+    "author": "Richard Allen et al.",
+    "site": "https://acloserlisten.com/",
+    "feed": "https://acloserlisten.com/feed/",
+    "topics": [
+     "arts"
+    ],
+    "status": "active",
+    "added": "2026-11-11",
+    "addedBy": "task",
+    "note": "Small-team review site for instrumental and experimental music - ambient, modern composition, field recordings - posting daily, squarely in the focus-album lane"
+   },
+   {
+    "name": "Making A Mark",
+    "author": "Katherine Tyrrell",
+    "site": "https://makingamark.blogspot.com/",
+    "feed": "https://makingamark.blogspot.com/feeds/posts/default",
+    "topics": [
+     "arts",
+     "arthist"
+    ],
+    "status": "active",
+    "added": "2026-11-12",
+    "addedBy": "task",
+    "note": "Katherine Tyrrell's long-running blog on drawing, painting and the art world - practical and review-driven, next to the liked Lines and Colors posts"
+   },
+   {
+    "name": "The Eyewall",
+    "author": "Eric Berger & Matt Lanza",
+    "site": "https://theeyewall.com/",
+    "feed": "https://theeyewall.com/feed/",
+    "topics": [
+     "climate",
+     "sci"
+    ],
+    "status": "active",
+    "added": "2026-11-15",
+    "addedBy": "task",
+    "note": "Eric Berger and Matt Lanza's hurricane and extreme-weather blog, posting weekly - pairs with the liked hurricane-season wiki reading"
+   },
+   {
+    "name": "The Eclectic Light Company",
+    "author": "Howard Oakley",
+    "site": "https://eclecticlight.co",
+    "feed": "https://eclecticlight.co/feed/",
+    "topics": [
+     "arthist"
+    ],
+    "status": "active",
+    "added": "2026-11-16",
+    "addedBy": "task",
+    "note": "Howard Oakley's daily blog - his painting series on Impressionists and narrative art sits right next to the liked Lines and Colors posts"
+   },
+   {
+    "name": "The Aperiodical",
+    "author": "Katie Steckles, Christian Lawson-Perfect & Peter Rowlett",
+    "site": "https://aperiodical.com/",
+    "feed": "https://aperiodical.com/feed/rss/",
+    "topics": [
+     "math"
+    ],
+    "status": "active",
+    "added": "2026-11-17",
+    "addedBy": "task",
+    "note": "Small-team recreational maths blog, posting weekly - puzzles, sequences and mathsy ephemera, matching the OEIS and puzzle-flavored likes"
+   },
+   {
+    "name": "Colossal",
+    "author": "Christopher Jobson et al.",
+    "site": "https://www.thisiscolossal.com/",
+    "feed": "https://www.thisiscolossal.com/feed/",
+    "topics": [
+     "arts"
+    ],
+    "status": "active",
+    "added": "2026-11-18",
+    "addedBy": "task",
+    "note": "Small-team daily blog on contemporary art, craft and visual culture - one striking project at a time, next to the liked Lines and Colors posts"
+   },
+   {
+    "name": "The Last Word On Nothing",
+    "author": "Ann Finkbeiner et al.",
+    "site": "https://lastwordonnothing.com/",
+    "feed": "https://www.lastwordonnothing.com/feed/",
+    "topics": [
+     "sci"
+    ],
+    "status": "active",
+    "added": "2026-11-19",
+    "addedBy": "task",
+    "note": "Group blog by a rotating cast of veteran science writers - short personal essays on nature and the practice of science, posting several times a week"
+   },
+   {
+    "name": "Machine Logic",
+    "author": "Lawrence C. Paulson",
+    "site": "",
+    "feed": "https://lawrencecpaulson.github.io/feed.xml",
+    "topics": [
+     "math"
+    ],
+    "status": "active",
+    "added": "2026-11-20",
+    "addedBy": "task",
+    "note": "Lawrence Paulson, creator of Isabelle, writing weekly on logic, formal proof and foundations - matches the set-theory and logic likes"
+   },
+   {
+    "name": "Talking Climate",
+    "author": "Katharine Hayhoe",
+    "site": "https://www.talkingclimate.ca/",
+    "feed": "https://www.talkingclimate.ca/feed",
+    "topics": [
+     "climate"
+    ],
+    "status": "active",
+    "added": "2026-11-22",
+    "addedBy": "task",
+    "note": "Katharine Hayhoe's weekly newsletter pairing climate science with practical hope - good news, hard news and what to do, posting every week"
+   },
+   {
+    "name": "The History Blog",
+    "author": "Livius Drusus",
+    "site": "",
+    "feed": "https://www.thehistoryblog.com/feed",
+    "topics": [
+     "arthist"
+    ],
+    "status": "active",
+    "added": "2026-11-23",
+    "addedBy": "task",
+    "note": "One-person daily blog on art and archaeology finds - a new discovery, artifact or restoration each day, next to the liked Lines and Colors posts"
+   },
+   {
+    "name": "The Prairie Ecologist",
+    "author": "Chris Helzer",
+    "site": "https://prairieecologist.com/",
+    "feed": "https://prairieecologist.com/feed/",
+    "topics": [
+     "sci"
+    ],
+    "status": "active",
+    "added": "2026-11-24",
+    "addedBy": "task",
+    "note": "Chris Helzer's weekly prairie ecology blog - essays and photography on grassland plants, insects and land stewardship, beside the liked natural-history posts"
+   },
+   {
+    "name": "Igor Pak's blog",
+    "author": "Igor Pak",
+    "site": "https://igorpak.wordpress.com/",
+    "feed": "https://igorpak.wordpress.com/feed/",
+    "topics": [
+     "math"
+    ],
+    "status": "active",
+    "added": "2026-11-25",
+    "addedBy": "task",
+    "note": "Igor Pak, UCLA combinatorialist, writing essays on combinatorics, conjectures and mathematical life - matches the liked combinatorics and Erdos-flavored wiki entries"
+   },
+   {
+    "name": "The Marginalian",
+    "author": "Maria Popova",
+    "site": "https://www.themarginalian.org",
+    "feed": "https://www.themarginalian.org/feed/",
+    "topics": [
+     "arts",
+     "arthist"
+    ],
+    "status": "active",
+    "added": "2026-11-26",
+    "addedBy": "task",
+    "note": "Maria Popova's long-running one-person blog of essays drawing on literature, art and science - sits beside the liked Public Domain Review-style art and ideas reading"
+   },
+   {
+    "name": "Asaf Karagila",
+    "author": "Asaf Karagila",
+    "site": "https://karagila.org/",
+    "feed": "http://karagila.org/feed.xml",
+    "topics": [
+     "math"
+    ],
+    "status": "active",
+    "added": "2026-11-27",
+    "addedBy": "task",
+    "note": "Asaf Karagila, set theorist, blogging on set theory, choice and the maths world - squarely matching the Cantor's Attic and set-theory likes"
+   },
+   {
+    "name": "Aquarium Drunkard",
+    "author": "Justin Gage et al.",
+    "site": "https://aquariumdrunkard.com",
+    "feed": "https://aquariumdrunkard.com/feed/",
+    "topics": [
+     "arts"
+    ],
+    "status": "active",
+    "added": "2026-11-29",
+    "addedBy": "task",
+    "note": "Long-running small-team music blog of psych, soul, jazz and reissue deep dives - squarely in the daily-album lane beside the liked soul and funk listening"
+   },
+   {
+    "name": "Skulls in the Stars",
+    "author": "Greg Gbur",
+    "site": "https://skullsinthestars.com/",
+    "feed": "https://skullsinthestars.com/feed/",
+    "topics": [
+     "sci"
+    ],
+    "status": "active",
+    "added": "2026-11-30",
+    "addedBy": "task",
+    "note": "Greg Gbur, optical physicist, blogging weekly on physics, optics and the history of science - curiosity-cabinet pieces beside the liked microbiology and natural-history posts"
+   },
+   {
+    "name": "Open Mind",
+    "author": "Tamino (Grant Foster)",
+    "site": "https://tamino.wordpress.com/",
+    "feed": "https://tamino.wordpress.com/feed/",
+    "topics": [
+     "climate"
+    ],
+    "status": "active",
+    "added": "2026-12-01",
+    "addedBy": "task",
+    "note": "Statistician Grant Foster's climate-data blog - rigorous time-series analysis of temperature and sea-level records, a math-first take on climate for the set-theory crowd"
+   },
+   {
+    "name": "My Daily Art Display",
+    "author": "My Daily Art Display",
+    "site": "https://mydailyartdisplay.uk/",
+    "feed": "https://mydailyartdisplay.uk/feed/",
+    "topics": [
+     "arthist"
+    ],
+    "status": "active",
+    "added": "2026-12-02",
+    "addedBy": "task",
+    "note": "One-person blog of long essays on a single painter or painting at a time, still posting after 15 years - sits right beside the liked Lines and Colors art history reading"
+   },
+   {
+    "name": "Chalkdust",
+    "author": "Chalkdust team",
+    "site": "https://chalkdustmagazine.com/",
+    "feed": "https://chalkdustmagazine.com/feed/",
+    "topics": [
+     "math"
+    ],
+    "status": "active",
+    "added": "2026-12-03",
+    "addedBy": "task",
+    "note": "Volunteer-run magazine for the mathematically curious - puzzles, features and interviews, right beside the liked Aperiodical and OEIS reading"
+   },
+   {
+    "name": "Flow State",
+    "author": "Flow State",
+    "site": "https://www.flowstate.fm/",
+    "feed": "https://www.flowstate.fm/feed",
+    "topics": [
+     "arts"
+    ],
+    "status": "active",
+    "added": "2026-12-04",
+    "addedBy": "task",
+    "note": "Daily newsletter recommending instrumental music for deep work - one artist per issue, squarely beside the focus-album habit and A Closer Listen"
+   }
+  ]
+ },
+ "feedsTotal": 36,
+ "feedsOk": 36,
+ "feeds": [
+  {
+   "name": "Joel David Hamkins",
+   "author": "Joel David Hamkins",
+   "site": "https://jdh.hamkins.org",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "pinned",
+   "added": "2026-09-18",
+   "addedBy": "mark",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Combinatorics and more",
+   "author": "Gil Kalai",
+   "site": "https://gilkalai.wordpress.com",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "pinned",
+   "added": "2026-09-18",
+   "addedBy": "mark",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "What's new",
+   "author": "Terence Tao",
+   "site": "https://terrytao.wordpress.com",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "pinned",
+   "added": "2026-09-18",
+   "addedBy": "mark",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Azimuth",
+   "author": "John Baez",
+   "site": "https://johncarlosbaez.wordpress.com",
+   "topics": [
+    "math",
+    "climate"
+   ],
+   "rollStatus": "pinned",
+   "added": "2026-09-18",
+   "addedBy": "mark",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "The n-Category Café",
+   "author": "John Baez et al.",
+   "site": "https://golem.ph.utexas.edu/category/",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "pinned",
+   "added": "2026-09-18",
+   "addedBy": "mark",
+   "status": "ok",
+   "count": 8,
+   "source": "feedly",
+   "error": null
+  },
+  {
+   "name": "Small Things Considered",
+   "author": "Roberto, Christoph et al.",
+   "site": "https://smallthingsconsidered.blog",
+   "topics": [
+    "sci"
+   ],
+   "rollStatus": "active",
+   "added": "2026-09-18",
+   "addedBy": "mark",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Shtetl-Optimized",
+   "author": "Scott Aaronson",
+   "site": "https://scottaaronson.blog",
+   "topics": [
+    "math",
+    "sci"
+   ],
+   "rollStatus": "pinned",
+   "added": "2026-09-21",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Lines and Colors",
+   "author": "Charley Parker",
+   "site": "https://linesandcolors.com/",
+   "topics": [
+    "arthist",
+    "arts"
+   ],
+   "rollStatus": "active",
+   "added": "2026-09-24",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 6,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Transitional Technology",
+   "author": "Ethan Iverson",
+   "site": "https://iverson.substack.com/",
+   "topics": [
+    "arts"
+   ],
+   "rollStatus": "active",
+   "added": "2026-10-30",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Tanya Khovanova's Math Blog",
+   "author": "Tanya Khovanova",
+   "site": "https://blog.tanyakhovanova.com/",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-01",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "The Public Domain Review",
+   "author": "Adam Green et al.",
+   "site": "",
+   "topics": [
+    "arthist",
+    "arts"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-02",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "feedly",
+   "error": null
+  },
+  {
+   "name": "Bad Astronomy",
+   "author": "Phil Plait",
+   "site": "https://badastronomy.beehiiv.com/",
+   "topics": [
+    "sci"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-03",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "The Crucial Years",
+   "author": "Bill McKibben",
+   "site": "https://billmckibben.substack.com",
+   "topics": [
+    "climate"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-04",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Muddy Colors",
+   "author": "Dan dos Santos et al.",
+   "site": "https://www.muddycolors.com/",
+   "topics": [
+    "arts",
+    "arthist"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-05",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "The Universe of Discourse",
+   "author": "Mark Dominus",
+   "site": "https://blog.plover.com/",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-09",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "feedly",
+   "error": null
+  },
+  {
+   "name": "Scientist Sees Squirrel",
+   "author": "Stephen Heard",
+   "site": "https://scientistseessquirrel.wordpress.com",
+   "topics": [
+    "sci"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-10",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "A Closer Listen",
+   "author": "Richard Allen et al.",
+   "site": "https://acloserlisten.com/",
+   "topics": [
+    "arts"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-11",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Making A Mark",
+   "author": "Katherine Tyrrell",
+   "site": "https://makingamark.blogspot.com/",
+   "topics": [
+    "arts",
+    "arthist"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-12",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "feedly",
+   "error": null
+  },
+  {
+   "name": "The Eyewall",
+   "author": "Eric Berger & Matt Lanza",
+   "site": "https://theeyewall.com/",
+   "topics": [
+    "climate",
+    "sci"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-15",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 5,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "The Eclectic Light Company",
+   "author": "Howard Oakley",
+   "site": "https://eclecticlight.co",
+   "topics": [
+    "arthist"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-16",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "The Aperiodical",
+   "author": "Katie Steckles, Christian Lawson-Perfect & Peter Rowlett",
+   "site": "https://aperiodical.com/",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-17",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Colossal",
+   "author": "Christopher Jobson et al.",
+   "site": "https://www.thisiscolossal.com/",
+   "topics": [
+    "arts"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-18",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "The Last Word On Nothing",
+   "author": "Ann Finkbeiner et al.",
+   "site": "https://lastwordonnothing.com/",
+   "topics": [
+    "sci"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-19",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Machine Logic",
+   "author": "Lawrence C. Paulson",
+   "site": "",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-20",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "feedly",
+   "error": null
+  },
+  {
+   "name": "Talking Climate",
+   "author": "Katharine Hayhoe",
+   "site": "https://www.talkingclimate.ca/",
+   "topics": [
+    "climate"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-22",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "The History Blog",
+   "author": "Livius Drusus",
+   "site": "",
+   "topics": [
+    "arthist"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-23",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "feedly",
+   "error": null
+  },
+  {
+   "name": "The Prairie Ecologist",
+   "author": "Chris Helzer",
+   "site": "https://prairieecologist.com/",
+   "topics": [
+    "sci"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-24",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 2,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Igor Pak's blog",
+   "author": "Igor Pak",
+   "site": "https://igorpak.wordpress.com/",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-25",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 2,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "The Marginalian",
+   "author": "Maria Popova",
+   "site": "https://www.themarginalian.org",
+   "topics": [
+    "arts",
+    "arthist"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-26",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Asaf Karagila",
+   "author": "Asaf Karagila",
+   "site": "https://karagila.org/",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-27",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 4,
+   "source": "feedly",
+   "error": null
+  },
+  {
+   "name": "Aquarium Drunkard",
+   "author": "Justin Gage et al.",
+   "site": "https://aquariumdrunkard.com",
+   "topics": [
+    "arts"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-29",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Skulls in the Stars",
+   "author": "Greg Gbur",
+   "site": "https://skullsinthestars.com/",
+   "topics": [
+    "sci"
+   ],
+   "rollStatus": "active",
+   "added": "2026-11-30",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Open Mind",
+   "author": "Tamino (Grant Foster)",
+   "site": "https://tamino.wordpress.com/",
+   "topics": [
+    "climate"
+   ],
+   "rollStatus": "active",
+   "added": "2026-12-01",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "My Daily Art Display",
+   "author": "My Daily Art Display",
+   "site": "https://mydailyartdisplay.uk/",
+   "topics": [
+    "arthist"
+   ],
+   "rollStatus": "active",
+   "added": "2026-12-02",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Chalkdust",
+   "author": "Chalkdust team",
+   "site": "https://chalkdustmagazine.com/",
+   "topics": [
+    "math"
+   ],
+   "rollStatus": "active",
+   "added": "2026-12-03",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  },
+  {
+   "name": "Flow State",
+   "author": "Flow State",
+   "site": "https://www.flowstate.fm/",
+   "topics": [
+    "arts"
+   ],
+   "rollStatus": "active",
+   "added": "2026-12-04",
+   "addedBy": "task",
+   "status": "ok",
+   "count": 8,
+   "source": "direct",
+   "error": null
+  }
+ ],
+ "posts": [
+  {
+   "title": "Aperiodical News Roundup – November 2026",
+   "link": "https://aperiodical.com/2026/12/aperiodical-news-roundup-november-2026/",
+   "date": "2026-12-05T13:29:00.000Z",
+   "feed": "The Aperiodical",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "In memoriam Claude Monet, the last French Impressionist 1",
+   "link": "https://eclecticlight.co/2026/12/05/in-memoriam-claude-monet-the-last-french-impressionist-1/",
+   "date": "2026-12-05T12:30:00.000Z",
+   "feed": "The Eclectic Light Company",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Uncertain 1.5",
+   "link": "https://tamino.wordpress.com/2026/12/05/uncertain-1-5/",
+   "date": "2026-12-05T11:35:27.000Z",
+   "feed": "Open Mind",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Saturday Mac riddles 389",
+   "link": "https://eclecticlight.co/2026/12/05/saturday-mac-riddles-389/",
+   "date": "2026-12-05T09:00:00.000Z",
+   "feed": "The Eclectic Light Company",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Guardia Civil officer finds Bronze Age warrior stele in Spain",
+   "link": "https://www.thehistoryblog.com/archives/77509",
+   "date": "2026-12-05T08:28:19.000Z",
+   "feed": "The History Blog",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "This week’s apocalypse: Encryption",
+   "link": "https://eclecticlight.co/2026/12/05/this-weeks-apocalypse-encryption/",
+   "date": "2026-12-05T08:00:00.000Z",
+   "feed": "The Eclectic Light Company",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein",
+   "link": "https://www.themarginalian.org/2026/12/04/kindness/",
+   "date": "2026-12-05T03:16:32.000Z",
+   "feed": "The Marginalian",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "ACL 2026 ~ The Year’s Best Ukrainian Music",
+   "link": "https://acloserlisten.com/2026/12/05/acl-2026-the-years-best-ukrainian-music/",
+   "date": "2026-12-05T00:01:27.000Z",
+   "feed": "A Closer Listen",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "New SAIR competition: the Understanding challenge",
+   "link": "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/",
+   "date": "2026-12-04T22:12:00.000Z",
+   "feed": "What's new",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman",
+   "link": "https://scottaaronson.blog/?p=10448",
+   "date": "2026-12-04T17:57:46.000Z",
+   "feed": "Shtetl-Optimized",
+   "topics": [
+    "math",
+    "sci"
+   ]
+  },
+  {
+   "title": "‘Vanguardistas’ Celebrates 70+ Women Artists Across 100 Years of Latin American History",
+   "link": "https://www.thisiscolossal.com/2026/12/vanguardistas-latin-american-women-artists-book/",
+   "date": "2026-12-04T16:43:41.000Z",
+   "feed": "Colossal",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Aquarium Drunkard Book Club :: Chapter 39",
+   "link": "https://aquariumdrunkard.com/2026/12/04/aquarium-drunkard-book-club-chapter-39/",
+   "date": "2026-12-04T14:30:00.000Z",
+   "feed": "Aquarium Drunkard",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Boris With Michio Kurihara :: Live At Fever 20181229",
+   "link": "https://aquariumdrunkard.com/2026/12/04/boris-with-michio-kurihara-live-at-fever-20181229/",
+   "date": "2026-12-04T14:00:00.000Z",
+   "feed": "Aquarium Drunkard",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Thomas Seddon’s brief travels",
+   "link": "https://eclecticlight.co/2026/12/04/thomas-seddons-brief-travels/",
+   "date": "2026-12-04T12:30:00.000Z",
+   "feed": "The Eclectic Light Company",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "What To Do When All the Leaves Are Brown and the Sky Is Gray",
+   "link": "https://lastwordonnothing.com/2026/12/04/what-to-do-when-all-the-leaves-are-brown-and-the-sky-is-gray/?pk_campaign=feed&#038;pk_kwd=what-to-do-when-all-the-leaves-are-brown-and-the-sky-is-gray",
+   "date": "2026-12-04T09:22:00.000Z",
+   "feed": "The Last Word On Nothing",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Jamaica Suk",
+   "link": "https://www.flowstate.fm/p/jamaica-suk",
+   "date": "2026-12-04T08:02:01.000Z",
+   "feed": "Flow State",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Worcestershire museum acquires largest hoard from reign of Nero",
+   "link": "https://www.thehistoryblog.com/archives/77504",
+   "date": "2026-12-04T07:45:50.000Z",
+   "feed": "The History Blog",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "iCloud Drive, File Provider and FPCK",
+   "link": "https://eclecticlight.co/2026/12/04/icloud-drive-file-provider-and-fpck/",
+   "date": "2026-12-04T07:30:00.000Z",
+   "feed": "The Eclectic Light Company",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "ACL 2026 ~ The Happiest Music of the Year",
+   "link": "https://acloserlisten.com/2026/12/04/acl-2026-the-happiest-music-of-the-year/",
+   "date": "2026-12-04T00:01:30.000Z",
+   "feed": "A Closer Listen",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "California storm moves along after dumping, as active weather will continue across the country",
+   "link": "https://theeyewall.com/california-storm-moves-along-after-dumping-as-active-weather-will-continue-across-the-country/",
+   "date": "2026-12-03T21:49:36.000Z",
+   "feed": "The Eyewall",
+   "topics": [
+    "climate",
+    "sci"
+   ]
+  },
+  {
+   "title": "Facebook trolls explain climate change to a climate scientist",
+   "link": "https://www.talkingclimate.ca/p/facebook-trolls-explain-climate-change",
+   "date": "2026-12-03T21:19:50.000Z",
+   "feed": "Talking Climate",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Take a ‘Heat Check’ in Jorge Mañes Rubio’s Game of Basketball Made of Glass",
+   "link": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/",
+   "date": "2026-12-03T20:00:00.000Z",
+   "feed": "Colossal",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "60+ Artists Ignite Joy Machine’s Annual Matchbox Exhibition",
+   "link": "https://www.thisiscolossal.com/2026/12/general-strike-2-matchbox-exhibition-joy-machine/",
+   "date": "2026-12-03T18:51:25.000Z",
+   "feed": "Colossal",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Who owns the embedding of your mathematics?",
+   "link": "https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/",
+   "date": "2026-12-03T17:22:28.000Z",
+   "feed": "What's new",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "The Anonymous Project Celebrates the Amateur Snapshot",
+   "link": "https://www.thisiscolossal.com/2026/12/the-anonymous-project-lee-shulman-martin-parr-amateur-photography/",
+   "date": "2026-12-03T16:20:33.000Z",
+   "feed": "Colossal",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Gaia’s gold mine: Mapping nearly three BILLION stars and galaxies",
+   "link": "https://badastronomy.beehiiv.com/p/gaia-s-gold-mine-mapping-nearly-three-billion-stars-and-galaxies",
+   "date": "2026-12-03T15:00:00.000Z",
+   "feed": "Bad Astronomy",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "What It’s Like to Be an Owl",
+   "link": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
+   "date": "2026-12-03T14:51:42.000Z",
+   "feed": "The Marginalian",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Review: Royal Institute of Oil Painters Annual Exhibition 2026",
+   "link": "https://makingamark.blogspot.com/2026/12/review-royal-institute-of-oil-painters-annual-exhibition-2026.html",
+   "date": "2026-12-03T14:39:13.014Z",
+   "feed": "Making A Mark",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Warehouse: Songs and Stories At 40 – A Premature End to an Era of Possibilities",
+   "link": "https://aquariumdrunkard.com/2026/12/03/warehouse-songs-and-stories-at-40-a-premature-end-to-an-era-of-possibilities/",
+   "date": "2026-12-03T14:00:00.000Z",
+   "feed": "Aquarium Drunkard",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Naomie Klaus :: Can I Be Your Geisha?",
+   "link": "https://aquariumdrunkard.com/2026/12/03/naomie-klaus-can-i-be-your-geisha/",
+   "date": "2026-12-03T13:00:00.000Z",
+   "feed": "Aquarium Drunkard",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Painting with impaired vision: Edvard Munch",
+   "link": "https://eclecticlight.co/2026/12/03/painting-with-impaired-vision-edvard-munch/",
+   "date": "2026-12-03T12:30:00.000Z",
+   "feed": "The Eclectic Light Company",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Greg Foat",
+   "link": "https://www.flowstate.fm/p/greg-foat-6b2",
+   "date": "2026-12-03T09:15:31.000Z",
+   "feed": "Flow State",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Find Your Color",
+   "link": "https://smallthingsconsidered.blog/schaechter/2026/12/find-your-color/",
+   "date": "2026-12-03T09:00:00.000Z",
+   "feed": "Small Things Considered",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Check, repair and maintain your startup disk",
+   "link": "https://eclecticlight.co/2026/12/03/check-repair-and-maintain-your-startup-disk/",
+   "date": "2026-12-03T07:30:00.000Z",
+   "feed": "The Eclectic Light Company",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "13th c. wood statue stolen by Belgian Lupin returned to Spain",
+   "link": "https://www.thehistoryblog.com/archives/77499",
+   "date": "2026-12-03T06:26:54.000Z",
+   "feed": "The History Blog",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "The Aquarium Drunkard Show: SIRIUS/XMU (7pm PST, Channel 35)",
+   "link": "https://aquariumdrunkard.com/2026/12/02/the-aquarium-drunkard-show-sirius-xmu-7pm-pst-channel-35-155/",
+   "date": "2026-12-03T02:00:00.000Z",
+   "feed": "Aquarium Drunkard",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "ACL 2026 ~ The Year’s Best Music Videos",
+   "link": "https://acloserlisten.com/2026/12/03/acl-2026-the-years-best-music-videos/",
+   "date": "2026-12-03T00:01:01.000Z",
+   "feed": "A Closer Listen",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Even more of my interviews and talks",
+   "link": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/",
+   "date": "2026-12-02T23:04:27.000Z",
+   "feed": "What's new",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "So You Want to Change Your Life",
+   "link": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
+   "date": "2026-12-02T20:54:18.000Z",
+   "feed": "The Marginalian",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Meet the Artist Who Spent One Summer Growing 81 Natural Pigments in Her Chicago Garden",
+   "link": "https://www.thisiscolossal.com/2026/12/kristin-field-garden-pigments/",
+   "date": "2026-12-02T20:51:17.000Z",
+   "feed": "Colossal",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Facts only",
+   "link": "https://scottaaronson.blog/?p=10430",
+   "date": "2026-12-02T19:50:53.000Z",
+   "feed": "Shtetl-Optimized",
+   "topics": [
+    "math",
+    "sci"
+   ]
+  },
+  {
+   "title": "Joost Vandebrug’s Enigmatic Photo-Emulsion Transfers Capture the Slipperiness of Memory",
+   "link": "https://www.thisiscolossal.com/2026/12/joost-vandebrug-photography-emulsion-transfers-landscapes-memory/",
+   "date": "2026-12-02T19:08:10.000Z",
+   "feed": "Colossal",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Two surprising secrets about fossil fuels",
+   "link": "https://www.talkingclimate.ca/p/two-surprising-secrets-about-fossil",
+   "date": "2026-12-02T18:22:44.000Z",
+   "feed": "Talking Climate",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Two podcasts about the quasi-cryptocalypse!",
+   "link": "https://scottaaronson.blog/?p=10425",
+   "date": "2026-12-02T16:13:25.000Z",
+   "feed": "Shtetl-Optimized",
+   "topics": [
+    "math",
+    "sci"
+   ]
+  },
+  {
+   "title": "November HOT",
+   "link": "https://tamino.wordpress.com/2026/12/02/november-hot/",
+   "date": "2026-12-02T15:55:10.000Z",
+   "feed": "Open Mind",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Nicola Delicately Carves Plump Pigeons and Peppy Parrots from Magnolia Wood",
+   "link": "https://www.thisiscolossal.com/2026/12/nicola-carved-wood-bird-sculptures/",
+   "date": "2026-12-02T15:46:22.000Z",
+   "feed": "Colossal",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Transmissions :: Le Guess Who?",
+   "link": "https://aquariumdrunkard.com/2026/12/02/transmissions-le-guess-who/",
+   "date": "2026-12-02T14:03:05.000Z",
+   "feed": "Aquarium Drunkard",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Harold Budd :: La Bella Vista",
+   "link": "https://aquariumdrunkard.com/2026/12/02/harold-budd-la-bella-vista/",
+   "date": "2026-12-02T14:00:00.000Z",
+   "feed": "Aquarium Drunkard",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Theoxenia :: Two",
+   "link": "https://aquariumdrunkard.com/2026/12/02/theoxenia-two/",
+   "date": "2026-12-02T13:00:00.000Z",
+   "feed": "Aquarium Drunkard",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Painting a good story: All the rage",
+   "link": "https://eclecticlight.co/2026/12/02/painting-a-good-story-all-the-rage/",
+   "date": "2026-12-02T12:30:00.000Z",
+   "feed": "The Eclectic Light Company",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Habeas Corpus, Elephas Maximus",
+   "link": "https://lastwordonnothing.com/2026/12/02/habeas-corpus-elephas-maximus/?pk_campaign=feed&#038;pk_kwd=habeas-corpus-elephas-maximus",
+   "date": "2026-12-02T09:00:00.000Z",
+   "feed": "The Last Word On Nothing",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Double Maths First Thing: Issue 75",
+   "link": "https://aperiodical.com/2026/12/double-maths-first-thing-issue-75/",
+   "date": "2026-12-02T08:45:00.000Z",
+   "feed": "The Aperiodical",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Johann Sebastian Bach",
+   "link": "https://www.flowstate.fm/p/johann-sebastian-bach",
+   "date": "2026-12-02T08:01:58.000Z",
+   "feed": "Flow State",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Remarkably intact 2nd c. statue found in Perge",
+   "link": "https://www.thehistoryblog.com/archives/77490",
+   "date": "2026-12-02T07:21:18.000Z",
+   "feed": "The History Blog",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity",
+   "link": "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/",
+   "date": "2026-12-02T04:11:30.000Z",
+   "feed": "The Marginalian",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "The Edge of Space-Time, by Chanda Prescod-Weinstein",
+   "link": "https://skullsinthestars.com/2026/12/01/the-edge-of-space-time-by-chanda-prescod-weinstein/",
+   "date": "2026-12-02T04:11:00.000Z",
+   "feed": "Skulls in the Stars",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Sweltering",
+   "link": "https://billmckibben.substack.com/p/sweltering",
+   "date": "2026-12-02T01:59:16.000Z",
+   "feed": "The Crucial Years",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "ACL 2026 ~ The Year’s Best Winter Music",
+   "link": "https://acloserlisten.com/2026/12/02/acl-2026-the-years-best-winter-music/",
+   "date": "2026-12-02T00:01:32.000Z",
+   "feed": "A Closer Listen",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Get Carter",
+   "link": "https://iverson.substack.com/p/get-carter",
+   "date": "2026-12-01T21:36:20.000Z",
+   "feed": "Transitional Technology",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "How Blue Is Blue: The Color of Wonder and the Chemical Code of Creation",
+   "link": "https://www.themarginalian.org/2026/12/01/traversal-blue/",
+   "date": "2026-12-01T21:31:57.000Z",
+   "feed": "The Marginalian",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Carnival of Maths 257",
+   "link": "https://aperiodical.com/2026/12/carnival-of-maths-257/",
+   "date": "2026-12-01T20:11:29.000Z",
+   "feed": "The Aperiodical",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "For the Art and Culture Lover with a Kind Heart, Curious Mind, and Impeccable Taste",
+   "link": "https://www.thisiscolossal.com/2026/12/colossal-membership-2026-holiday-promo/",
+   "date": "2026-12-01T19:15:00.000Z",
+   "feed": "Colossal",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Google \"Toot Toot\" re art competitions on Making A Mark!!!",
+   "link": "https://makingamark.blogspot.com/2026/12/art-competitions-on-Making-A-Mark.html",
+   "date": "2026-12-01T16:16:30.070Z",
+   "feed": "Making A Mark",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "A nearby binary is actually a trinary",
+   "link": "https://badastronomy.beehiiv.com/p/a-nearby-binary-is-actually-a-trinary",
+   "date": "2026-12-01T15:00:00.000Z",
+   "feed": "Bad Astronomy",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Scientific writing, Flaubert, and the misguided pursuit of perfection",
+   "link": "https://scientistseessquirrel.wordpress.com/2026/12/01/scientific-writing-flaubert-and-the-misguided-pursuit-of-perfection/",
+   "date": "2026-12-01T13:00:27.000Z",
+   "feed": "Scientist Sees Squirrel",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Flow State Ep. 353: Isik Kural Guest Mix",
+   "link": "https://www.flowstate.fm/p/flow-state-ep-353-isik-kural-guest",
+   "date": "2026-12-01T08:02:04.000Z",
+   "feed": "Flow State",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "First Latin curse tablet in Apulia identified",
+   "link": "https://www.thehistoryblog.com/archives/77482",
+   "date": "2026-12-01T06:22:40.000Z",
+   "feed": "The History Blog",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "The Launch of Our End-of-Year Fundraiser!",
+   "link": "https://publicdomainreview.org/blog/2026/12/launch-of-end-of-year-fundraiser-2026",
+   "date": "2026-12-01T06:07:00.000Z",
+   "feed": "The Public Domain Review",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "ACL 2026 ~ The Year in Review",
+   "link": "https://acloserlisten.com/2026/12/01/acl-2026-the-year-in-review/",
+   "date": "2026-12-01T00:01:40.000Z",
+   "feed": "A Closer Listen",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "On a Physicist’s Version of Proofs and Prompts",
+   "link": "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/",
+   "date": "2026-11-30T23:57:07.000Z",
+   "feed": "What's new",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Gravity and Other Substances: A Breathtaking Visual Poem about How to Hold Your Happiness and How to Bear Your Dreams",
+   "link": "https://www.themarginalian.org/2026/11/30/gravity-and-other-substances/",
+   "date": "2026-11-30T21:28:55.000Z",
+   "feed": "The Marginalian",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Women members of the Royal Institute of Oil Painters",
+   "link": "https://makingamark.blogspot.com/2026/11/women-members-of-royal-institute-of-oil-painters.html",
+   "date": "2026-11-30T20:21:41.996Z",
+   "feed": "Making A Mark",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Now It Can Be Told",
+   "link": "https://scottaaronson.blog/?p=10405",
+   "date": "2026-11-30T18:17:02.000Z",
+   "feed": "Shtetl-Optimized",
+   "topics": [
+    "math",
+    "sci"
+   ]
+  },
+  {
+   "title": "Isaiah Mitchell",
+   "link": "https://www.flowstate.fm/p/isaiah-mitchell",
+   "date": "2026-11-30T18:02:06.000Z",
+   "feed": "Flow State",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "An unusually strong, juiced up, and potent SoCal soaker awaits for Tuesday",
+   "link": "https://theeyewall.com/an-unusually-strong-juiced-up-and-potent-socal-soaker-awaits-for-tuesday/",
+   "date": "2026-11-30T17:27:23.000Z",
+   "feed": "The Eyewall",
+   "topics": [
+    "climate",
+    "sci"
+   ]
+  },
+  {
+   "title": "Eye Candy for Today: Leonardo’s Annunciation",
+   "link": "https://linesandcolors.com/2026/11/30/eye-candy-for-today-leonardos-annunciation/",
+   "date": "2026-11-30T15:51:58.000Z",
+   "feed": "Lines and Colors",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "Two merged galaxies retain their own identities even as they remain embraced",
+   "link": "https://badastronomy.beehiiv.com/p/two-merged-galaxies-retain-their-own-identities-even-as-they-remain-embraced",
+   "date": "2026-11-30T15:00:00.000Z",
+   "feed": "Bad Astronomy",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "How to See the Light: A Blind Hero of the French Resistance on Contacting the Heart of Life",
+   "link": "https://www.themarginalian.org/2026/11/30/and-there-was-light-jacques-lusseyran/",
+   "date": "2026-11-30T14:39:02.000Z",
+   "feed": "The Marginalian",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Sleep and the Meaning of Life: Fernando Pessoa on the Existential Dimension of the Horizontal Hours",
+   "link": "https://www.themarginalian.org/2026/11/30/fernando-pessoa-sleep/",
+   "date": "2026-11-30T14:38:51.000Z",
+   "feed": "The Marginalian",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Sauf les drones ~ Somamorphe",
+   "link": "https://acloserlisten.com/2026/11/30/sauf-les-drones-somamorphe/",
+   "date": "2026-11-30T12:01:34.000Z",
+   "feed": "A Closer Listen",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "An Unnerving Dream",
+   "link": "https://lastwordonnothing.com/2026/11/30/an-unnerving-dream/?pk_campaign=feed&#038;pk_kwd=an-unnerving-dream",
+   "date": "2026-11-30T09:15:00.000Z",
+   "feed": "The Last Word On Nothing",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "STC Turns Twenty",
+   "link": "https://smallthingsconsidered.blog/schaechter/2026/11/stc-turns-twenty/",
+   "date": "2026-11-30T09:00:00.000Z",
+   "feed": "Small Things Considered",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Postcard from Barcelona",
+   "link": "https://iverson.substack.com/p/postcard-from-barcelona",
+   "date": "2026-11-30T08:55:48.000Z",
+   "feed": "Transitional Technology",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Coffin lid of High Priest of Osiris returned to Egypt",
+   "link": "https://www.thehistoryblog.com/archives/77468",
+   "date": "2026-11-30T05:18:00.000Z",
+   "feed": "The History Blog",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Hammock ~ A Moonrise Was the Second Coming",
+   "link": "https://acloserlisten.com/2026/11/30/hammock-a-moonrise-was-the-second-coming/",
+   "date": "2026-11-30T00:01:55.000Z",
+   "feed": "A Closer Listen",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "The Snark Conjecture",
+   "link": "https://johncarlosbaez.wordpress.com/2026/11/29/the-snark-conjecture/",
+   "date": "2026-11-29T23:23:54.000Z",
+   "feed": "Azimuth",
+   "topics": [
+    "math",
+    "climate"
+   ]
+  },
+  {
+   "title": "Cloud Circuit ~ S/T",
+   "link": "https://acloserlisten.com/2026/11/29/cloud-circuit-s-t/",
+   "date": "2026-11-29T22:44:32.000Z",
+   "feed": "A Closer Listen",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Review: Episode 8 of Portrait Artist of the Year 2026",
+   "link": "https://makingamark.blogspot.com/2026/11/eview-episode-8-portrait-artist-of-year-2026.html",
+   "date": "2026-11-29T17:47:21.799Z",
+   "feed": "Making A Mark",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Exceptional Roman funerary structure found in southern Italy",
+   "link": "https://www.thehistoryblog.com/archives/77463",
+   "date": "2026-11-29T05:53:41.000Z",
+   "feed": "The History Blog",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "The Polynomial Hirsch Conjecture Is False and Other Big News on Linear Programming",
+   "link": "https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/",
+   "date": "2026-11-28T15:38:17.000Z",
+   "feed": "Combinatorics and more",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Product of Sums of Consecutive Unit Fraction Pairs",
+   "link": "https://aperiodical.com/2026/11/product-of-sums-of-consecutive-unit-fraction-pairs/",
+   "date": "2026-11-28T11:35:00.000Z",
+   "feed": "The Aperiodical",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Tour Septimius Severus’ hometown",
+   "link": "https://www.thehistoryblog.com/archives/77461",
+   "date": "2026-11-28T07:22:07.000Z",
+   "feed": "The History Blog",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Every call",
+   "link": "https://scottaaronson.blog/?p=10387",
+   "date": "2026-11-27T20:01:14.000Z",
+   "feed": "Shtetl-Optimized",
+   "topics": [
+    "math",
+    "sci"
+   ]
+  },
+  {
+   "title": "A PAOTY and ROI Update PLUS A BIG Portrait Award Reminder",
+   "link": "https://makingamark.blogspot.com/2026/11/paoty-and-roi-update-plus-very-big-portrait-award-reminder.html",
+   "date": "2026-11-27T16:35:28.689Z",
+   "feed": "Making A Mark",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Special: BIG holiday BAN 25% off sale (and bonus astronomy)",
+   "link": "https://badastronomy.beehiiv.com/p/special-big-holiday-ban-25-off-sale-and-bonus-astronomy",
+   "date": "2026-11-27T15:00:00.000Z",
+   "feed": "Bad Astronomy",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Large numbers and Infinity",
+   "link": "https://aperiodical.com/2026/11/large-numbers-and-infinity/",
+   "date": "2026-11-27T12:33:00.000Z",
+   "feed": "The Aperiodical",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Falling is Funny (If It Doesn’t Happen to You)",
+   "link": "https://lastwordonnothing.com/2026/11/27/falling-is-funny-if-it-doesnt-happen-to-you/?pk_campaign=feed&#038;pk_kwd=falling-is-funny-if-it-doesnt-happen-to-you",
+   "date": "2026-11-27T09:00:00.000Z",
+   "feed": "The Last Word On Nothing",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "On Thanksgiving, Something to be Thankful For",
+   "link": "https://muddycolors.com/2026/11/on-thanksgiving-something-to-be-thankful-for/",
+   "date": "2026-11-26T22:55:45.000Z",
+   "feed": "Muddy Colors",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Opening a sealed box: a MathsJam competition",
+   "link": "https://aperiodical.com/2026/11/opening-a-sealed-box-a-mathsjam-competition/",
+   "date": "2026-11-26T18:00:00.000Z",
+   "feed": "The Aperiodical",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Eye Candy for Today: J.C. Leyendecker Thanksgiving SEP cover",
+   "link": "https://linesandcolors.com/2026/11/26/eye-candy-for-today-j-c-leyendecker-thanksgiving-sep-cover/",
+   "date": "2026-11-26T17:18:48.000Z",
+   "feed": "Lines and Colors",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "NEW HERA IMAGES OF THE ASTEROID NASA SMACKED",
+   "link": "https://badastronomy.beehiiv.com/p/new-hera-images-of-the-asteroid-nasa-smacked",
+   "date": "2026-11-26T15:00:00.000Z",
+   "feed": "Bad Astronomy",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Two Turkeys with a side of Novelty Ragtime",
+   "link": "https://iverson.substack.com/p/two-turkeys-with-a-side-of-novelty",
+   "date": "2026-11-26T12:32:42.000Z",
+   "feed": "Transitional Technology",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Watching Cilia in Motion, an Addendum",
+   "link": "https://smallthingsconsidered.blog/schaechter/2026/11/watching-cilia-in-motion-an-addendum/",
+   "date": "2026-11-26T09:00:00.000Z",
+   "feed": "Small Things Considered",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Can photons interfere? My favorite weird quantum experiment!",
+   "link": "https://skullsinthestars.com/2026/11/26/can-photons-interfere-my-favorite-weird-quantum-experiment/",
+   "date": "2026-11-26T06:03:02.000Z",
+   "feed": "Skulls in the Stars",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Talking Climate Around the Holiday Table",
+   "link": "https://www.talkingclimate.ca/p/talking-climate-around-the-holiday",
+   "date": "2026-11-25T20:04:42.000Z",
+   "feed": "Talking Climate",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
+   "link": "https://scottaaronson.blog/?p=10379",
+   "date": "2026-11-25T19:01:13.000Z",
+   "feed": "Shtetl-Optimized",
+   "topics": [
+    "math",
+    "sci"
+   ]
+  },
+  {
+   "title": "Thanksgiving Day rain, wind, coastal flooding to cause problems from the Carolinas through southern New England",
+   "link": "https://theeyewall.com/thanksgiving-day-rain-wind-coastal-flooding-to-cause-problems-from-the-carolinas-through-southern-new-england/",
+   "date": "2026-11-25T16:34:55.000Z",
+   "feed": "The Eyewall",
+   "topics": [
+    "climate",
+    "sci"
+   ]
+  },
+  {
+   "title": "COP31 and the courage to say no",
+   "link": "https://www.talkingclimate.ca/p/cop31-and-the-courage-to-say-no",
+   "date": "2026-11-25T16:10:06.000Z",
+   "feed": "Talking Climate",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Scuba diving on a stream of human waste",
+   "link": "https://lastwordonnothing.com/2026/11/25/scuba-diving-on-a-stream-of-human-waste/?pk_campaign=feed&#038;pk_kwd=scuba-diving-on-a-stream-of-human-waste",
+   "date": "2026-11-25T09:00:00.000Z",
+   "feed": "The Last Word On Nothing",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Double Maths First Thing: Issue 74",
+   "link": "https://aperiodical.com/2026/11/double-maths-first-thing-issue-74/",
+   "date": "2026-11-25T08:45:00.000Z",
+   "feed": "The Aperiodical",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Across the Horizon Ep. 75: Andrew Tuttle & Darren Cross",
+   "link": "https://www.flowstate.fm/p/across-the-horizon-ep-75-andrew-tuttle",
+   "date": "2026-11-25T08:03:31.000Z",
+   "feed": "Flow State",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "G.R.H. Polymath",
+   "link": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/",
+   "date": "2026-11-25T05:29:41.000Z",
+   "feed": "What's new",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "I’ve been drinking wine in my kitchen",
+   "link": "https://scottaaronson.blog/?p=10362",
+   "date": "2026-11-24T23:17:20.000Z",
+   "feed": "Shtetl-Optimized",
+   "topics": [
+    "math",
+    "sci"
+   ]
+  },
+  {
+   "title": "Algebraic complexity, VP ≠ VNP, Möbius Pseudorandomness, the Riemann Hypothesis, and TYI 61",
+   "link": "https://gilkalai.wordpress.com/2026/11/24/algebraic-complexity-vp-%e2%89%a0-vnp-mobius-pseudorandomness-the-riemann-hypothesis-and-tyi-61/",
+   "date": "2026-11-24T17:42:49.000Z",
+   "feed": "Combinatorics and more",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Early Experiments with Cattle Grazing and Shrub Suppression",
+   "link": "https://prairieecologist.com/2026/11/24/early-experiments-with-cattle-grazing-and-shrub-suppression/",
+   "date": "2026-11-24T16:48:17.000Z",
+   "feed": "The Prairie Ecologist",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854",
+   "link": "https://publicdomainreview.org/essay/bickering-buildings",
+   "date": "2026-11-24T15:36:00.000Z",
+   "feed": "The Public Domain Review",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "“What Has He Done to Deserve This?”: American Anti-Metric Cartoon from 1917",
+   "link": "https://publicdomainreview.org/collection/anti-metric-cartoon",
+   "date": "2026-11-24T15:34:00.000Z",
+   "feed": "The Public Domain Review",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "Julien Offray de La Mettrie’s Man a Machine (1749 edition)",
+   "link": "https://publicdomainreview.org/collection/man-a-machine",
+   "date": "2026-11-24T15:30:00.000Z",
+   "feed": "The Public Domain Review",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "Another another planet in the solar system?",
+   "link": "https://badastronomy.beehiiv.com/p/another-another-planet-in-the-solar-system",
+   "date": "2026-11-24T15:00:00.000Z",
+   "feed": "Bad Astronomy",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Finite Groups with Order a Power of Two",
+   "link": "https://johncarlosbaez.wordpress.com/2026/11/24/finite-groups-with-order-a-power-of-two/",
+   "date": "2026-11-24T14:32:20.000Z",
+   "feed": "Azimuth",
+   "topics": [
+    "math",
+    "climate"
+   ]
+  },
+  {
+   "title": "Does Nature abhor a vacuum? And the avalanche of easy papers",
+   "link": "https://scientistseessquirrel.wordpress.com/2026/11/24/does-nature-abhor-a-vacuum-and-the-avalanche-of-easy-papers/",
+   "date": "2026-11-24T13:00:43.000Z",
+   "feed": "Scientist Sees Squirrel",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Another significant storm for the Eastern U.S. right in time for Thanksgiving; separate problems in California too",
+   "link": "https://theeyewall.com/another-significant-storm-for-the-eastern-u-s-right-in-time-for-thanksgiving-separate-problems-in-california-too/",
+   "date": "2026-11-24T02:50:47.000Z",
+   "feed": "The Eyewall",
+   "topics": [
+    "climate",
+    "sci"
+   ]
+  },
+  {
+   "title": "Switch to the Sun--a manifesto",
+   "link": "https://billmckibben.substack.com/p/switch-to-the-sun-a-manifesto",
+   "date": "2026-11-23T21:48:07.000Z",
+   "feed": "The Crucial Years",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Finite-Time Singularity Formation for the Three-Dimensional Euler Equations",
+   "link": "https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/",
+   "date": "2026-11-23T20:39:56.000Z",
+   "feed": "What's new",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Discerning Eye Exhibition 2026: Review of Sales",
+   "link": "https://makingamark.blogspot.com/2026/11/discerning-eye-exhibition-2026-sales-review.html",
+   "date": "2026-11-23T18:15:42.071Z",
+   "feed": "Making A Mark",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Moar Videos and Links",
+   "link": "https://scottaaronson.blog/?p=10359",
+   "date": "2026-11-23T15:15:25.000Z",
+   "feed": "Shtetl-Optimized",
+   "topics": [
+    "math",
+    "sci"
+   ]
+  },
+  {
+   "title": "A pair of delightfully overlapping galaxies",
+   "link": "https://badastronomy.beehiiv.com/p/a-pair-of-delightfully-overlapping-galaxies",
+   "date": "2026-11-23T15:00:00.000Z",
+   "feed": "Bad Astronomy",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "10 Myths About the Word “Talent”",
+   "link": "https://muddycolors.com/2026/11/10-myths-about-the-word-talent/",
+   "date": "2026-11-23T11:30:00.000Z",
+   "feed": "Muddy Colors",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Goodbye Clear Sky?",
+   "link": "https://lastwordonnothing.com/2026/11/23/what-of-clear-skies/?pk_campaign=feed&#038;pk_kwd=what-of-clear-skies",
+   "date": "2026-11-23T10:00:00.000Z",
+   "feed": "The Last Word On Nothing",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Superficial Reality",
+   "link": "https://smallthingsconsidered.blog/schaechter/2026/11/superficial-reality/",
+   "date": "2026-11-23T09:00:00.000Z",
+   "feed": "Small Things Considered",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Off 11/23-11/27",
+   "link": "https://www.flowstate.fm/p/off-1123-1127",
+   "date": "2026-11-23T08:01:00.000Z",
+   "feed": "Flow State",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Photos of the Week – November 22, 2026",
+   "link": "https://prairieecologist.com/2026/11/22/photos-of-the-week-november-22-2026/",
+   "date": "2026-11-22T19:35:30.000Z",
+   "feed": "The Prairie Ecologist",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Tenure-track position in pure and applied mathematics at UCLA",
+   "link": "https://terrytao.wordpress.com/2026/11/22/tenure-track-position-in-pure-mathematics-at-ucla/",
+   "date": "2026-11-22T15:01:49.000Z",
+   "feed": "What's new",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Crazy Hot",
+   "link": "https://tamino.wordpress.com/2026/11/22/crazy-hot/",
+   "date": "2026-11-22T09:55:46.000Z",
+   "feed": "Open Mind",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Even more posts, opinion pieces, interviews, and position statements",
+   "link": "https://terrytao.wordpress.com/2026/11/21/even-more-posts-opinion-pieces-interviews-and-position-statements/",
+   "date": "2026-11-22T01:19:10.000Z",
+   "feed": "What's new",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Masullo on the Riemann Hypothesis",
+   "link": "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/",
+   "date": "2026-11-22T00:47:50.000Z",
+   "feed": "Azimuth",
+   "topics": [
+    "math",
+    "climate"
+   ]
+  },
+  {
+   "title": "William Trost Richards",
+   "link": "https://mydailyartdisplay.uk/2026/11/21/william-trost-richards/",
+   "date": "2026-11-21T17:54:12.000Z",
+   "feed": "My Daily Art Display",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Building the 400,000th OEIS Sequence: a MathsJam activity",
+   "link": "https://aperiodical.com/2026/11/building-the-400000th-oeis-sequence-a-mathsjam-activity/",
+   "date": "2026-11-21T10:53:00.000Z",
+   "feed": "The Aperiodical",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Trove of Syd Mead art on DesignYouTrust",
+   "link": "https://linesandcolors.com/2026/11/20/trove-of-syd-mead-art-on-designyoutrust/",
+   "date": "2026-11-21T01:28:31.000Z",
+   "feed": "Lines and Colors",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "Fan Chang, Hong Liu, and Maio Liu Proved Chvátal’s 1972 conjecture",
+   "link": "https://gilkalai.wordpress.com/2026/11/20/fan-chang-hong-liu-and-maio-liu-proved-chvatals-1972-conjecture/",
+   "date": "2026-11-20T17:54:44.000Z",
+   "feed": "Combinatorics and more",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Coastal system blasts Florida with rain, while West Coast sees extreme rain intensity too",
+   "link": "https://theeyewall.com/coastal-system-blasts-florida-with-rain-while-west-coast-sees-extreme-rain-intensity-too/",
+   "date": "2026-11-20T15:15:53.000Z",
+   "feed": "The Eyewall",
+   "topics": [
+    "climate",
+    "sci"
+   ]
+  },
+  {
+   "title": "Review: Episode 7 of Portrait Artist of the Year 2026",
+   "link": "https://makingamark.blogspot.com/2026/11/review-episode-7-portrait-artist-of-year-2026.html",
+   "date": "2026-11-20T14:46:44.072Z",
+   "feed": "Making A Mark",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "So You Say You Wanna Be an Illustrator 2: THE THREE CORE TRUTHS + 1",
+   "link": "https://muddycolors.com/2026/11/so-you-say-you-wanna-be-an-illustrator-2-the-three-core-truths-1/",
+   "date": "2026-11-20T11:00:50.000Z",
+   "feed": "Muddy Colors",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "With El Niño on Our Heels",
+   "link": "https://lastwordonnothing.com/2026/11/20/el-nino-matters/?pk_campaign=feed&#038;pk_kwd=el-nino-matters",
+   "date": "2026-11-20T09:00:00.000Z",
+   "feed": "The Last Word On Nothing",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Maryos Syawish",
+   "link": "https://www.flowstate.fm/p/maryos-syawish",
+   "date": "2026-11-20T08:02:46.000Z",
+   "feed": "Flow State",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Eye Candy for Today: Roses and Vase by Emil Carlsen",
+   "link": "https://linesandcolors.com/2026/11/19/eye-candy-for-today-roses-and-vase-by-emil-carlsen/",
+   "date": "2026-11-20T02:40:45.000Z",
+   "feed": "Lines and Colors",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "In one case, I defend...",
+   "link": "https://iverson.substack.com/p/in-one-case-i-defend",
+   "date": "2026-11-19T18:23:08.000Z",
+   "feed": "Transitional Technology",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Betelgeuse may get a practice day for exploding, long before it goes supernova for real",
+   "link": "https://badastronomy.beehiiv.com/p/betelgeuse-may-get-a-practice-day-for-exploding-long-before-it-goes-supernova-for-real",
+   "date": "2026-11-19T15:00:00.000Z",
+   "feed": "Bad Astronomy",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "The Polypore in the Garden",
+   "link": "https://smallthingsconsidered.blog/schaechter/2026/11/the-polypore-in-the-garden/",
+   "date": "2026-11-19T09:00:00.000Z",
+   "feed": "Small Things Considered",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Disruptor – oil painting",
+   "link": "https://muddycolors.com/2026/11/disruptor-oil-painting/",
+   "date": "2026-11-18T22:34:52.000Z",
+   "feed": "Muddy Colors",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Even cacti can’t handle the heat",
+   "link": "https://www.talkingclimate.ca/p/even-cacti-cant-handle-the-heat",
+   "date": "2026-11-18T21:41:21.000Z",
+   "feed": "Talking Climate",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Searing Summer in Western Europe",
+   "link": "https://tamino.wordpress.com/2026/11/18/searing-summer-in-western-europe/",
+   "date": "2026-11-18T19:30:39.000Z",
+   "feed": "Open Mind",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Miniatures from Christine de Pizan’s Epistle of Othea (ca. 1460)",
+   "link": "https://publicdomainreview.org/collection/epistle-of-othea",
+   "date": "2026-11-18T19:29:00.000Z",
+   "feed": "The Public Domain Review",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "A Circle’s Sides",
+   "link": "https://blog.tanyakhovanova.com/2026/11/a-circles-sides/",
+   "date": "2026-11-18T18:08:27.000Z",
+   "feed": "Tanya Khovanova's Math Blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Up",
+   "link": "https://lastwordonnothing.com/2026/11/18/up/?pk_campaign=feed&#038;pk_kwd=up",
+   "date": "2026-11-18T09:00:00.000Z",
+   "feed": "The Last Word On Nothing",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "If BAAJA passes, then what?",
+   "link": "https://billmckibben.substack.com/p/if-baaja-passes-then-what",
+   "date": "2026-11-18T04:29:08.000Z",
+   "feed": "The Crucial Years",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Google Chrome dev team declares bug report bankruptcy",
+   "link": "https://blog.plover.com/2026/11/18#bug-reports",
+   "date": "2026-11-18T00:00:00.000Z",
+   "feed": "The Universe of Discourse",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Perfect Prediction, Notre Dame Food for Thought Seminar, November 2026",
+   "link": "https://jdh.hamkins.org/perfect-prediction-notre-dame-food-for-thought-seminar-november-2026/",
+   "date": "2026-11-17T23:57:24.000Z",
+   "feed": "Joel David Hamkins",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Reblog: Dircks and Pepper: A Tale of Two Ghosts",
+   "link": "https://skullsinthestars.com/2026/11/17/reblog-dircks-and-pepper-a-tale-of-two-ghosts/",
+   "date": "2026-11-17T22:58:15.000Z",
+   "feed": "Skulls in the Stars",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Further Grammy Nods for Mr. Chick Corea",
+   "link": "https://iverson.substack.com/p/further-grammy-nods-for-mr-chick",
+   "date": "2026-11-17T20:29:42.000Z",
+   "feed": "Transitional Technology",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Test Your Intuition: Double Edition",
+   "link": "https://gilkalai.wordpress.com/2026/11/17/test-your-intuition-double-edition/",
+   "date": "2026-11-17T15:30:35.000Z",
+   "feed": "Combinatorics and more",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Review: Discerning Eye 2026 Exhibition",
+   "link": "https://makingamark.blogspot.com/2026/11/review-discerning-eye-2026-exhibition.html",
+   "date": "2026-11-17T15:01:03.144Z",
+   "feed": "Making A Mark",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "My most interesting paper – and why almost nobody has read it",
+   "link": "https://scientistseessquirrel.wordpress.com/2026/11/17/my-most-interesting-paper-and-why-almost-nobody-has-read-it/",
+   "date": "2026-11-17T13:00:51.000Z",
+   "feed": "Scientist Sees Squirrel",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "The Contingent HOD Dichotomy",
+   "link": "https://jdh.hamkins.org/the-contingent-hod-dichotomy/",
+   "date": "2026-11-17T12:49:03.000Z",
+   "feed": "Joel David Hamkins",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Jon",
+   "link": "https://smallthingsconsidered.blog/schaechter/2026/11/jon/",
+   "date": "2026-11-16T09:00:00.000Z",
+   "feed": "Small Things Considered",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Turkey before Thanksgiving",
+   "link": "https://billmckibben.substack.com/p/turkey-before-thanksgiving",
+   "date": "2026-11-15T00:08:36.000Z",
+   "feed": "The Crucial Years",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Gilbert Gorski (update)",
+   "link": "https://linesandcolors.com/2026/11/14/gilbert-gorski-update/",
+   "date": "2026-11-15T00:02:42.000Z",
+   "feed": "Lines and Colors",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "Disarming the AI Bomb",
+   "link": "https://karagila.org/2026/future-maths/",
+   "date": "2026-11-14T20:05:49.000Z",
+   "feed": "Asaf Karagila",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Eye Candy for Today: dramatic composition by Friedrich Preller the Elder",
+   "link": "https://linesandcolors.com/2026/11/13/eye-candy-for-today-dramatic-composition-by-friedrich-preller-the-elder/",
+   "date": "2026-11-14T01:45:25.000Z",
+   "feed": "Lines and Colors",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "Lethal Kiss by Taylor Grothe",
+   "link": "https://skullsinthestars.com/2026/11/13/lethal-kiss-by-taylor-grothe/",
+   "date": "2026-11-13T15:28:34.000Z",
+   "feed": "Skulls in the Stars",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Read Issue 24 now!",
+   "link": "https://chalkdustmagazine.com/read/issue-24/",
+   "date": "2026-11-13T10:05:05.000Z",
+   "feed": "Chalkdust",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "In conversation with Alex Bellos",
+   "link": "https://chalkdustmagazine.com/interviews/in-conversation-with-alex-bellos/",
+   "date": "2026-11-13T10:04:43.000Z",
+   "feed": "Chalkdust",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "The domestication of prehistoric wolves",
+   "link": "https://chalkdustmagazine.com/features/the-domestication-of-prehistoric-wolves/",
+   "date": "2026-11-13T10:04:26.000Z",
+   "feed": "Chalkdust",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Can you turn a beach ball into a rubber ring?",
+   "link": "https://chalkdustmagazine.com/features/can-you-turn-a-beach-ball-into-a-rubber-ring/",
+   "date": "2026-11-13T10:03:11.000Z",
+   "feed": "Chalkdust",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Dear Dirichlet, Issue 24",
+   "link": "https://chalkdustmagazine.com/regulars/dear-dirichlet/dear-dirichlet-issue-24/",
+   "date": "2026-11-13T10:03:01.000Z",
+   "feed": "Chalkdust",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "The paradox of the surprise party",
+   "link": "https://chalkdustmagazine.com/features/the-paradox-of-the-surprise-party/",
+   "date": "2026-11-13T10:02:44.000Z",
+   "feed": "Chalkdust",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Oπnions: How I became a Fields medal killjoy",
+   "link": "https://chalkdustmagazine.com/features/how-i-became-a-fields-medal-killjoy/",
+   "date": "2026-11-13T10:02:08.000Z",
+   "feed": "Chalkdust",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "On the cover: crochet, community and cellular automata",
+   "link": "https://chalkdustmagazine.com/features/on-the-cover-crochet-community-and-cellular-automata/",
+   "date": "2026-11-13T10:01:40.000Z",
+   "feed": "Chalkdust",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Bright Mississippi",
+   "link": "https://iverson.substack.com/p/bright-mississippi",
+   "date": "2026-11-12T21:02:14.000Z",
+   "feed": "Transitional Technology",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "What's uniting climate's unlikeliest allies?",
+   "link": "https://www.talkingclimate.ca/p/whats-uniting-climates-unlikeliest",
+   "date": "2026-11-12T20:29:56.000Z",
+   "feed": "Talking Climate",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "A big el Niño",
+   "link": "https://tamino.wordpress.com/2026/11/12/a-big-el-nino/",
+   "date": "2026-11-12T15:54:09.000Z",
+   "feed": "Open Mind",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Metaphors in Biology (Part II)",
+   "link": "https://smallthingsconsidered.blog/schaechter/2026/11/metaphors-in-biology-part-ii/",
+   "date": "2026-11-12T09:00:00.000Z",
+   "feed": "Small Things Considered",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Work in Progress",
+   "link": "https://iverson.substack.com/p/work-in-progress",
+   "date": "2026-11-11T18:33:39.000Z",
+   "feed": "Transitional Technology",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
+   "link": "https://publicdomainreview.org/essay/soldiers-of-misfortune",
+   "date": "2026-11-11T18:29:00.000Z",
+   "feed": "The Public Domain Review",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "Last Order Dates for the Holiday Season",
+   "link": "https://publicdomainreview.org/blog/2026/11/last-order-dates-for-holidays-2026",
+   "date": "2026-11-11T18:21:00.000Z",
+   "feed": "The Public Domain Review",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "The Triumph of Labour: Walter Crane’s Cartoons for the Cause (1896)",
+   "link": "https://publicdomainreview.org/collection/walter-crane-cartoons-for-the-cause",
+   "date": "2026-11-11T14:49:00.000Z",
+   "feed": "The Public Domain Review",
+   "topics": [
+    "arthist",
+    "arts"
+   ]
+  },
+  {
+   "title": "Infected by Art: The Passion Awakens",
+   "link": "https://muddycolors.com/2026/11/infected-by-art-the-passion-awakens/",
+   "date": "2026-11-11T06:00:59.000Z",
+   "feed": "Muddy Colors",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Wonderful Latin names: The dinosaur Kholumolumo ellenbergerorum",
+   "link": "https://scientistseessquirrel.wordpress.com/2026/11/10/wonderful-latin-names-the-dinosaur-kholumolumo-ellenbergerorum/",
+   "date": "2026-11-10T13:00:13.000Z",
+   "feed": "Scientist Sees Squirrel",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Good news and bad news",
+   "link": "https://tamino.wordpress.com/2026/11/09/good-news-and-bad-news/",
+   "date": "2026-11-09T16:06:48.000Z",
+   "feed": "Open Mind",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Metaphors in Biology (Part I)",
+   "link": "https://smallthingsconsidered.blog/schaechter/2026/11/metaphors-in-biology-part-i/",
+   "date": "2026-11-09T09:00:00.000Z",
+   "feed": "Small Things Considered",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "A Conversation on Philosophy, Mathematics, and the Mysteries of Infinity",
+   "link": "https://jdh.hamkins.org/a-conversation-on-philosophy-mathematics-and-the-mysteries-of-infinity/",
+   "date": "2026-11-09T04:23:22.000Z",
+   "feed": "Joel David Hamkins",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "A visit to The National Museum of Nuclear Science and History",
+   "link": "https://skullsinthestars.com/2026/11/08/a-visit-to-the-national-museum-of-nuclear-science-and-history/",
+   "date": "2026-11-08T16:29:26.000Z",
+   "feed": "Skulls in the Stars",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Swan Song",
+   "link": "https://iverson.substack.com/p/swan-song",
+   "date": "2026-11-07T17:55:00.000Z",
+   "feed": "Transitional Technology",
+   "topics": [
+    "arts"
+   ]
+  },
+  {
+   "title": "Diaries for My Nostalgic 2026 US Tour: Princeton, Oct. 12–11.",
+   "link": "https://gilkalai.wordpress.com/2026/11/07/diaries-for-my-nostalgic-2026-us-tour-princeton-oct-12-11/",
+   "date": "2026-11-07T15:33:06.000Z",
+   "feed": "Combinatorics and more",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Post-wave Politics",
+   "link": "https://billmckibben.substack.com/p/post-wave-politics",
+   "date": "2026-11-07T14:38:02.000Z",
+   "feed": "The Crucial Years",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "What COP Can—and Can’t—Do",
+   "link": "https://www.talkingclimate.ca/p/twk-cop31",
+   "date": "2026-11-06T20:03:47.000Z",
+   "feed": "Talking Climate",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Ran Raz’s 60th Birthday: Lower Bounds, Randomness, Space Complexity, and Quantum Computation",
+   "link": "https://gilkalai.wordpress.com/2026/11/06/ran-razs-60th-birthday-lower-bounds-randomness-space-complexity-and-quantum-computation/",
+   "date": "2026-11-06T09:02:31.000Z",
+   "feed": "Combinatorics and more",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "What drives change? People like you",
+   "link": "https://www.talkingclimate.ca/p/what-drives-change-people-like-you",
+   "date": "2026-11-04T20:44:25.000Z",
+   "feed": "Talking Climate",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Widow’s Point, by Richard and W.H. Chizmar",
+   "link": "https://skullsinthestars.com/2026/11/04/widows-point-by-richard-and-w-h-chizmar/",
+   "date": "2026-11-04T19:11:09.000Z",
+   "feed": "Skulls in the Stars",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Painting Morbius",
+   "link": "https://muddycolors.com/2026/11/painting-morbius/",
+   "date": "2026-11-04T11:00:33.000Z",
+   "feed": "Muddy Colors",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Election eve",
+   "link": "https://billmckibben.substack.com/p/election-eve",
+   "date": "2026-11-03T14:01:12.000Z",
+   "feed": "The Crucial Years",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Does preprinting reduce the value of peer review?",
+   "link": "https://scientistseessquirrel.wordpress.com/2026/11/03/does-preprinting-reduce-the-value-of-peer-review/",
+   "date": "2026-11-03T13:00:04.000Z",
+   "feed": "Scientist Sees Squirrel",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Let Your Art Be Known",
+   "link": "https://muddycolors.com/2026/11/let-your-art-be-known/",
+   "date": "2026-11-03T11:00:55.000Z",
+   "feed": "Muddy Colors",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Celebrating 100 Years: Avi 70 + CSDM 30",
+   "link": "https://gilkalai.wordpress.com/2026/11/02/celebrating-100-years-avi-70-csdm-30/",
+   "date": "2026-11-02T20:48:15.000Z",
+   "feed": "Combinatorics and more",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Ecological Modeling with Categories",
+   "link": "https://golem.ph.utexas.edu/category/2026/10/ecological_modeling_with_categ.html",
+   "date": "2026-10-31T10:49:01.000Z",
+   "feed": "The n-Category Café",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Ecological Modeling Job",
+   "link": "https://johncarlosbaez.wordpress.com/2026/10/31/ecological-modeling-job/",
+   "date": "2026-10-31T09:18:09.000Z",
+   "feed": "Azimuth",
+   "topics": [
+    "math",
+    "climate"
+   ]
+  },
+  {
+   "title": "Bruce Bartlett Wins Levi Conant Prize",
+   "link": "https://golem.ph.utexas.edu/category/2026/10/bruce_bartlett_wins_levi_conan.html",
+   "date": "2026-10-30T12:41:29.000Z",
+   "feed": "The n-Category Café",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Tim Smiley: an anecdote",
+   "link": "https://lawrencecpaulson.github.io//2026/10/30/Tim_Smiley.html",
+   "date": "2026-10-30T00:00:00.000Z",
+   "feed": "Machine Logic",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "The President is Equal Parts Moron and Monster",
+   "link": "https://billmckibben.substack.com/p/the-president-is-equal-parts-moron",
+   "date": "2026-10-29T18:34:33.000Z",
+   "feed": "The Crucial Years",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Greige Economics",
+   "link": "https://muddycolors.com/2026/10/greige-economics/",
+   "date": "2026-10-29T18:00:12.000Z",
+   "feed": "Muddy Colors",
+   "topics": [
+    "arts",
+    "arthist"
+   ]
+  },
+  {
+   "title": "Election Day 2026",
+   "link": "https://gilkalai.wordpress.com/2026/10/27/election-day-2026/",
+   "date": "2026-10-27T16:31:04.000Z",
+   "feed": "Combinatorics and more",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "A Parade of Horribles, by Matt Dinniman",
+   "link": "https://skullsinthestars.com/2026/10/27/a-parade-of-horribles-by-matt-dinniman/",
+   "date": "2026-10-27T16:04:32.000Z",
+   "feed": "Skulls in the Stars",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Sneaky preaching",
+   "link": "https://scientistseessquirrel.wordpress.com/2026/10/27/sneaky-preaching/",
+   "date": "2026-10-27T12:00:14.000Z",
+   "feed": "Scientist Sees Squirrel",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "A Summer with Claude and relative arbitrage, by Dmitriy Traytel",
+   "link": "https://lawrencecpaulson.github.io//2026/10/26/Relative_arbitrage.html",
+   "date": "2026-10-26T00:00:00.000Z",
+   "feed": "Machine Logic",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Counting Primes",
+   "link": "https://johncarlosbaez.wordpress.com/2026/10/24/counting-primes/",
+   "date": "2026-10-24T18:59:16.000Z",
+   "feed": "Azimuth",
+   "topics": [
+    "math",
+    "climate"
+   ]
+  },
+  {
+   "title": "Counting Primes",
+   "link": "https://golem.ph.utexas.edu/category/2026/10/counting_primes.html",
+   "date": "2026-10-24T17:05:32.000Z",
+   "feed": "The n-Category Café",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Elections should not be this important",
+   "link": "https://billmckibben.substack.com/p/elections-should-not-be-this-important",
+   "date": "2026-10-22T14:16:45.000Z",
+   "feed": "The Crucial Years",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Sleeping Beauty and ChatGPT",
+   "link": "https://blog.tanyakhovanova.com/2026/10/sleeping-beauty-and-chatgpt/",
+   "date": "2026-10-21T21:37:14.000Z",
+   "feed": "Tanya Khovanova's Math Blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "The Quasi-Riemann Hypothesis",
+   "link": "https://golem.ph.utexas.edu/category/2026/10/the_quasiriemann_hypothesis.html",
+   "date": "2026-10-21T21:16:32.000Z",
+   "feed": "The n-Category Café",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "The Quasi-Riemann Hypothesis",
+   "link": "https://johncarlosbaez.wordpress.com/2026/10/21/the-quasi-riemann-hypothesis/",
+   "date": "2026-10-21T10:18:32.000Z",
+   "feed": "Azimuth",
+   "topics": [
+    "math",
+    "climate"
+   ]
+  },
+  {
+   "title": "The pattern of consistency strength for membership in a computably enumerable set",
+   "link": "https://jdh.hamkins.org/consistency-strength-of-membership-in-a-ce-set/",
+   "date": "2026-10-21T02:02:29.000Z",
+   "feed": "Joel David Hamkins",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Half a dozen thoughts on my 100th paper",
+   "link": "https://scientistseessquirrel.wordpress.com/2026/10/20/half-a-dozen-thoughts-on-my-100th-paper/",
+   "date": "2026-10-20T12:00:00.000Z",
+   "feed": "Scientist Sees Squirrel",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Sea Surface Temperature: the most obvious acceleration",
+   "link": "https://tamino.wordpress.com/2026/10/19/sea-surface-temperature-the-most-obvious-acceleration/",
+   "date": "2026-10-19T09:35:51.000Z",
+   "feed": "Open Mind",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "This Inevitable Ruin, by Matt Dinniman",
+   "link": "https://skullsinthestars.com/2026/10/18/this-inevitable-ruin-by-matt-dinniman/",
+   "date": "2026-10-18T16:13:01.000Z",
+   "feed": "Skulls in the Stars",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "How Fast is Earth Warming?",
+   "link": "https://tamino.wordpress.com/2026/10/17/how-fast-is-earth-warming-2/",
+   "date": "2026-10-17T09:33:12.000Z",
+   "feed": "Open Mind",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "title": "Plagiarism in the age of AI",
+   "link": "https://lawrencecpaulson.github.io//2026/10/17/Plagiarism.html",
+   "date": "2026-10-17T00:00:00.000Z",
+   "feed": "Machine Logic",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Returning Soldier Effect",
+   "link": "https://blog.tanyakhovanova.com/2026/10/returning-soldier-effect/",
+   "date": "2026-10-16T16:49:54.000Z",
+   "feed": "Tanya Khovanova's Math Blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Epistemic Logic Puzzles for Mathematicians, NYC Math Education and Communication Seminar, October 2026",
+   "link": "https://jdh.hamkins.org/epistemic-logic-puzzles-for-mathematicians-nyc-math-communication-seminar-october-2026/",
+   "date": "2026-10-14T01:17:31.000Z",
+   "feed": "Joel David Hamkins",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "An Asteroid Walk: The Answer",
+   "link": "https://blog.tanyakhovanova.com/2026/10/an-asteroid-walk-the-answer/",
+   "date": "2026-10-13T18:31:43.000Z",
+   "feed": "Tanya Khovanova's Math Blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Liverworts",
+   "link": "https://johncarlosbaez.wordpress.com/2026/10/13/liverworts/",
+   "date": "2026-10-13T16:09:07.000Z",
+   "feed": "Azimuth",
+   "topics": [
+    "math",
+    "climate"
+   ]
+  },
+  {
+   "title": "The unpleasant smell of a half-roasted turkey – or a half-written manuscript",
+   "link": "https://scientistseessquirrel.wordpress.com/2026/10/13/the-unpleasant-smell-of-a-half-roasted-turkey-or-a-half-written-manuscript/",
+   "date": "2026-10-13T12:00:56.000Z",
+   "feed": "Scientist Sees Squirrel",
+   "topics": [
+    "sci"
+   ]
+  },
+  {
+   "title": "Why I don't trust Lean code from AI",
+   "link": "https://karagila.org/2026/lean/",
+   "date": "2026-10-09T23:41:39.000Z",
+   "feed": "Asaf Karagila",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "OpenAI, the Partition Principle, and mathematics",
+   "link": "https://karagila.org/2026/openai-pp/",
+   "date": "2026-10-08T09:25:37.000Z",
+   "feed": "Asaf Karagila",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "2026 MIT Mystery Hunt",
+   "link": "https://blog.tanyakhovanova.com/2026/10/2026-mit-mystery-hunt/",
+   "date": "2026-10-06T23:02:18.000Z",
+   "feed": "Tanya Khovanova's Math Blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Maybe a better way to track the release history of a Git repo",
+   "link": "https://blog.plover.com/2026/10/06#history-proposal",
+   "date": "2026-10-06T00:00:00.000Z",
+   "feed": "The Universe of Discourse",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Immensely Questionable Tests",
+   "link": "https://blog.tanyakhovanova.com/2026/10/immensely-questionable-tests/",
+   "date": "2026-10-04T21:01:38.000Z",
+   "feed": "Tanya Khovanova's Math Blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Recent addenda to articles 202609: Errors, omissions, and retractions",
+   "link": "https://blog.plover.com/2026/10/03#202609",
+   "date": "2026-10-03T00:00:00.000Z",
+   "feed": "The Universe of Discourse",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Philosophy and Logic of Games, Notre Dame, Fall 2026",
+   "link": "https://jdh.hamkins.org/philosophy-and-logic-of-games-notre-dame-fall-2026/",
+   "date": "2026-10-01T23:36:59.000Z",
+   "feed": "Joel David Hamkins",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Round Table Coin Game",
+   "link": "https://blog.tanyakhovanova.com/2026/09/round-table-coin-game/",
+   "date": "2026-10-01T00:03:16.000Z",
+   "feed": "Tanya Khovanova's Math Blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Nikolai Johannes Astrup. Part 2.",
+   "link": "https://mydailyartdisplay.uk/2026/09/30/nikolai-johannes-astrup-part-2/",
+   "date": "2026-09-30T08:41:37.000Z",
+   "feed": "My Daily Art Display",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "A Referendum Puzzle",
+   "link": "https://blog.tanyakhovanova.com/2026/09/a-referendum-puzzle/",
+   "date": "2026-09-28T18:47:41.000Z",
+   "feed": "Tanya Khovanova's Math Blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "On the fundamental theorem of finite games, CUNY Student Logic Seminar, October 2026",
+   "link": "https://jdh.hamkins.org/fundamental-theorem-of-finite-games-cuny-grad-student-seminar-october-2026/",
+   "date": "2026-09-28T02:22:58.000Z",
+   "feed": "Joel David Hamkins",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "How to make small improvements and break barriers",
+   "link": "https://igorpak.wordpress.com/2026/09/25/how-to-make-small-improvements-and-break-barriers/",
+   "date": "2026-09-25T08:13:06.000Z",
+   "feed": "Igor Pak's blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "L-systems generate weevils, pizza toppings, and matriarchal lineages",
+   "link": "https://blog.plover.com/2026/09/25#fibonacci-word-2",
+   "date": "2026-09-25T00:00:00.000Z",
+   "feed": "The Universe of Discourse",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Binomial Coefficient Coincidences",
+   "link": "https://golem.ph.utexas.edu/category/2026/09/binomial_coefficient_coinciden.html",
+   "date": "2026-09-24T21:37:00.000Z",
+   "feed": "The n-Category Café",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "The road to epsilon-zero: “Shortlex” isn't actually a single order",
+   "link": "https://blog.plover.com/2026/09/24#07-nested-shortlex",
+   "date": "2026-09-24T00:00:00.000Z",
+   "feed": "The Universe of Discourse",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Noting another house repair chore victory",
+   "link": "https://blog.plover.com/2026/09/23#silicone-2",
+   "date": "2026-09-23T00:00:00.000Z",
+   "feed": "The Universe of Discourse",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Work diary victory",
+   "link": "https://blog.plover.com/2026/09/22#silicone",
+   "date": "2026-09-22T00:00:00.000Z",
+   "feed": "The Universe of Discourse",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Nikolai Johannes Astrup. Part 1.",
+   "link": "https://mydailyartdisplay.uk/2026/09/21/nikolai-johannes-astrup-part-1/",
+   "date": "2026-09-21T13:33:21.000Z",
+   "feed": "My Daily Art Display",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Binomial Coefficient Coincidences",
+   "link": "https://johncarlosbaez.wordpress.com/2026/09/20/binomial-coefficient-coincidences/",
+   "date": "2026-09-20T22:29:43.000Z",
+   "feed": "Azimuth",
+   "topics": [
+    "math",
+    "climate"
+   ]
+  },
+  {
+   "title": "What to expect in the AI era",
+   "link": "https://igorpak.wordpress.com/2026/09/15/what-to-expect-in-the-ai-era/",
+   "date": "2026-09-15T21:17:05.000Z",
+   "feed": "Igor Pak's blog",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "How the continuum hypothesis could have been a fundamental axiom, one necessary for mathematics, Notre Dame, Mathematical Philosophy Seminar, Sep 2026",
+   "link": "https://jdh.hamkins.org/how-the-continuum-hypothesis-could-have-been-a-fundamental-axiom-notre-dame-mathematical-philosophy-seminar-sep-2026/",
+   "date": "2026-09-15T01:56:26.000Z",
+   "feed": "Joel David Hamkins",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "George Orwell's essay on the atomic bomb prefigures Nineteen Eighty-Four",
+   "link": "https://blog.plover.com/2026/09/12#Orwell-atom-bomb",
+   "date": "2026-09-12T00:00:00.000Z",
+   "feed": "The Universe of Discourse",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Emzari Kiknavelidze.",
+   "link": "https://mydailyartdisplay.uk/2026/09/11/emzari-kiknavelidze/",
+   "date": "2026-09-11T10:45:19.000Z",
+   "feed": "My Daily Art Display",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "The E6 Root Polytope",
+   "link": "https://golem.ph.utexas.edu/category/2026/09/the_e6_root_polytope.html",
+   "date": "2026-09-08T18:20:04.000Z",
+   "feed": "The n-Category Café",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "How I came to write THAT paper with Leslie Lamport",
+   "link": "https://lawrencecpaulson.github.io//2026/08/21/Lamport.html",
+   "date": "2026-08-21T00:00:00.000Z",
+   "feed": "Machine Logic",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Osman Hamdi Bey",
+   "link": "https://mydailyartdisplay.uk/2026/08/19/osman-hamdi-bey/",
+   "date": "2026-08-19T18:55:14.000Z",
+   "feed": "My Daily Art Display",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Three Generations in E7",
+   "link": "https://golem.ph.utexas.edu/category/2026/08/three_generations_in_e7.html",
+   "date": "2026-08-17T15:18:37.000Z",
+   "feed": "The n-Category Café",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Why is it all in the kernel?",
+   "link": "https://lawrencecpaulson.github.io//2026/07/30/Collatz.html",
+   "date": "2026-07-30T00:00:00.000Z",
+   "feed": "Machine Logic",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Octonions and the Standard Model (Part 15)",
+   "link": "https://golem.ph.utexas.edu/category/2026/07/octonions_and_the_standard_mod_14.html",
+   "date": "2026-07-18T17:56:16.000Z",
+   "feed": "The n-Category Café",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "The Dottie number",
+   "link": "https://lawrencecpaulson.github.io//2026/06/26/Dottie_Number.html",
+   "date": "2026-06-26T00:00:00.000Z",
+   "feed": "Machine Logic",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "Nullius in verba: the motto of the Royal Society",
+   "link": "https://lawrencecpaulson.github.io//2026/06/17/Nullius.html",
+   "date": "2026-06-17T00:00:00.000Z",
+   "feed": "Machine Logic",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "James Proudfoot",
+   "link": "https://mydailyartdisplay.uk/2026/06/15/james-proudfoot/",
+   "date": "2026-06-15T08:12:44.000Z",
+   "feed": "My Daily Art Display",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Bordeaux Musée des Beaux-Arts. Part 2. The Bonheur Wing.",
+   "link": "https://mydailyartdisplay.uk/2026/06/07/bordeaux-musee-des-beaux-arts-part-2-the-bonheur-wing/",
+   "date": "2026-06-07T11:32:35.000Z",
+   "feed": "My Daily Art Display",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Bordeaux Musée des Beaux Arts. Part 1. The Lacour Wing.",
+   "link": "https://mydailyartdisplay.uk/2026/05/21/bordeaux-musee-des-beaux-arts-part-1-the-lacour-wing/",
+   "date": "2026-05-21T09:39:14.000Z",
+   "feed": "My Daily Art Display",
+   "topics": [
+    "arthist"
+   ]
+  },
+  {
+   "title": "Mizar: the first usable proof assistant for mathematics",
+   "link": "https://lawrencecpaulson.github.io//2026/05/07/Mizar.html",
+   "date": "2026-05-07T00:00:00.000Z",
+   "feed": "Machine Logic",
+   "topics": [
+    "math"
+   ]
+  },
+  {
+   "title": "I asked ChatGPT to look at a proof, here's what happened...",
+   "link": "https://karagila.org/2026/chatgpt/",
+   "date": "2026-01-12T05:41:50.000Z",
+   "feed": "Asaf Karagila",
+   "topics": [
+    "math"
+   ]
+  }
+ ]
+}

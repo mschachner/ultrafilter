@@ -1,0 +1,533 @@
+{
+ "generated": "2026-12-05T18:30:31.538Z",
+ "date": "2026-12-05",
+ "order": [
+  "wikipedia",
+  "nlab",
+  "sep",
+  "attic",
+  "oeis",
+  "mathoverflow",
+  "arxiv"
+ ],
+ "tabs": {
+  "wikipedia": {
+   "generated": "2026-12-05T10:42:40.324Z",
+   "date": "2026-12-05",
+   "topics": [
+    {
+     "id": "math",
+     "label": "Mathematics",
+     "articleTopics": [
+      "mathematics"
+     ]
+    },
+    {
+     "id": "sci",
+     "label": "Sciences",
+     "articleTopics": [
+      "physics",
+      "chemistry",
+      "biology",
+      "space"
+     ]
+    },
+    {
+     "id": "arthist",
+     "label": "Art history",
+     "articleTopics": [
+      "visual-arts",
+      "architecture"
+     ]
+    },
+    {
+     "id": "arts",
+     "label": "Arts",
+     "articleTopics": [
+      "performing-arts",
+      "music"
+     ]
+    },
+    {
+     "id": "climate",
+     "label": "Climate",
+     "articleTopics": [
+      "earth-and-environment"
+     ]
+    }
+   ],
+   "pickKey": "",
+   "tfa": {
+    "title": "Sachertorte",
+    "description": "Chocolate cake",
+    "extract": "Sachertorte is a sponge cake that combines chocolate sponge, apricot jam, and a chocolate glaze. It was invented by the Austrian confectioner Franz Sacher in the mid-19th century. The ingredients include butter, chocolate, eggs, flour, and sugar.",
+    "url": "https://en.wikipedia.org/wiki/Sachertorte",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Sachertorte_DSC03027.JPG/960px-Sachertorte_DSC03027.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   "picks": [
+    {
+     "topicId": "arts",
+     "topicLabel": "Arts",
+     "title": "Up Where We Belong",
+     "description": "1982 single by Joe Cocker and Jennifer Warnes",
+     "extract": "\"Up Where We Belong\" is a song written by Jack Nitzsche, Buffy Sainte-Marie and Will Jennings that was recorded by Joe Cocker and Jennifer Warnes for the 1982 film An Officer and a Gentleman. Warnes was recommended to sing a song from the film because of her previous soundtrack successes, and she had the idea for the song to be a duet that she would perform with Cocker. Jennings selected various sections of the score by Nitzsche and Sainte-Marie in creating the structure of the song and added lyrics about the struggles of life and love and the obstacles that people overcome. It was released in July of that year to coincide with the release of the film.",
+     "url": "https://en.wikipedia.org/wiki/Up_Where_We_Belong",
+     "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/ba/Upwherewebelongcover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+     "topicId": "math",
+     "topicLabel": "Mathematics",
+     "title": "Garden of Eden (cellular automaton)",
+     "description": "Pattern that has no predecessors",
+     "extract": "In a cellular automaton, a Garden of Eden is a configuration that has no predecessor. It can be the initial configuration of the automaton but cannot arise in any other way.\nJohn Tukey named these configurations after the Garden of Eden in Abrahamic religions, which was created out of nowhere.",
+     "url": "https://en.wikipedia.org/wiki/Garden_of_Eden_(cellular_automaton)",
+     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Garden_of_Eden_4.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+     "topicId": "sci",
+     "topicLabel": "Sciences",
+     "title": "Lake Patzcuaro salamander",
+     "description": "Species of amphibian",
+     "extract": "The Lake Patzcuaro salamander, locally known as achoque, is a paedomorphic species of salamander found exclusively in Lake Pátzcuaro, a high-altitude lake in the Mexican state of Michoacán. First described in 1870 by Alfredo Dugès, the species is named in honor of the French herpetologist Auguste Duméril. However, the salamander has been used as a food source and an ingredient in traditional medicines by the Purépecha people since the Pre-Columbian era. Ambystoma dumerilii are neotenic, meaning they retain their larval characteristics throughout their entire life. This results in adults that have long, heavily filamented external gills, gill slits lined with tooth-like gill rakers, and caudal fins. When stressed, Ambystoma dumerilii can undergo an incomplete metamorphosis, though this is process significantly decreases their lifespan and is often fatal.",
+     "url": "https://en.wikipedia.org/wiki/Lake_Patzcuaro_salamander",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/MX._Achoque_o_ajolote_de_P%C3%A1tzcuaro_-_Ambystoma_dumerilii_%283%29.jpg/330px-MX._Achoque_o_ajolote_de_P%C3%A1tzcuaro_-_Ambystoma_dumerilii_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+   ],
+   "id": "wikipedia",
+   "label": "Wikipedia"
+  },
+  "nlab": {
+   "items": [
+    {
+     "title": "applications of (higher) category theory",
+     "description": "I can illustrate the second approach with the same image of a nut to be opened.",
+     "extract": "I can illustrate the second approach with the same image of a nut to be opened. The first analogy which came to my mind is of immersing the nut in some softening liquid, and why not simply water? From time to time you rub so the liquid penetrates better, and otherwise you let time pass. The shell becomes more flexible through weeks and months – when the time is ripe, hand pressure is enough, the shell opens like a perfectly ripened avocado! A different image came to me a few weeks ago. The unknown thing to be known appeared to me as some stretch of earth or hard marl, resisting penetration… the sea advances insensibly in silence, nothing seems to happen, nothing moves, the water is so far off you hardly hear it… yet it finally surrounds the resistant substance.",
+     "url": "https://ncatlab.org/nlab/show/applications+of+(higher)+category+theory"
+    },
+    {
+     "title": "Hopf C-star-algebra",
+     "description": "A Hopf $C^\\ast$-algebra &lbrack;Vaes & Van Dale 2001&rbrack; is a C-star algebra equipped with structure and property analogous to that of a Hopf algebra structure on the underlying associative algebra.",
+     "extract": "A Hopf $C^\\ast$-algebra &lbrack;Vaes & Van Dale 2001&rbrack; is a C-star algebra equipped with structure and property analogous to that of a Hopf algebra structure on the underlying associative algebra. A weak $C^\\ast$-Hopf algebra according to Böhm & Szlachanyi is a star-weak Hopf algebra such that has a faithful star-representation on a Hilbert space. With suitable definitions, the central Tannaka duality-property of Hopf algebras (that their representation category is a rigid monoidal category with fiber functor) is lifted to the operator algebra context: the $C^\\ast$-representation category of a (weak) $C^\\ast$-Hopf algebra is a rigid monoidal C-star-category with fiber functor. (Böhm-Szlachanyi).",
+     "url": "https://ncatlab.org/nlab/show/Hopf+C-star-algebra"
+    },
+    {
+     "title": "Tamagawa number",
+     "description": "Let $G$ be a connected semisimple algebraic group over the field of rational numbers $\\mathbf{Q}$ or more generally over a global field $K$.",
+     "extract": "Let $G$ be a connected semisimple algebraic group over the field of rational numbers $\\mathbf{Q}$ or more generally over a global field $K$. The Tamagawa measure of $G$ is a canonical normalization of the Haar measure on $G$. (Recall that the latter is well-defined only up to scalar multiplication.) The Tamagawa number of $G$ is essentially the Tamagawa measure of the quotient coset space $G(K)\\backslash G(\\mathbf{A}_K)$, where $\\mathbf{A}$ is the ring of adeles of $K$. This is conjectured and known in many cases to be a rational number, the quotient $Pic/Sha$ of the order of the Picard group divided by that of the Tate-Shafarevich group. (MO comment)",
+     "url": "https://ncatlab.org/nlab/show/Tamagawa+number"
+    },
+    {
+     "title": "L-infinity-algebra",
+     "description": "$L_\\infty$-algebras (or strong homotopy Lie algebras) are a higher generalization (a “vertical categorification”) of Lie algebras: in an $L_\\infty$-algebra the Jacobi identity is allowed to hold (only) up to higher coherent homotopy.",
+     "extract": "$L_\\infty$-algebras (or strong homotopy Lie algebras) are a higher generalization (a “vertical categorification”) of Lie algebras: in an $L_\\infty$-algebra the Jacobi identity is allowed to hold (only) up to higher coherent homotopy. An $L_\\infty$-algebra that is concentrated in lowest degree is an ordinary Lie algebra. If it is concentrated in the lowest two degrees it is a Lie 2-algebra, etc. From another perspective: an $L_\\infty$-algebra is a Lie ∞-algebroid with a single object. $L_\\infty$-algebras are infinitesimal approximations of smooth ∞-groups in analogy to how an ordinary Lie algebra is an infinitesimal approximation of a Lie group. Under Lie integration every $L_\\infty$-algebra $\\mathfrak{g}$ “exponentiates” to a smooth ∞-group $\\Omega \\exp(\\mathfrak{g})$.",
+     "url": "https://ncatlab.org/nlab/show/L-infinity-algebra"
+    },
+    {
+     "title": "bosonic string",
+     "description": "The incarnation of the concept of string without worldsheet supersymmetry is the bosonic string of bosonic string theory.",
+     "extract": "The incarnation of the concept of string without worldsheet supersymmetry is the bosonic string of bosonic string theory. In contrast to the spinning string/superstring.",
+     "url": "https://ncatlab.org/nlab/show/bosonic+string"
+    },
+    {
+     "title": "naive G-spectrum",
+     "description": "For $G$ a topological group, a naive $G$-spectrum is a spectrum object in the category of G-spaces (e.g.",
+     "extract": "For $G$ a topological group, a naive $G$-spectrum is a spectrum object in the category of G-spaces (e.g. Carlsson 92, def. 3.1). The stable homotopy theory of spectra with $G$-action is part of the subject of equivariant stable homotopy theory. There one typically considers a richer concept of G-spectra. In that context a spectrum with $G$-action is a G-spectrum for the “trivial universe” and is called a naive G-spectrum. Naive G-spectra are obtained by stabilizing G-spaces with respect to the sphere $S^1$, while (genuine) G-spectra are obtained by inverting all representation spheres.",
+     "url": "https://ncatlab.org/nlab/show/naive+G-spectrum"
+    },
+    {
+     "title": "principal SO(3)-bundle",
+     "description": "Principal SO(3)-bundles are principal bundles with the third special orthogonal group $SO(3)$ as structure group/gauge group.",
+     "extract": "Principal SO(3)-bundles are principal bundles with the third special orthogonal group $SO(3)$ as structure group/gauge group. Applications include the frame bundle of an orientable 3-manifold as well as the (anti) self-dual bundles $\\Lambda_\\pm^2T X$ for an orientable Riemannian 4-manifold $X$, resulting from the splitting $\\mathfrak{so}(4)\\cong\\mathfrak{so}(3)\\oplus\\mathfrak{so}(3)$. Principal $SO(3)$-bundles are in particular induced by principal SU(2)-bundles using the double cover $SU(2)\\cong Spin(3)\\twoheadrightarrow SO(3)$ and principal U(2)-bundles using the canonical projection $U(2)\\cong Spin^\\mathrm{c}(3)\\cong Spin^\\mathrm{h}(2)\\rightarrow SO(3)$. In fact the latter example generalizes to every $Spin^\\mathrm{h}(n)$-bundle using the double cover of the former example:",
+     "url": "https://ncatlab.org/nlab/show/principal+SO(3)-bundle"
+    },
+    {
+     "title": "ultrascheme",
+     "description": "Ultra-schemes are locally ringed spaces locally isomorphic to the maximal spectrum of a Jacobson ring.",
+     "extract": "Ultra-schemes are locally ringed spaces locally isomorphic to the maximal spectrum of a Jacobson ring. The category of ultraschemes is equivalent to a certain non-full subcategory of schemes; namely to Jacobson schemes with morphisms locally of finite type between them. One can understand this equivalence as exhibiting “scheme theory with only closed points”. Ultra-schemes provide the answer to the question: “When is enough to consider maximal spectra of rings to develop a scheme theory?” The notion of ultra-schemes were defined by Grothendieck in EGA IV₃ to show that the category of algebraic varieties in the sense of Serre’s FAC (over an algebraically closed field $k$) is equivalent to that of reduced separated schemes of finite type over $k$. Actually, this latter equivalence is a subequivalence of the former one.",
+     "url": "https://ncatlab.org/nlab/show/ultrascheme"
+    },
+    {
+     "title": "graph of groups",
+     "description": "Given a group action on a graph $Y$ (with involution on the edges), one gets a quotient graph $X=Y/G$ together with the family of the stabilisers on the vertices and on the edges.",
+     "extract": "Given a group action on a graph $Y$ (with involution on the edges), one gets a quotient graph $X=Y/G$ together with the family of the stabilisers on the vertices and on the edges. Abstracting this gives a graph of groups.",
+     "url": "https://ncatlab.org/nlab/show/graph+of+groups"
+    },
+    {
+     "title": "homotopy 2-category",
+     "description": "The homotopy 2-category of an (∞,n)-category $\\mathcal{C}$ is the 2-category $Ho_2(\\mathcal{C})$ with the same objects and 1-morphisms as $\\mathcal{C}$ and with the 2-morphisms being the equivalence classes of 2-morphisms of $\\mathcal{C}$.",
+     "extract": "The homotopy 2-category of an (∞,n)-category $\\mathcal{C}$ is the 2-category $Ho_2(\\mathcal{C})$ with the same objects and 1-morphisms as $\\mathcal{C}$ and with the 2-morphisms being the equivalence classes of 2-morphisms of $\\mathcal{C}$. In other words, for every pair $X,Y$ of objects in $\\mathcal{C}$, the hom-category $Ho_2(\\mathcal{C})(X,Y)$ is the ordinary homotopy category of the $(\\infty,n-1)$-category $\\mathcal{C}(X,Y)$.",
+     "url": "https://ncatlab.org/nlab/show/homotopy+2-category"
+    },
+    {
+     "title": "analytic space",
+     "description": "Analytic spaces are spaces that are locally modeled on formal duals of sub-algebras of power series algebras on elements with certain convergence properties with respect to given seminorms.",
+     "extract": "Analytic spaces are spaces that are locally modeled on formal duals of sub-algebras of power series algebras on elements with certain convergence properties with respect to given seminorms. This is in contrast to (formal) algebraic spaces ((formal) schemes) where no convergence properties are considered. In complex analytic geometry analytic spaces – complex analytic space – are a vast generalization of complex analytic manifolds and are usually treated in the formalism of locally ringed spaces. In this case the GAGA-principle closely relates complex analytic geometry with algebraic geometry over the complex numbers.",
+     "url": "https://ncatlab.org/nlab/show/analytic+space"
+    },
+    {
+     "title": "semiotics",
+     "description": "Semiotics is a general science about systems of signs, e.g.",
+     "extract": "Semiotics is a general science about systems of signs, e.g. within culture, law, linguistics etc. It is closely related to semantics because a sign involves a correspondence between its form/expression (signifying) and its external pointer/meaning (signified). It also studies mechanisms how these semiotic systems appear, develop and disappear in real world (e.g. in communities).",
+     "url": "https://ncatlab.org/nlab/show/semiotics"
+    }
+   ],
+   "perPage": 3,
+   "pool": 20235,
+   "id": "nlab",
+   "label": "nLab",
+   "pickKey": "",
+   "date": "2026-12-05",
+   "generated": "2026-12-05T10:42:42.745Z",
+   "math": true
+  },
+  "sep": {
+   "items": [
+    {
+     "title": "Aristotle’s Rhetoric",
+     "description": "First published May 2, 2002; revised Mar 15, 2022",
+     "extract": "Aristotle’s Rhetoric has had an unparalleled influence on the development of the art of rhetoric. In addition to Aristotle’s disciples and followers, the so-called Peripatetic philosophers (see Fortenbaugh/Mirhady 1994), famous Roman teachers of rhetoric, such as Cicero and Quintilian, frequently used elements stemming from Aristotle’s rhetorical theory. These latter authors, however, were not primarily interested in a meticulous interpretation of Aristotle’s writings, but were rather looking for a conceptual framework for their own manuals of rhetoric. This is one of the reasons why for two millennia the interpretation of Aristotelian rhetoric has been pursued by those concerned primarily with the history of rhetoric rather than philosophy. This association with the rhetorical rather than with the philosophical tradition is also mirrored in the fact that in the most influential manuscripts and editions, the text of Aristotle’s Rhetoric (for its transmission see Kassel 1971) was surrounded by rhetorical works and speeches written by other Greek and Latin authors, and was thus seldom interpreted in the context of Aristotle’s philosophical works. It was not until the last few decades that the philosophically salient features of the Aristotelian rhetoric have been acknowledged (e.g. in the collections Furley/Nehamas 1994 and Rorty 1996; for a more general survey of scholarship in the 20th century see Natali 1994). Most notably, scholars became aware of the fact that Aristotle’s rhetorical analysis of persuasion draws on many concepts and ideas that are also treated in his logical, ethical, political and psychological writings, so that the Rhetoric became increasingly perceived as well-integrated part of the Aristotelian oeuvre. For example, Aristotle’s Rhetoric is inextricably connected with the history of ancient logic (see Allen 2008 and, more generally, ancient logic) and is often taken as an important inspiration for modern argumentation theory (see van Eemeren 2013 and, more generally, dialogical logic). Some authors have stressed the Rhetoric’s affinity to Aristotle’s ethical theory (see e.g. Woerner 1990), while others were attracted by Aristotle’s rhetorical account of metaphor (see e.g. Ricoeur 1996 and, more generally, metaphor). Most significantly, philosophers and scholars began to turn their attention to the Rhetoric’s account of the passions or emotions, which is not only richer than in any other Aristotelian treatise, but was also seen as manifesting an early example of cognitive, judgement-based accounts of emotions (see e.g. Nussbaum 1996, Konstan 2006 and, more generally, §5 of emotion).",
+     "url": "https://plato.stanford.edu/entries/aristotle-rhetoric/"
+    },
+    {
+     "title": "Herbert Spencer",
+     "description": "First published Dec 15, 2002; revised Nov 5, 2026",
+     "extract": "Herbert Spencer (1820–1903) is typically, though quite wrongly, considered a coarse social Darwinist. After all, Spencer, and not Darwin, coined the infamous expression “survival of the fittest”, leading G. E. Moore to conclude erroneously in Principia Ethica (1903) that Spencer committed the naturalistic fallacy. According to Moore, Spencer’s practical reasoning was deeply flawed insofar as he purportedly conflated mere survivability (a natural property) with goodness itself (a non-natural property).[1]",
+     "url": "https://plato.stanford.edu/entries/spencer/"
+    },
+    {
+     "title": "Plato’s Myths",
+     "description": "First published Jul 23, 2009; revised May 24, 2022",
+     "extract": "What the ancient Greeks—at least in the archaic phase of their civilization—called muthos was quite different from what we and the media nowadays call “myth”. For them a muthos was a true story, a story that unveils the true origin of the world and human beings. For us a myth is something to be “debunked”: a widespread, popular belief that is in fact false. In archaic Greece the memorable was transmitted orally through poetry, which often relied on myth. However, starting with the beginning of the seventh century BC two types of discourse emerged that were set in opposition to poetry: history (as shaped by, most notably, Thucydides) and philosophy (as shaped by the peri phuseōs tradition of the sixth and fifth centuries BC). These two types of discourse were naturalistic alternatives to the poetic accounts of things. Plato broke to some extent from the philosophical tradition of the sixth and fifth centuries in that he uses both traditional myths and myths he invents and gives them some role to play in his philosophical endeavor. He thus seems to attempt to overcome the traditional opposition between muthos and logos.",
+     "url": "https://plato.stanford.edu/entries/plato-myths/"
+    },
+    {
+     "title": "Solomon Ibn Gabirol [Avicebron]",
+     "description": "First published Sep 23, 2010",
+     "extract": "A prolific poet and the author of the Fons Vitae, Ibn Gabirol is well known in the history of philosophy for the doctrine that all things —including soul and intellect—are comprised of matter and form (“Universal Hylomorphism”), and for his emphasis on Divine Will. Ibn Gabirol is moved first and foremost by the Neoplatonic theological sense that God's reality infuses all things, and by the concomitant ethical and existential ideal of Neoplatonic Return—the notion that we must strive, through mind and deed, to reclaim our own truest being and likeness to our source. Thought wrongly by centuries of Christian scholastics to be either a Christian defender of Augustine or a Muslim misreader of Aristotle, Ibn Gabirol is in fact a Jewish Neoplatonist who, under the additional influence of Pseudo Empedoclean ideas, paints for us a modified Plotinian universe in which all things are rooted in various “layers” of matters and forms which reveal the mediating graces of God's own Will/Wisdom/Word. For Ibn Gabirol, everything (even the simple unity of intellect itself) reveals a matter+form complexity, mirroring in this way the complex unity of God's own “essential” and “active” moments. Where God reveals himself as the “Fountain of Life,” our material core acts as the river through which we may return always to our source.",
+     "url": "https://plato.stanford.edu/entries/ibn-gabirol/"
+    },
+    {
+     "title": "Margaret Lucas Cavendish",
+     "description": "First published Oct 16, 2009; revised Dec 8, 2022",
+     "extract": "Margaret Lucas Cavendish was a philosopher, poet, scientist, fiction-writer, and playwright who lived in the Seventeenth Century. Her work is important for a number of reasons. One is that it lays out an early and compelling version of the naturalism that is found in current-day philosophy and science. It also offers important insights that bear on recent discussions of the nature and characteristics of intelligence and the question of whether or not the bodies that surround us are minded and intelligent. Another reason that the work of Cavendish is important is that it anticipates some of the central views and arguments that are more commonly associated with figures like Thomas Hobbes and David Hume. She also offers novel and compelling responses to questions that are central to the discussions of the Seventeenth Century – for example, about whether sense perception is by means of impressions; about whether human beings are free in a libertarian or a compatibilist sense; about whether there is any true disorder in the natural world; about the limits of knowledge, and the limits of ideas and language; and about how motion is transferred between bodies. In addition, she takes on important debates in social and political philosophy, with a focus on issues of agency and authority. She asks in particular about the relation between an individual’s desire to live a life with which they identify and the receptivity that that desire encounters in the surrounding environment.",
+     "url": "https://plato.stanford.edu/entries/margaret-cavendish/"
+    },
+    {
+     "title": "Aristotle on Non-contradiction",
+     "description": "First published Feb 2, 2007; revised Oct 19, 2023",
+     "extract": "According to Aristotle, first philosophy, or metaphysics, deals with ontology and first principles, of which the principle (or law) of non-contradiction is the firmest. Aristotle says that without the principle of non-contradiction we could not know anything that we do know. Presumably, we could not demarcate the subject matter of any of the special sciences, for example, biology or mathematics, and we would not be able to distinguish between what something is, for example a human being or a frog, and what it is like, for example pale or green. Aristotle’s own distinction between essence and accident would be impossible to draw, and the inability to draw distinctions in general would make rational discussion impossible. According to Aristotle, the principle of non-contradiction is a principle of scientific inquiry, reasoning and communication that we cannot do without.",
+     "url": "https://plato.stanford.edu/entries/aristotle-noncontradiction/"
+    },
+    {
+     "title": "Phenomenological Approaches to Ethics and Information Technology",
+     "description": "First published Feb 19, 2005; revised Jun 29, 2017",
+     "extract": "Information and communication technology (simply referred to as ‘information technology’ here) is changing many aspects of human endeavour and existence. This is beyond dispute for most. What are contested are the social and ethical implications of these changes. Possible sources of these disputes are the multiple ways in which one can conceptualize and interpret the information technology/society interrelationship. Each of these ways of conceptualization and interpretation enables one to see the information technology/society relationship differently and therefore construe its social and ethical implications in a different manner. At the center of this technology/society interrelationship we find many complex questions about the nature of the human, the technical, agency, autonomy, freedom and much more. This is indeed a vast intellectual landscape, which can obviously not be explored here in its fullness. This entry is about just one particular perspective on this landscape. It is primarily concerned with the phenomenological approach to interpreting information technology and its social and ethical implications. It should be noted from the start that there is not a unified phenomenological tradition or approach to information technology in particular, or other phenomena more generally. The phenomenological tradition consists of many different approaches that share certain characteristics (certain family resemblances, one might say) but not all. We may however suggest, with Don Ihde (2003,133), that they all accept that “phenomenology investigates the conditions of what makes things appear as such [as that which we take them to be].” Differently stated, phenomenology suggests that there is a co-constitutive relationship between us and the phenomena we encounter in our engagement with the world. In this sense phenomenologists would suggest that to understand the technology/society relationship we need to reveal how they co-constitute each other—i.e. draw on each other for their ongoing meaning and sense. We will elaborate more precisely what this means in section 2 below. However, in order to understand the distinctiveness of the phenomenological approach other possible ways of interpreting this technology/society relationship will also be outlined briefly below.",
+     "url": "https://plato.stanford.edu/entries/ethics-it-phenomenology/"
+    },
+    {
+     "title": "Modern Confucianism",
+     "description": "First published Dec 11, 2023",
+     "extract": "Modern or contemporary Confucianism refers to developments in Confucian thought from the early twentieth century to the present. It is frequently referred to as New Confucianism, though this term is sometimes used more narrowly (for more, see below). It can also create some confusion with the term Neo-Confucianism, which typically means Song-Ming Confucianism. All these terms—modern Confucianism, contemporary Confucianism, and New Confucianism—are used to translate the common Chinese terms for this period, dangdai xin ruxue 當代新儒學 or xiandai xin rujia 現代新儒家. A growing number of scholars use “Ruism” instead of “Confucianism”, as it is closer to the Chinese terms. However, Confucianism remains the more familiar English term.",
+     "url": "https://plato.stanford.edu/entries/confucianism-modern/"
+    },
+    {
+     "title": "Inner Speech",
+     "description": "First published Sep 14, 2023",
+     "extract": "Inner speech is known as the “little voice in the head” or “thinking in words.” It attracts philosophical attention in part because it is a phenomenon where several topics of perennial interest intersect: language, consciousness, thought, imagery, communication, imagination, and self-knowledge all appear to connect in some way or other to the little voice in the head. Specific questions about inner speech that have exercised philosophers include its similarities to, and differences from, outer speech; its relationship to reasoning and conceptual thought; its broader cognitive roles—especially within metacognition and self-knowledge; and the role it can play in explanations of auditory verbal hallucinations and “thought insertion”.",
+     "url": "https://plato.stanford.edu/entries/inner-speech/"
+    }
+   ],
+   "perPage": 3,
+   "pool": 1874,
+   "id": "sep",
+   "label": "SEP",
+   "pickKey": "",
+   "date": "2026-12-05",
+   "generated": "2026-12-05T10:42:43.448Z"
+  },
+  "attic": {
+   "items": [
+    {
+     "title": "Reflecting cardinals",
+     "description": "Reflection is a fundamental motivating concern in set theory.",
+     "extract": "Reflection is a fundamental motivating concern in set theory. The theory of ZFC can be equivalently axiomatized over the very weak Kripke-Platek set theory by the addition of the reflection theorem scheme, below, since instances of the replacement axiom will follow from an instance of $\\Delta\\_0$-separation after reflection down to a $V\\_\\alpha$ containing the range of the defined function. Several philosophers have advanced philosophical justifications of large cardinals based on ideas arising from reflection.",
+     "url": "https://neugierde.github.io/cantors-attic/Reflecting"
+    },
+    {
+     "title": "The aleph numbers, $\\aleph_\\alpha$",
+     "description": "The aleph function, denoted $\\aleph$, provides a 1 to 1 correspondence between the ordinal and the cardinal numbers.",
+     "extract": "The aleph function, denoted $\\aleph$, provides a 1 to 1 correspondence between the ordinal and the cardinal numbers. In fact, it is the only order-isomorphism between the ordinals and cardinals, with respect to membership. It is a strictly monotone ordinal function which can be defined via transfinite recursion in the following manner:",
+     "url": "https://neugierde.github.io/cantors-attic/Aleph"
+    },
+    {
+     "title": "Rowbottom cardinal",
+     "description": "Rowbottom cardinals were discovered by Frederick Rowbottom in 1971 as a strong large cardinal axiom which implies the existence and consistency of $0^{\\#}$.",
+     "extract": "Rowbottom cardinals were discovered by Frederick Rowbottom in 1971 as a strong large cardinal axiom which implies the existence and consistency of $0^{\\#}$. In terms of consistency strength, ZFC + Rowbottom is equiconsistent to ZFC + Jónsson, ZFC + Rowbottom is equiconsistent to ZFC + Ramsey, and ZFC + Rowbottom is stronger than ZFC + $0^{\\\\#}$. Every Rowbottom cardinal is Jónsson, and every Ramsey cardinal is Rowbottom. {% cite Kanamori2009 %}",
+     "url": "https://neugierde.github.io/cantors-attic/Rowbottom"
+    },
+    {
+     "title": "Nearly $\\theta$-supercompact cardinals",
+     "description": "The near $\\theta$-supercompactness hierarchy of cardinals was introduced by Jason Schanker in {% cite Schanker2012 %} and {% cite Schanker2011a %}.",
+     "extract": "The near $\\theta$-supercompactness hierarchy of cardinals was introduced by Jason Schanker in {% cite Schanker2012 %} and {% cite Schanker2011a %}. The hierarchy stratifies the $\\theta$-supercompactness hierarchy in the sense that every $\\theta$-supercompact cardinal is nearly $\\theta$-supercompact, and every nearly $2^{\\theta^{ {<}\\kappa}}$-supercompact cardinal $\\kappa$ is $\\theta$-supercompact. However, these cardinals can be very different. For example, relative to the existence of a supercompact cardinal $\\kappa$ with an inaccessible cardinal $\\theta$ above it, we can force to destroy $\\kappa$'s measurability while still retaining its near $\\theta$-supercompactness and the weak inaccessibility of $\\theta$. Yet, if $\\theta^{ {<}\\kappa} = \\theta$ and $\\kappa$ is $\\theta$-supercompact, we can also force to preserve $\\kappa$'s $\\theta$-supercompactness while destroying any potential near $\\theta^+$-supercompactness without collapsing cardinals below $\\theta^{++}$. Assuming that $\\theta^{ {<}\\kappa} = \\theta$, nearly $\\theta$-supercompact cardinals $\\kappa$ exhibit a hybrid of weak compactness and supercompactness in that the witnessing embeddings are between $\\text{ZFC}^-$ ($\\text{ZFC}$ minus the powerset axiom) models of size $\\theta$ but are generated by \"partially normal\" fine filters on $\\mathcal{P}\\_{\\kappa}(\\theta$). Weakly compact cardinals $\\kappa$ are nearly $\\kappa$-supercompact.",
+     "url": "https://neugierde.github.io/cantors-attic/Nearly_supercompact"
+    },
+    {
+     "title": "Extended Veblen function",
+     "description": "The Extended Veblen function is a function with more than 2 arguments to express ordinals from \\(\\Gamma\\_0\\) to \\(\\psi(\\Omega^{\\Omega^\\omega})\\), the small Veblen ordinal.",
+     "extract": "The Extended Veblen function is a function with more than 2 arguments to express ordinals from \\(\\Gamma\\_0\\) to \\(\\psi(\\Omega^{\\Omega^\\omega})\\), the small Veblen ordinal.",
+     "url": "https://neugierde.github.io/cantors-attic/Extended_Veblen_function"
+    },
+    {
+     "title": "$\\exists j:L(V_{\\lambda+1})\\to L(V_{\\lambda+1})$",
+     "description": "The axiom I0, the large cardinal axiom of the title, asserts that some nontrivial elementary embedding $j:V\\_{\\lambda+1}\\to V\\_{\\lambda+1}$ extends to a nontrivial elementary embedding $j:L(V\\_{\\lambda+1})\\to L(V\\_{\\lambda+1})$, where $L(V\\_{\\lambda+1})$ is the transitive proper class obtained by starting with $V\\_{\\lambda+1}$ and forming the constructible hierarchy over $V\\_{\\lambda+1}$ in the usual fashion (see constructible universe).",
+     "extract": "The axiom I0, the large cardinal axiom of the title, asserts that some nontrivial elementary embedding $j:V\\_{\\lambda+1}\\to V\\_{\\lambda+1}$ extends to a nontrivial elementary embedding $j:L(V\\_{\\lambda+1})\\to L(V\\_{\\lambda+1})$, where $L(V\\_{\\lambda+1})$ is the transitive proper class obtained by starting with $V\\_{\\lambda+1}$ and forming the constructible hierarchy over $V\\_{\\lambda+1}$ in the usual fashion (see constructible universe). An alternate, but equivalent formulation asserts the existence of some nontrivial elementary embedding $j:L(V\\_{\\lambda+1})\\to L(V\\_{\\lambda+1})$ with $\\mathrm{crit}(j) < \\lambda$. The critical point assumption is essential for the large cardinal strength as otherwise the axiom would follow from the existence of some measurable cardinal above $\\lambda$. The axiom is of rank into rank type, despite its formulation as an embedding between proper classes, and embeddings witnessing the axiom known as $\\text{I0}$ embeddings.",
+     "url": "https://neugierde.github.io/cantors-attic/L_of_V_lambda+1"
+    },
+    {
+     "title": "Cardinality",
+     "description": "Cardinality is the bare notion of size, we measure \"how many elements\" are in a given set.",
+     "extract": "Cardinality is the bare notion of size, we measure \"how many elements\" are in a given set. Finite sets are simple that way, a set $A$ is finite it there is a natural number $k$ such that $A=\\{a\\_1,\\ldots,a\\_k\\}$. That is to say that there exists a bijection between $A$ and $\\{0,\\ldots,k-1\\}$. We generalize this idea and say that two sets are of the same cardinality if there exists a bijection between them (often we say \"equinumerous\" or \"equipotent\").",
+     "url": "https://neugierde.github.io/cantors-attic/Cardinality"
+    },
+    {
+     "title": "The Wholeness Axioms",
+     "description": "The wholeness axioms, proposed by Paul Corazza {% cite Corazza2000 Corazza2003 %}, occupy a high place in the upper stratosphere of the large cardinal hierarchy, intended as slight weakenings of the Kunen inconsistency, but similar in spirit.",
+     "extract": "The wholeness axioms, proposed by Paul Corazza {% cite Corazza2000 Corazza2003 %}, occupy a high place in the upper stratosphere of the large cardinal hierarchy, intended as slight weakenings of the Kunen inconsistency, but similar in spirit.",
+     "url": "https://neugierde.github.io/cantors-attic/Wholeness_axioms"
+    },
+    {
+     "title": "Cardinal numbers",
+     "description": "Cardinality is a measure of the size of a set.",
+     "extract": "Cardinality is a measure of the size of a set. Two sets have the same cardinality---they are said to be equinumerous---when there is a one-to-one correspondence between their elements. The cardinality assignment problem is the problem of assigning to each equinumerosity class a cardinal number to represent it. In ZFC, this problem can be solved via the well-ordering principle, which asserts that every set can be well-ordered and therefore admits a bijection with a unique smallest ordinal, an initial ordinal. By this means, in ZFC we are able to assing to every set $X$ a canonical representative of its equinumerosity class, the smallest ordinal bijective with $X$.",
+     "url": "https://neugierde.github.io/cantors-attic/Cardinal"
+    }
+   ],
+   "perPage": 3,
+   "pool": 125,
+   "id": "attic",
+   "label": "Cantor's Attic",
+   "pickKey": "",
+   "date": "2026-12-05",
+   "generated": "2026-12-05T10:42:46.102Z",
+   "math": true
+  },
+  "oeis": {
+   "items": [
+    {
+     "title": "Roman numerals written using 1 for I, 2 for V, 3 for X, 4 for L, 5 for C, 6 for D, 7 for M.",
+     "description": "A061493 · Frank Ellermann · easy · fini · full",
+     "extract": "1, 11, 111, 12, 2, 21, 211, 2111, 13, 3, 31, 311, 3111, 312, 32, 321, 3211, 32111, 313, 33, 331, 3311, 33111, 3312, 332, 3321, 33211, 332111, 3313, 333, 3331, 33311, 333111, 33312, 3332, 33321, 333211, 3332111, 33313, 34, 341, 3411, 34111, 3412",
+     "mono": true,
+     "url": "https://oeis.org/A061493"
+    },
+    {
+     "title": "Solution of the complementary equation a(n) = a(n-1) + a(n-2) + b(n-1) - b(n-2) + n, where a(0) = 1, a(1) = 2, b(0) = 3, and (a(n)) and (b(n)) are increasing complementary sequences.",
+     "description": "A294563 · Clark Kimberling · easy",
+     "extract": "1, 2, 6, 12, 24, 42, 73, 123, 205, 339, 555, 906, 1474, 2394, 3883, 6293, 10193, 16504, 26716, 43240, 69978, 113240, 183241, 296505, 479771, 776302, 1256100, 2032430, 3288559, 5321019, 8609609, 13930660, 22540302, 36470996, 59011333, 95482365",
+     "mono": true,
+     "url": "https://oeis.org/A294563"
+    },
+    {
+     "title": "Limiting reverse row of the array A274196.",
+     "description": "A274201 · Clark Kimberling · easy",
+     "extract": "1, 1, 1, 1, 2, 2, 2, 3, 4, 4, 5, 7, 8, 9, 12, 15, 17, 21, 27, 32, 37, 47, 58, 68, 82, 103, 124, 147, 181, 223, 266, 321, 396, 480, 575, 701, 858, 1033, 1248, 1525, 1852, 2232, 2712, 3305, 3998, 4836, 5886, 7148, 8644, 10487, 12752, 15453, 18713, 22731, 27596",
+     "mono": true,
+     "url": "https://oeis.org/A274201"
+    },
+    {
+     "title": "Smallest palindrome corresponding to A084050(n).",
+     "description": "A084051 · Amarnath Murthy and Meenakshi Srikanth (menakans(AT)yahoo.com) · easy",
+     "extract": "1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 11, 2, 22, 3, 33, 4, 44, 5, 55, 6, 66, 7, 77, 8, 88, 9, 99, 1, 11, 11, 111, 121, 131, 141, 151, 161, 171, 181, 191, 121, 212, 131, 313, 141, 414, 151, 515, 161, 616, 171, 717, 181, 818, 191, 919, 2, 22, 121, 212, 22, 212, 222, 232, 242, 252",
+     "mono": true,
+     "url": "https://oeis.org/A084051"
+    },
+    {
+     "title": "Records in A094847.",
+     "description": "A094849 · N. J. A. Sloane",
+     "extract": "5, 53, 173, 293, 437, 9173, 24653, 74093, 170957, 214037, 2004917, 44401013, 71148173, 154554077, 163520117, 261153653, 1728061733, 9447241877, 19553206613, 49107823133, 385995595277, 13213747959653, 14506773263237, 57824199003317, 160909740894437, 370095509388197, 1409029796180597, 4075316253649373, 18974003020179917, 224117990614052477, 637754768063384837, 4472988326827347533",
+     "mono": true,
+     "url": "https://oeis.org/A094849"
+    },
+    {
+     "title": "Expansion of e.g.f. exp(x^2/(1+x)).",
+     "description": "A293120 · Seiichi Manyama",
+     "extract": "1, 0, 2, -6, 36, -240, 1920, -17640, 183120, -2116800, 26943840, -374220000, 5628934080, -91122071040, 1579034096640, -29155689763200, 571308920582400, -11838533804697600, 258608278645516800, -5938673374272038400, 143003892952893772800",
+     "mono": true,
+     "url": "https://oeis.org/A293120"
+    },
+    {
+     "title": "Numbers n such that n divides the (left) concatenation of all numbers <= n written in base 10 (most significant digit on right).",
+     "description": "A061963 · Larry Reeves (larryr(AT)acm.org)",
+     "extract": "1, 3, 9, 189, 753, 987, 6739, 10953, 51963, 171897, 224081, 635031, 1135001, 4437459",
+     "mono": true,
+     "url": "https://oeis.org/A061963"
+    },
+    {
+     "title": "Number of Hamiltonian cycles on 4n+2 X 4n+2 grid with at least 90-degree rotational symmetry.",
+     "description": "A238819 · N. J. A. Sloane",
+     "extract": "1, 2, 204, 510718, 31008619522, 43911490791183200, 1424639466911800364132674, 1048492580133908850434091619741314",
+     "mono": true,
+     "url": "https://oeis.org/A238819"
+    }
+   ],
+   "perPage": 3,
+   "id": "oeis",
+   "label": "OEIS",
+   "pickKey": "",
+   "date": "2026-12-05",
+   "generated": "2026-12-05T10:42:48.394Z"
+  },
+  "mathoverflow": {
+   "items": [
+    {
+     "title": "Belief in some fragment of ZFC but not its entirety",
+     "description": "▲ 23 · 3 answers ✓ · reference-request, mathematical-philosophy",
+     "extract": "I hope this question is within the scope of MO. I have a twin brother. He and I have have read the same (finitely many!) mathematical proofs in our lifetime. For the sake of simplicity, let's assume that they were all valid proofs from ZFC. He and I both have recognized the validity of the proofs and believed in the axioms used in them. So my belief in the consequences of those proofs is shared by him. But he and I are different in one crucial point: whereas I believe that every axiom of ZFC is true, my brother does not. Every time he sees an instance of Separation, an axiom schema, he ponders about it a bit, and decides if he accepts that instance as true. (Let's forget about Replacement for now as it's mostly irrelevant for \"ordinary\" mathematics, but the story remains largely the same there.) So far he has accepted every such instance, and he will likely accept every instance of Separation that has appeared in proofs written so far. But he reserves the possibility that one day he might reject one instance. Note that while he has an idiosyncratic view on the foundation of mathematics, he in practice accepts exactly the same arguments as I (or average mathematicians) do. One possible difference between him and us is that knowledge of a mere existence of a ZFC proof of a proposition does not convince him of it; before doing so, he needs to go through the proof and examine each instance of the axiom schemata. Question: has the kind of belief in ZFC that my brother has been described and studied in philosophy of mathematics? That is, on an agent who believes in only some instances, but not necessarily all, of the axiom schemata of ZFC? My agent in question may have a fixed set $S$ of instances of the schemata beforehand, or make a case-by-case judgment. In the former case, if $S$ is based on the Levy hierarchy, there is a lot that have been said about this, so I would like a reference on the latter case, or the former case with weirder $S$. Addendum. There are a lot of moving parts to the set-up above, some of them closer to my original idea and others further, and I believe many of them are equally interesting. But the following is what I had in mind. My brother is a Platonist, and when he ponders about whether or not he accepts a given ZFC proof, he ponders if the instances of Separation (and Replacement) appearing there are true. I wanted to be vague about how belief in an mathematical principle as a true proposition might arise (as I was aware of some of the literature about this).",
+     "url": "https://mathoverflow.net/questions/518347/belief-in-some-fragment-of-zfc-but-not-its-entirety",
+     "when": "2026-12-01"
+    },
+    {
+     "title": "Automorphisms of the embeddability order of linear orders",
+     "description": "▲ 10 · 1 answer ✓ · order-theory, automorphism-groups",
+     "extract": "Let $\\mathbb{LO}$ be the class of all linearly ordered sets. For $L,M\\in\\mathbb{LO}$, write $L\\leq M$ if $L$ is order-embeddable into $M$, and let $L\\sim M$ mean that $L\\leq M$ and $M\\leq L$. Let $\\mathbb{LO}_\\kappa\\subseteq \\mathbb{LO}$ be a class of linear ordered sets of size $\\kappa$. Consider the quotient partial order $P=\\mathbb{LO}/\\sim$ and $P_\\kappa=\\mathbb{LO}_\\kappa/\\sim$ ordered by embeddability. There are two obvious automorphisms of $P$ and $P_\\kappa$: the identity and the order-reversal map $[L]\\longmapsto [L^*]$, where $L^*$ is the reverse of $L$. Question. Are these the only automorphisms of $P$? For which infinite cardinals $\\kappa$ does the same hold for $P_\\kappa$? Here, automorphisms of $P$ are understood as class automorphisms, for instance in GBC. For any $x\\in P$, the principal down-set $\\{y\\in P : y\\leq x\\}$ is linearly ordered if and only if $x$ is represented by a well-order or a reverse well-order. Indeed, any linear order which is neither a well-order nor a reverse well-order contains copies of both $\\omega$ and $\\omega^*$, which are incomparable under embeddability. Consequently, every automorphism of $P$, after possibly composing it with order reversal, fixes the equivalence classes of all well-orders and reverse well-orders. The same applies to $P_\\omega$. $[\\mathbb{Q}]$ is the largest element of $P_\\omega$ and Laver's theorem implies that $P_\\omega$ is well-quasi-ordered. PFA might be useful in the case of $P_{\\omega_1}$, since Moore proved that PFA implies the existence of a five-element basis for the uncountable linear orders. Any partial answers or relevant references would be welcome!",
+     "url": "https://mathoverflow.net/questions/518417/automorphisms-of-the-embeddability-order-of-linear-orders",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "Borel decomposition of $\\mathbb{R}^n$ into isometric copies of $S^1$",
+     "description": "▲ 6 · 0 answers · lo.logic, mg.metric-geometry, descriptive-set-theory",
+     "extract": "There are some results on the problem of covering $\\mathbb{R}^m$ with disjoint copies of $S^n$. For a brief history of the problem and the existing literature on the problem, one can read Section 1.1 of this paper by Fatalini. It is known that there exits a decomposition of $\\mathbb{R}^3$ into isometric copies of $S^1$, for example, see this MathOverflow question. It is also known that there exists a Borel decomposition of $\\mathbb{R}^3$ into homeomorphic copies of $S^1$, for example, see Szulkin's paper. The problem of the existence of a Borel decomposition of $\\mathbb{R}^3$ into isometric copies of $S^1$ was raised by Joel David Hamkins on MathOverflow. While pondering on this problem, I have come to realize that the existing literature does not seem to answer the following weakening of Joel's question. Does there exist an integer $n \\geq 1$ such that there exists a Borel decomposition of $\\mathbb{R}^n$ into isometric copies of $S^1$? Here a decomposition being Borel may be interpreted as the equivalence relation of lying on the same unit circle being a Borel subset of $\\mathbb{R}^n \\times \\mathbb{R}^n$.",
+     "url": "https://mathoverflow.net/questions/518342/borel-decomposition-of-mathbbrn-into-isometric-copies-of-s1",
+     "when": "2026-12-01"
+    },
+    {
+     "title": "Dedekind finite to Bishop finite under countable choice",
+     "description": "▲ 4 · 1 answer ✓ · lo.logic, axiom-of-choice, constructive-mathematics",
+     "extract": "To be careful by Dedekind finite I mean the following, $$ \\operatorname{DedFin}(X) := \\forall (f : X \\rightarrow X), \\textbf{ injective } f \\implies \\textbf{ bijective } f. $$ By Bishop finite I mean for some natural number $n$, some equivalence to the standard finite set $[n] := \\{k \\in \\mathbb{N} \\mid k < n \\} $. I have variously read that under countable choice Dedekind finite is equivalent to Bishop finite. But I seem to only find this for the other version of Dedekind finite, that is $$ \\operatorname{OtherDedFin}(X) := \\forall (f : \\mathbb{N} \\rightarrow X), \\exists m , n; m \\neq n \\land f(m)=f(n). $$ Can one prove assuming in let's say IZF+countable choice that DedFin implies finite?",
+     "url": "https://mathoverflow.net/questions/518428/dedekind-finite-to-bishop-finite-under-countable-choice",
+     "when": "2026-12-05"
+    },
+    {
+     "title": "Do universal-set theories offer a substantial contribution to Feferman's programme for unlimited category theory?",
+     "description": "▲ 3 · 0 answers · ct.category-theory, lo.logic, foundations",
+     "extract": "One often hears of the category of all groups, the category of all sets, or even the category of all categories. Feferman's programme for unlimited category theory sought a foundational system in which such unrestricted categories could be constructed while retaining familiar mathematical operations. However, the usual set-theoretic approaches to category theory rely on distinctions between small and large sets, proper classes, or Grothendieck universes. Even in stratified set theories such as NF and NFU, strongly Cantorian sets are typically invoked to recover an ordinary elementary topos. There are also fundamental obstacles to Feferman's programme. McLarty [2] established the failure of Cartesian closedness of the categories of sets and small categories in NF under natural assumptions on function coding. More generally, Ernst [3] showed that Feferman's requirements for unlimited category theory, under their intended formulation, are jointly inconsistent. In recent personal attempts to accommodate large categories, I have investigated two systems, both of which admit relative-consistency arguments with respect to ZFC. The first approach extends NFU by a partial injective coding relation, together with axioms of local function representation and power representation. The resulting category contains every NFU set of sets as an object, including the set of all NFU sets itself, which is non-Cantorian. With Choice, this category satisfies the axioms of Lawvere's Elementary Theory of the Category of Sets (ETCS). Thus, ordinary categorical power objects, exponentials and natural numbers objects become available even for certain non-Cantorian large sets. Forster, Lewicki and Vidrine [4] obtain a modified notion of a topos adapted to stratified set theory, while recovering an ordinary elementary topos on the strongly Cantorian sets. The distinguishing feature of the present approach is that it obtains an ordinary elementary topos containing every NFU set of sets, regardless of its Cantorianity, including the set of all sets itself. The second approach extends Multi-Level Extension Set Theory (MLEST), in which countably many extensional membership relations coexist on a single domain, with comprehension proceeding from one membership language to the next. In this system, categories are represented by ordered tuples whose collections of objects, morphisms and structural graphs are given by second-membership extensions. The theory admits a category of all such categories, with all represented functors between them as its morphisms. Since this category is itself represented in exactly the same manner, it is an object of itself. The system also admits functor categories with represented natural transformations and their composition operations. A possible further development is to address the obstruction to Cartesian closedness by representing evaluation maps at higher membership levels without changing the underlying domain. My question is: Do these two approaches represent a substantial contribution towards realizing Feferman's programme for unlimited category theory, notwithstanding the limitations established by McLarty and Ernst? In particular, what is the mathematical or foundational significance of having: A category satisfying ETCS that contains every ambient set of sets, including the set of all sets itself, among its objects? A category of all categories represented in a specified manner, containing itself as an object and admitting represented functor categories? Do these achievements offer genuine advantages over traditional approaches based on small sets, proper classes and Grothendieck universes? Or can comparable results be obtained through suitable coding within conventional set-theoretic foundations, making recourse to universal-set theories dispensable? References [1] S. Feferman, Foundations of unlimited category theory: What remains to be done, Review of Symbolic Logic, 6 (2013), 6–15. [2] C. McLarty, Failure of Cartesian closedness in NF, Journal of Symbolic Logic, 57 (1992), 555–556. [3] M. Ernst, The prospects of unlimited category theory: Doing what remains to be done, Review of Symbolic Logic, 8 (2015), 306–327. [4] T. Forster, A. Lewicki and A. Vidrine, Category Theory with Stratified Set Theory, 2019. [5] A. Enayat, P. Gorbow and Z. McKenzie, Feferman's Forays into the Foundations of Category Theory, 2016. [6] M. A. Shulman, Set Theory for Category Theory, 2008. [7] C. McLarty, Axiomatizing a category of categories, Journal of Symbolic Logic, 56 (1991), 1243–1260.",
+     "url": "https://mathoverflow.net/questions/518419/do-universal-set-theories-offer-a-substantial-contribution-to-fefermans-program",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "HoTT finiteness puzzle with constructive principles",
+     "description": "▲ 2 · 1 answer ✓ · lo.logic, axiom-of-choice, constructive-mathematics",
+     "extract": "This question is inspired by HoTT and stated in HoTT, but I am looking for principles and proofs in IZF too. I was hoping that Dedekind finiteness might satisfy my desiderata, but see Naïm Camille Favier's answer to my previous question refuting this hope. The puzzle goes as follows, come up with a propositional notion of finiteness that biimplies untruncated bishop finiteness. let's call a type untruncated bishop, if there exists an n such that it is equivalent to Fin n. $\\mathbf{UntruncBishop}(X) := \\Sigma n :\\mathbb{N}, X \\simeq \\mathbf{Fin}(n)$. The issue here is being finite is not a proposition but a structure. In HoTT $\\mathbf{UntruncBishop}(X)$ is not a homotopy proposition. This is even though $n$ is unique there can be many equivalences between $X$ and $\\mathbf{Fin}(n)$. Now to construct finite products out of terminals and binary products we need to have access to this equivalence, we can not get away with just truncating away, $\\mathbf{UntruncBishop}$. My hope is as follows, there is another notion of finiteness $\\mathbf{NewFinite}$ such that assuming an axiom that is not a full constructive taboo. So that we have a hope of adding such a principle, while keeping computational properties, existence principle, numerical existence principle and disjuction principle. Think countable choice, Markov's priciple. This new finiteness should satisfy the following: $\\mathbf{NewFinite}(X)$ is a proposition, i.e. has at most a single inhabitant under this constructive axiom we can prove that $\\mathbf{NewFinite}(X)$ is in biimplication with $\\mathbf{UntruncBishop}(X)$ Is there such a constructive notion of finiteness? While personally I am thinking in terms of type theory, maybe there are principles that apply from IZF. One possibility based on Bishop finite sets having decidable equality and Prop not having it unless you assume excluded middle is, Dedekind finite set with decidable equality.",
+     "url": "https://mathoverflow.net/questions/518433/hott-finiteness-puzzle-with-constructive-principles",
+     "when": "2026-12-05"
+    },
+    {
+     "title": "What are the foundational merits of Double Extension Set Theory in the formal investigation of large sets?",
+     "description": "▲ 1 · 0 answers · lo.logic, foundations",
+     "extract": "Double Extension Set Theory (DEST), originally introduced by Kisielewicz, offers an alternative approach to accommodating large sets. Although its original versions have been shown to be inconsistent, a simpler reformulation appears to escape these difficulties. The revised theory has two primitive membership relations, $\\in_1$ and $\\in_2$, separate extensionality axioms, unrestricted comprehension in the $\\in_1$-language yielding $\\in_2$-extensions, a uniformity scheme (where memberships coincide), and natural-number induction. See here Recent mathematical arguments and their Lean formalizations establish the following results: DEST: Equiconsistent with full second-order arithmetic ($Z_2$), even when augmented with first-membership set induction, using published interpretation theorems. DEST + US (Uniform Subsethood): Consistent relative to ZF and proves the existence of a hereditarily uniform set modeling Zermelo set theory. DEST + U(V) + UP + UC₂: Consistent relative to ZFC, accommodating a uniform universal set, uniform powersets, and uniform collection. Its hereditarily uniform realm forms an elementary topos with a natural-number object. Unrestricted Pairing: Both preceding extensions admit unrestricted first-membership pairing and mixed singleton bijections. Multi-Level Extension Set Theory (MLEST): The approach extends to countably many membership relations, with corresponding comprehension and uniformity principles, consistently relative to ZFC. Links: https://github.com/zaljohar/Double-Extension https://github.com/zaljohar/Simple-double-extension Question: What are the potential foundational merits and limitations of this multiple-membership approach, compared with NF(U) and positive set theory, particularly in accommodating large sets while providing a natural framework for formalizing ordinary mathematics?",
+     "url": "https://mathoverflow.net/questions/518362/what-are-the-foundational-merits-of-double-extension-set-theory-in-the-formal-in",
+     "when": "2026-12-01"
+    },
+    {
+     "title": "Is consistent the existence of \"primitive\" urelements in NFU?",
+     "description": "▲ 0 · 1 answer ✓ · lo.logic, model-theory",
+     "extract": "I made this question and I got satisfactory answers. But that raised me another question and I have no knowledge of model theory to respond it by myself. Since \"most\" ordered pairs in NFU are atoms, is consistent that not all atoms are ordered pairs? In other words, do exist \"primitive\" atoms that are not ordered pairs? If yes, the cardinality of all primitive atoms would be also $|V|$?",
+     "url": "https://mathoverflow.net/questions/518354/is-consistent-the-existence-of-primitive-urelements-in-nfu",
+     "when": "2026-12-01"
+    }
+   ],
+   "perPage": 5,
+   "window": 7,
+   "daily": false,
+   "id": "mathoverflow",
+   "label": "MathOverflow",
+   "pickKey": "",
+   "date": "2026-12-05",
+   "generated": "2026-12-05T18:30:31.502Z",
+   "math": true
+  },
+  "arxiv": {
+   "items": [
+    {
+     "title": "Non-hypersmoothness of commuting functions and Borel cohomology",
+     "description": "Balázs Bursics, Anett Imolay-Kocsis, Clark Lyons, Zoltán Vidnyánszky · 2026-12-04",
+     "extract": "The aim of this note is to construct two commuting Borel functions that generate a Borel equivalence relation, which is not hypersmooth. This is done by showing that certain coloring problems can be solved if the underlying equivalence relation is hypersmooth, and this leads to the investigation of Borel cohomology and dimension. The examples for which the coloring problems are unsolvable come from Ramsey theory. The construction naturally generalizes to finite families of commuting functions and non-hyper-hyper-$\\dots$smoothness.",
+     "url": "https://arxiv.org/abs/2612.04544",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "A proof-theoretic generalization of the Logic of Proofs to sequent calculus",
+     "description": "Ren-June Wang · 2026-12-04",
+     "extract": "We introduce $\\mathsf{LGP(S4)}$, in which proof terms correspond to Gentzen-style sequent proofs, in contrast to Artemov's Logic of Proofs $\\mathsf{LP}$, whose proof terms we read as reflecting the structure of Hilbert-style proofs. Our proof system, $\\mathcal{G}\\mathsf{LGP(S4)}$, is a cut-free Gentzen-style sequent system, consisting of rules operating on sequents carrying terms that encode the structure of their proofs. We show that $\\mathcal{G}\\mathsf{LGP(S4)}$ enjoys the subformula and subterm properties, and prove the decidability of $\\mathsf{LGP(S4)}$. Furthermore, $\\mathsf{LGP(S4)}$, like $\\mathsf{LP}$, internalizes its own proofs and realizes $\\mathsf{S4}$, both in strengthened forms. In particular, we demonstrate that cut-free $\\mathsf{S4}$ sequent proofs can be realized directly, rule by rule, by proofs in $\\mathcal{G}\\mathsf{LGP(S4)}$. This realization process readily extends to $\\mathsf{LGP}$ counterparts of other modal logics and their sublogics, including their intuitionistic and substructural variants.",
+     "url": "https://arxiv.org/abs/2612.05405",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "The Settle proof assistant: we can formalise every lecture",
+     "description": "Alexei Vernitski · 2026-12-04",
+     "extract": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We present case studies including sample lectures on vector spaces and a term's worth of lectures proving both versions of Menger's theorem from the definitions of graphs and paths, in about 3,200 checked steps.",
+     "url": "https://arxiv.org/abs/2612.05824",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "A categorical relationship between McCarthy algebras and Kleene lattices",
+     "description": "Davide Fazio, Francesco Paoli, Gavin St. John · 2026-12-04",
+     "extract": "The 3-valued logics of Kleene and McCarthy are among the most widely used frameworks for reasoning about partial recursive predicates in theoretical computer science. From the perspective of algebraic logic, these logics correspond to the varieties of Kleene lattices and Mc-Carthy algebras, respectively. However, the relationships between these algebraic structures have remained relatively underexplored. In this paper, we provide constructions that yield (partial) mappings from the variety of Kleene lattices to the variety of McCarthy algebras, and back. In particular, we show that the algebraic category of Kleene lattices is equivalent to a subcategory of the category of McCarthy algebras, and that every object of a category of ordered algebras based on McCarthy algebras is a colimit of its substructures from a corresponding category based on Kleene lattices.",
+     "url": "https://arxiv.org/abs/2612.05899",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "Feasible Proofs of the Lovász Local Lemma",
+     "description": "Om Swostik Mishra, Dimitrios Tsintsilidas · 2026-12-04 · cross-list from cs.CC",
+     "extract": "We study feasible proofs of the Lovász Local Lemma (LLL) in the framework of Bounded Arithmetic. Our main result resolves an open problem of Lê by formalising the Moser-Tardos theorem in the theory $\\mathsf{APC}_1$, under the standard LLL condition, for instances in which the conditional probabilities of the bad events can be computed efficiently, such as those arising from $k$-CNF formulas. For such instances, our proof moreover yields a deterministic polynomial-time many-one reduction of the LLL good-assignment search problem to a single instance of $\\mathsf{LossyCode}$. For bad events given only by their indicator circuits, we formalise the general Moser-Tardos theorem in $\\mathsf{APC}_2$, using Jeřábek's approximate counting by hashing. We also formalise several variants of the LLL under stronger hypotheses or in more restricted settings within weaker theories. In $\\mathsf{PV}_1$, we formalise the Chandrasekaran-Goyal-Haeupler algorithm under constant exponent slack, as well as the deterministic Moser-Tardos construction for fixed dependency degree and fixed multiplicative slack. In $\\mathsf{VNC}^2$, we formalise the Haeupler-Harris parallel construction with a single maximal-independent-set computation in the symmetric atomic-event setting. Together, these results give a proof-theoretic comparison of randomised, deterministic, and parallel forms of the LLL, and show how slack and algorithmic structure affect the strength of the theory needed to prove them.",
+     "url": "https://arxiv.org/abs/2612.04782",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "Understanding the Logic Behind Observed Processes",
+     "description": "Marcus Weber, Melih Yilmaz, Tayfun Guller, Fazil Safarov, Konstantin Fackeldey, Francesca Felici, Surahit Chewle · 2026-12-04 · cross-list from math.DS",
+     "extract": "Understanding complex processes requires more than tracing individual state transitions. It depends on recognizing how system states are coordinated and how qualitative changes emerge from systemic interactions. Many established analytical approaches rely on predefined state descriptions or continuous geometric representations. These choices are not independent of the analyst's intention because selecting and constructing features already involves deciding which aspects of the process should be distinguished. For this reason, we treat the creation of features as an essential part of the analysis and view it as a step that must be guided by knowledge about the system under study. To capture this idea, we construct a mathematical framework that models how logical rules can be formed from descriptions of the process and how these descriptions determine the subsets used to characterize state transitions. This framework focuses on the organization of state properties and enables a principled description of transitions based on finite observations without presupposing determinism or predefined parametrizations. To illustrate its applicability, we apply it to a biochemical case study involving molecular dynamics simulations of the protein PTP1B. The framework sharpens the identification and interpretation of conformational transitions by expressing state changes through logical relations that highlight structural dependencies within the system. Overall, this set based perspective provides a compact and interpretable way to analyze complex dynamical systems and offers a promising route for extracting qualitative insight from high dimensional biomolecular simulations.",
+     "url": "https://arxiv.org/abs/2612.05777",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "Matrices over common meadows",
+     "description": "João Dias, Bruno Dinis, Pedro Macias Marques, Jacinto Rebelo · 2026-12-04 · cross-list from math.RA",
+     "extract": "Common meadows are commutative and associative structures with two operations (addition and multiplication) with additive and multiplicative identities and for which inverses are total. The inverse of zero in a common meadow is an error term \\(\\mathbf{a}\\) which is absorbent for both operations. We consider sets of matrices over a common meadow $M$ and study their properties, comparing them to the usual properties of matrices over a field. We show that many of these properties are either the same or tame adaptations where some additional ``error terms\" may appear.",
+     "url": "https://arxiv.org/abs/2612.06058",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "Axiomatizations of Presburger Arithmetic With Predicates For Powers",
+     "description": "Philipp Hieronymi, Michael Reitmeir, Xiaoduo Wang · 2026-12-04 · replacement",
+     "extract": "We give a complete first-order axiomatization of the structure $(\\mathbb{Z},+,(\\ell^{\\mathbb{N}})_{\\ell\\in L})$, where $L \\subseteq \\mathbb{Z}_{\\ge 2}$ is a set of pairwise multiplicatively independent integers and $\\ell^{\\mathbb{N}} = \\{\\ell^n : n\\in \\mathbb{N}\\}$. Using recent work of Karimov et al., we obtain that this axiomatization is computable for $|L|=2$, which proves that $(\\mathbb{Z},+,k^{\\mathbb{N}}, \\ell^{\\mathbb{N}})$ is decidable for $k, \\ell\\in \\mathbb{Z}_{\\ge 2}$. Furthermore, we give an axiomatization of the universal theory of $(\\mathbb{Z},+,<,(\\ell^{\\mathbb{N}})_{\\ell\\in L})$.",
+     "url": "https://arxiv.org/abs/2602.19602",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "Speedups for Presburger Arithmetic and Real Closed Fields",
+     "description": "Fedor Pakhomov, Julien Daoud · 2026-12-04 · replacement",
+     "extract": "In the present paper, we consider Presburger arithmetic $\\mathsf{PrA}$ and the theory of real closed fields $\\mathsf{RCF}$. Due to quantifier elimination in these theories, there are two kinds of natural ways to axiomatize them. Namely, on one hand, $\\mathsf{PrA}$ can be axiomatized with the full schema of first-order induction, and $\\mathsf{RCF}$ with the full schema of the first-order least upper bound principle. At the same time, there are natural axiomatizations of these theories that avoid the use of formulas of unbounded quantifier depth. In the present paper, we compare these two groups of axiomatizations from the perspective of proof lengths. We show that the first group of axiomatizations enjoys at least a double exponential speedup. For Presburger arithmetic we also show, by formalizing a quantifier elimination procedure, that every true sentence has a proof of at most triple exponential size in the second axiomatization, so that the speedup is at most triple exponential in this case.",
+     "url": "https://arxiv.org/abs/2603.00642",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "The universal measure of probabilistically nonrandom objects",
+     "description": "Vladimir Vovk · 2026-12-04 · replacement",
+     "extract": "A finite object is called probabilistically random if it is an algorithmically random element of a finite set whose Kolmogorov complexity is small as compared with the complexity of the object. This paper studies the prevalence of probabilistically nonrandom objects (those that are not probabilistically random) as gauged by the universal measure and without assuming any structure on the objects. The main results imply that the universal measure of probabilistically nonrandom objects is vanishingly small among objects of high complexity and establish the dependence of their universal measure on the required degree of probabilistic randomness.",
+     "url": "https://arxiv.org/abs/2609.13513",
+     "when": "2026-12-04"
+    }
+   ],
+   "perPage": 5,
+   "daily": false,
+   "listed": "2026-12-05T00:58:14.866Z",
+   "id": "arxiv",
+   "label": "arXiv",
+   "pickKey": "",
+   "date": "2026-12-05",
+   "generated": "2026-12-05T18:30:31.538Z",
+   "math": true
+  }
+ }
+}
