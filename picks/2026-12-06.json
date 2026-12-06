@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "artwork": {
+    "wikidata": "Q108470906",
+    "title": "The Ypres Salient at Night",
+    "interest": "surrealism"
+  },
+  "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Square-difference-free_set",
+        "title": "Square-difference-free set",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Halin_graph",
+        "title": "Halin graph",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club",
+        "title": "Buena Vista Social Club",
+        "topic": "arts"
+      }
+    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/free+monoid",
+      "title": "free monoid"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "title": "Ockham [Occam], William"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Shrewd",
+      "title": "Shrewd"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A368246",
+      "title": "Number of permutations of [n] whose cycle minima sum to n."
+    }
+  }
+}
