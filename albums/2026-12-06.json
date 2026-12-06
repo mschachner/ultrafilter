@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "title": "Three albums for 6 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Jan Jelinek",
+      "album": "Loop-Finding-Jazz-Records",
+      "year": 2001,
+      "genres": [
+        "glitch",
+        "ambient electronic"
+      ],
+      "spotify_url": "https://open.spotify.com/album/6UK4EMYa7by9xwU4eeAoE4",
+      "link_is_search": false,
+      "blurb": "Jan Jelinek is a Berlin electronic producer who has also recorded as Farben and Gramm. Loop-Finding-Jazz-Records, released in February 2001 on the ~scape label, is his signature statement: the whole record is built from tiny loops lifted from old jazz LPs, sanded down into warm, crackling pulses in which the double basses and electric-piano chords survive only as texture. It sits at the center of the Berlin minimal and glitch moment of the turn of the millennium, alongside label founder Pole, and it remains the record Jelinek is best known for.",
+      "reception": "Pitchfork scored it 9.3 on release in 2001 and in 2017 placed it at number seven on its list of the 50 best IDM albums of all time."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Westerman",
+      "album": "Your Hero Is Not Dead",
+      "year": 2020,
+      "genres": [
+        "art pop",
+        "folktronica"
+      ],
+      "spotify_url": "https://open.spotify.com/album/6zSzwpkKgNJfQWwCEQTQDv",
+      "link_is_search": false,
+      "blurb": "Will Westerman is a London songwriter who emerged in the late 2010s through a run of singles, among them \"Confirmation,\" produced by the electronic musician Bullion. Your Hero Is Not Dead, his debut album for Partisan Records, gathers that approach into twelve soft-focus songs that split the difference between Talk Talk-style art pop and folktronica, his unhurried voice floating over synthetic textures. He followed it in 2023 with the more live-sounding An Inbuilt Fault.",
+      "reception": "The album holds a Metacritic score of 78 from ten critic reviews, with The Line of Best Fit rating it 8.5 out of 10."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Ana Frango Elétrico",
+      "album": "Me Chama de Gato Que Eu Sou Sua",
+      "year": 2023,
+      "genres": [
+        "Brazilian boogie",
+        "disco-MPB"
+      ],
+      "spotify_url": "https://open.spotify.com/album/0ge5ZLyto8vFQrif125mtW",
+      "link_is_search": false,
+      "blurb": "Ana Frango Elétrico is the stage name of Ana Faria Fainguelernt, a Rio de Janeiro singer, producer and poet born in 1997. Me Chama de Gato Que Eu Sou Sua, their third album, trades the chamber pop of 2019's Little Electric Chicken Heart for a glossy revival of late-1970s Brazilian boogie and disco with touches of city pop and lounge. It was released jointly by Mr Bongo in the UK, Think! in Japan and their own Risco label, a measure of how far the record traveled outside Brazil.",
+      "reception": "It was nominated for Best Portuguese Language Rock or Alternative Music Album at the 2024 Latin Grammy Awards, and the São Paulo critics' association APCA named it one of the 50 best Brazilian albums of 2023."
+    }
+  ]
+}

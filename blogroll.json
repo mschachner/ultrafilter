@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T10:15:35.192Z",
+ "updated": "2026-12-06T10:16:24.216Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -991,6 +991,19 @@
    "added": "2026-12-04",
    "addedBy": "task",
    "note": "Daily newsletter recommending instrumental music for deep work - one artist per issue, squarely beside the focus-album habit and A Closer Listen"
+  },
+  {
+   "name": "Mathematical Enchantments",
+   "author": "James Propp",
+   "site": "https://mathenchant.wordpress.com/",
+   "feed": "https://mathenchant.wordpress.com/feed/",
+   "topics": [
+    "math"
+   ],
+   "status": "active",
+   "added": "2026-12-06",
+   "addedBy": "task",
+   "note": "James Propp's monthly recreational-math essays; latest is on ordinals, squarely in Mark's set-theory and puzzle lane"
   }
  ]
 }
