@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "artwork": {
+    "wikidata": "Q2907210",
+    "title": "Blue Poles",
+    "interest": "abex"
+  },
+  "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Snark_(graph_theory)",
+        "title": "Snark (graph theory)",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Deimatic_behaviour",
+        "title": "Deimatic behaviour",
+        "topic": "sci"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unity_Temple",
+        "title": "Unity Temple",
+        "topic": "arthist"
+      }
+    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/algebraic+set+theory",
+      "title": "algebraic set theory"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/theoretical-terms-science/",
+      "title": "theoretical terms in science"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Weakly_measurable",
+      "title": "Weakly measurable"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A354332",
+      "title": "a(n) is the numerator of Sum_{k=0..n} (-1)^k / (2*k+1)!."
+    }
+  }
+}

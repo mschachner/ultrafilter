@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06T10:16:24.216Z",
+ "updated": "2026-12-07T10:14:56.523Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -1004,6 +1004,19 @@
    "added": "2026-12-06",
    "addedBy": "task",
    "note": "James Propp's monthly recreational-math essays; latest is on ordinals, squarely in Mark's set-theory and puzzle lane"
+  },
+  {
+   "name": "John Hawks",
+   "author": "John Hawks",
+   "site": "https://johnhawks.net/",
+   "feed": "https://johnhawks.net/feed",
+   "topics": [
+    "sci"
+   ],
+   "status": "active",
+   "added": "2026-12-07",
+   "addedBy": "task",
+   "note": "Paleoanthropologist John Hawks writes accessible, essayistic posts on human evolution and new fossil and ancient-DNA research"
   }
  ]
 }

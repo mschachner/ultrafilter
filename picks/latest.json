@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "artwork": {
-    "wikidata": "Q108470906",
-    "title": "The Ypres Salient at Night",
-    "interest": "surrealism"
+    "wikidata": "Q2907210",
+    "title": "Blue Poles",
+    "interest": "abex"
   },
   "wikis": {
     "wikipedia": [
       {
-        "url": "https://en.wikipedia.org/wiki/Square-difference-free_set",
-        "title": "Square-difference-free set",
+        "url": "https://en.wikipedia.org/wiki/Snark_(graph_theory)",
+        "title": "Snark (graph theory)",
         "topic": "math"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Halin_graph",
-        "title": "Halin graph",
-        "topic": "math"
+        "url": "https://en.wikipedia.org/wiki/Deimatic_behaviour",
+        "title": "Deimatic behaviour",
+        "topic": "sci"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club",
-        "title": "Buena Vista Social Club",
-        "topic": "arts"
+        "url": "https://en.wikipedia.org/wiki/Unity_Temple",
+        "title": "Unity Temple",
+        "topic": "arthist"
       }
     ],
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/free+monoid",
-      "title": "free monoid"
+      "url": "https://ncatlab.org/nlab/show/algebraic+set+theory",
+      "title": "algebraic set theory"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/ockham/",
-      "title": "Ockham [Occam], William"
+      "url": "https://plato.stanford.edu/entries/theoretical-terms-science/",
+      "title": "theoretical terms in science"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Shrewd",
-      "title": "Shrewd"
+      "url": "https://neugierde.github.io/cantors-attic/Weakly_measurable",
+      "title": "Weakly measurable"
     },
     "oeis": {
-      "url": "https://oeis.org/A368246",
-      "title": "Number of permutations of [n] whose cycle minima sum to n."
+      "url": "https://oeis.org/A354332",
+      "title": "a(n) is the numerator of Sum_{k=0..n} (-1)^k / (2*k+1)!."
     }
   }
 }
