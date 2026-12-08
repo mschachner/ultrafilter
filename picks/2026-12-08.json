@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-08",
+  "artwork": {
+    "wikidata": "Q107570380",
+    "title": "The Light of Truth Ida B. Wells National Monument",
+    "interest": "sculpture"
+  },
+  "wikis": {
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/homotopy+pushout",
+      "title": "homotopy pushout"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/symmetry-breaking/",
+      "title": "symmetry and symmetry breaking"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/The_middle_attic",
+      "title": "The middle attic"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A088375",
+      "title": "Decimal expansion of a postulated upper estimate for the complex Grothendieck constant."
+    }
+  }
+}

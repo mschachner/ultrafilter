@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-07",
-  "title": "Three albums for 7 December",
+  "date": "2026-12-08",
+  "title": "Three albums for 8 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "The Meters",
-      "album": "Look-Ka Py Py",
-      "year": 1969,
+      "artist": "Cal Tjader",
+      "album": "La Onda Va Bien",
+      "year": 1980,
       "genres": [
-        "funk",
-        "New Orleans funk"
+        "Latin jazz",
+        "Afro-Cuban jazz"
       ],
-      "spotify_url": "https://open.spotify.com/album/6mGpQtwteyjKS4Up9tXuND",
+      "spotify_url": "https://open.spotify.com/album/2GTyaEN07UESCh4xrOJu2H",
       "link_is_search": false,
-      "blurb": "The Meters — Art Neville on organ, Leo Nocentelli on guitar, George Porter Jr. on bass and Joseph “Zigaboo” Modeliste on drums — were the house rhythm section for Allen Toussaint's New Orleans productions, backing singers like Lee Dorsey while cutting their own records for Josie. Look-Ka Py Py, their second album, is twelve short, entirely instrumental grooves built on second-line syncopation, sitting between the 1969 debut that produced “Cissy Strut” and 1970's Struttin'.",
-      "reception": "Pitchfork rated it 10/10 in a 2021 retrospective review, Rolling Stone has placed it on every edition of its 500 Greatest Albums list (No. 218 in 2003), and the title track reached No. 11 on Billboard's R&B singles chart."
+      "blurb": "Cal Tjader was the rare non-Latino bandleader at the center of Latin jazz: a Bay Area vibraphonist who played in Dave Brubeck's trio and George Shearing's quintet before leading his own Latin groups from the mid-1950s on. La Onda Va Bien (\"the groove is going well\"), recorded in San Francisco in July 1979, was the inaugural release on Concord Picante, the Latin imprint of Concord Jazz, and features his working sextet with pianist Mark Levine and a young Poncho Sanchez on congas. Its eight tracks are entirely instrumental — standards like \"Speak Low\" and \"I Remember You\" recast as cha-chas and mambos alongside Levine originals and João Donato's \"Sabor\".",
+      "reception": "The album won the Grammy Award for Best Latin Recording at the 23rd Annual Grammy Awards in 1981."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Vince Guaraldi Trio",
-      "album": "A Charlie Brown Christmas",
-      "year": 1965,
+      "artist": "Tyler, the Creator",
+      "album": "CALL ME IF YOU GET LOST",
+      "year": 2021,
       "genres": [
-        "jazz",
-        "holiday jazz"
+        "hip-hop",
+        "neo-soul"
       ],
-      "spotify_url": "https://open.spotify.com/album/5LCvIRe8gBrfSGoLmgkFnf",
+      "spotify_url": "https://open.spotify.com/album/45ba6QAtNrdv6Ke4MFOKk9",
       "link_is_search": false,
-      "blurb": "Producer Lee Mendelson hired San Francisco pianist Vince Guaraldi to score the first Peanuts television special after hearing his Grammy-winning “Cast Your Fate to the Wind” in a taxi, and the soundtrack was released by Fantasy in December 1965 alongside the broadcast. Cut as a trio with bassist Fred Marshall and drummer Jerry Granelli, it mixes jazz settings of carols like “O Tannenbaum” and “Greensleeves” with Guaraldi originals including “Skating,” “Christmas Time Is Here” and “Linus and Lucy.”",
-      "reception": "In August 2026 the RIAA certified it sextuple platinum, making it the best-selling jazz album of all time ahead of Kind of Blue; it was inducted into the Grammy Hall of Fame in 2007 and added to the Library of Congress National Recording Registry in 2012."
+      "blurb": "Tyler's sixth studio album is framed as a globe-trotting mixtape: DJ Drama hosts in his Gangsta Grillz persona while Tyler raps as the passport-stamping alter ego Tyler Baudelaire. After the sung, heartbroken IGOR, this one swings back toward straight rapping without giving up the lush soul and jazz-tinged production he's built since Flower Boy, with guests including Lil Wayne, Pharrell Williams and Brent Faiyaz. A deluxe edition, The Estate Sale, followed in 2023.",
+      "reception": "It debuted at No. 1 on the Billboard 200 with 169,000 first-week units and won Best Rap Album at the 2022 Grammy Awards, Tyler's second win in the category after IGOR."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Metronomy",
-      "album": "The English Riviera",
-      "year": 2011,
+      "artist": "Aldous Harding",
+      "album": "Designer",
+      "year": 2019,
       "genres": [
-        "indie electronic",
-        "synth-pop"
+        "indie folk",
+        "art pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/7IW8ayyNZuGWI6k9l78sXo",
+      "spotify_url": "https://open.spotify.com/album/0QNJa03XQeMOuQhi9izThh",
       "link_is_search": false,
-      "blurb": "Metronomy is the project of Joseph Mount, from Totnes in Devon, which began as bedroom electronica before growing into a full band. The English Riviera, the third Metronomy album, is named for the Torbay stretch of the Devon coast and trades the wonky instrumental electro of Nights Out (2008) for sleek, spacious pop songwriting, led by the singles “The Look” and “The Bay.”",
-      "reception": "It was shortlisted for the 2011 Mercury Prize, which went to PJ Harvey's Let England Shake, and NPR described it as the band's breakout record."
+      "blurb": "Aldous Harding is the stage name of New Zealand songwriter Hannah Harding, whose deadpan, shape-shifting voice can go from breathy folk murmur to theatrical croon within a verse. Designer, her third album and second for 4AD, was produced by PJ Harvey collaborator John Parish and is noticeably brighter and more playful than the stark Party (2017), centered on the loping single \"The Barrel\".",
+      "reception": "Designer holds a Metacritic score of 88, reached No. 5 on the New Zealand albums chart, and its single \"The Barrel\" won the 2019 APRA Silver Scroll award."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T10:14:56.523Z",
+ "updated": "2026-12-08T10:12:48.255Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -1017,6 +1017,19 @@
    "added": "2026-12-07",
    "addedBy": "task",
    "note": "Paleoanthropologist John Hawks writes accessible, essayistic posts on human evolution and new fossil and ancient-DNA research"
+  },
+  {
+   "name": "HEATED",
+   "author": "Emily Atkin",
+   "site": "https://heated.world",
+   "feed": "https://heated.world/feed",
+   "topics": [
+    "climate"
+   ],
+   "status": "active",
+   "added": "2026-12-08",
+   "addedBy": "task",
+   "note": "Emily Atkin's independent climate accountability newsletter, posting weekly"
   }
  ]
 }

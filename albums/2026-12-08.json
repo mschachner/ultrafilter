@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "title": "Three albums for 8 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Cal Tjader",
+      "album": "La Onda Va Bien",
+      "year": 1980,
+      "genres": [
+        "Latin jazz",
+        "Afro-Cuban jazz"
+      ],
+      "spotify_url": "https://open.spotify.com/album/2GTyaEN07UESCh4xrOJu2H",
+      "link_is_search": false,
+      "blurb": "Cal Tjader was the rare non-Latino bandleader at the center of Latin jazz: a Bay Area vibraphonist who played in Dave Brubeck's trio and George Shearing's quintet before leading his own Latin groups from the mid-1950s on. La Onda Va Bien (\"the groove is going well\"), recorded in San Francisco in July 1979, was the inaugural release on Concord Picante, the Latin imprint of Concord Jazz, and features his working sextet with pianist Mark Levine and a young Poncho Sanchez on congas. Its eight tracks are entirely instrumental — standards like \"Speak Low\" and \"I Remember You\" recast as cha-chas and mambos alongside Levine originals and João Donato's \"Sabor\".",
+      "reception": "The album won the Grammy Award for Best Latin Recording at the 23rd Annual Grammy Awards in 1981."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Tyler, the Creator",
+      "album": "CALL ME IF YOU GET LOST",
+      "year": 2021,
+      "genres": [
+        "hip-hop",
+        "neo-soul"
+      ],
+      "spotify_url": "https://open.spotify.com/album/45ba6QAtNrdv6Ke4MFOKk9",
+      "link_is_search": false,
+      "blurb": "Tyler's sixth studio album is framed as a globe-trotting mixtape: DJ Drama hosts in his Gangsta Grillz persona while Tyler raps as the passport-stamping alter ego Tyler Baudelaire. After the sung, heartbroken IGOR, this one swings back toward straight rapping without giving up the lush soul and jazz-tinged production he's built since Flower Boy, with guests including Lil Wayne, Pharrell Williams and Brent Faiyaz. A deluxe edition, The Estate Sale, followed in 2023.",
+      "reception": "It debuted at No. 1 on the Billboard 200 with 169,000 first-week units and won Best Rap Album at the 2022 Grammy Awards, Tyler's second win in the category after IGOR."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Aldous Harding",
+      "album": "Designer",
+      "year": 2019,
+      "genres": [
+        "indie folk",
+        "art pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/0QNJa03XQeMOuQhi9izThh",
+      "link_is_search": false,
+      "blurb": "Aldous Harding is the stage name of New Zealand songwriter Hannah Harding, whose deadpan, shape-shifting voice can go from breathy folk murmur to theatrical croon within a verse. Designer, her third album and second for 4AD, was produced by PJ Harvey collaborator John Parish and is noticeably brighter and more playful than the stark Party (2017), centered on the loping single \"The Barrel\".",
+      "reception": "Designer holds a Metacritic score of 88, reached No. 5 on the New Zealand albums chart, and its single \"The Barrel\" won the 2019 APRA Silver Scroll award."
+    }
+  ]
+}
