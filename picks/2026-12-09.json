@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-09",
+  "artwork": {
+    "wikidata": "Q22056352",
+    "title": "Winter (Purvītis)",
+    "interest": "implandscape"
+  },
+  "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Reversible_cellular_automaton",
+        "title": "Reversible cellular automaton",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cobalt",
+        "title": "Cobalt",
+        "topic": "sci"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unisphere",
+        "title": "Unisphere",
+        "topic": "arthist"
+      }
+    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/logic",
+      "title": "logic"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/impossible-worlds/",
+      "title": "impossible worlds"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Church-Kleene",
+      "title": "Church-Kleene"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A029938",
+      "title": "a(n) = (p-5)(p-7)/24, where p=prime(n)."
+    }
+  }
+}

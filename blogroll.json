@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T10:12:48.255Z",
+ "updated": "2026-12-09T10:19:14.276Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -1030,6 +1030,19 @@
    "added": "2026-12-08",
    "addedBy": "task",
    "note": "Emily Atkin's independent climate accountability newsletter, posting weekly"
+  },
+  {
+   "name": "Quomodocumque",
+   "author": "Jordan Ellenberg",
+   "site": "https://quomodocumque.wordpress.com/",
+   "feed": "https://quomodocumque.wordpress.com/feed/",
+   "topics": [
+    "math"
+   ],
+   "status": "active",
+   "added": "2026-12-09",
+   "addedBy": "task",
+   "note": "Jordan Ellenberg's long-running personal blog: number theory and arithmetic geometry mixed with writing, culture, and everyday math."
   }
  ]
 }

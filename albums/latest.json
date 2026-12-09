@@ -1,51 +1,50 @@
 {
-  "date": "2026-12-08",
-  "title": "Three albums for 8 December",
+  "date": "2026-12-09",
+  "title": "Three albums for 9 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Cal Tjader",
-      "album": "La Onda Va Bien",
-      "year": 1980,
+      "artist": "Sonny Rollins",
+      "album": "Saxophone Colossus",
+      "year": 1956,
       "genres": [
-        "Latin jazz",
-        "Afro-Cuban jazz"
+        "hard bop"
       ],
-      "spotify_url": "https://open.spotify.com/album/2GTyaEN07UESCh4xrOJu2H",
+      "spotify_url": "https://open.spotify.com/album/0yodD8uAkAT5UmrlF2xy97",
       "link_is_search": false,
-      "blurb": "Cal Tjader was the rare non-Latino bandleader at the center of Latin jazz: a Bay Area vibraphonist who played in Dave Brubeck's trio and George Shearing's quintet before leading his own Latin groups from the mid-1950s on. La Onda Va Bien (\"the groove is going well\"), recorded in San Francisco in July 1979, was the inaugural release on Concord Picante, the Latin imprint of Concord Jazz, and features his working sextet with pianist Mark Levine and a young Poncho Sanchez on congas. Its eight tracks are entirely instrumental — standards like \"Speak Low\" and \"I Remember You\" recast as cha-chas and mambos alongside Levine originals and João Donato's \"Sabor\".",
-      "reception": "The album won the Grammy Award for Best Latin Recording at the 23rd Annual Grammy Awards in 1981."
+      "blurb": "Rollins recorded his sixth album in a single session on June 22, 1956, at Rudy Van Gelder's Hackensack studio, aged 25, leading a quartet of Tommy Flanagan on piano, Doug Watkins on bass, and Max Roach on drums. It opens with “St. Thomas,” a calypso adapted from a Caribbean song his mother sang to him, and closes with the blues “Blue 7,” the subject of Gunther Schuller's famous 1958 essay on Rollins' thematic improvisation.",
+      "reception": "The Penguin Guide to Jazz gave it four stars and a crown as one of its core-collection records, and the Library of Congress selected it for the National Recording Registry in 2016."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Tyler, the Creator",
-      "album": "CALL ME IF YOU GET LOST",
-      "year": 2021,
+      "artist": "Father John Misty",
+      "album": "Mahashmashana",
+      "year": 2024,
       "genres": [
-        "hip-hop",
-        "neo-soul"
+        "chamber pop",
+        "folk rock"
       ],
-      "spotify_url": "https://open.spotify.com/album/45ba6QAtNrdv6Ke4MFOKk9",
+      "spotify_url": "https://open.spotify.com/album/3f4xN7DVAH8Qak6JVYjQ8a",
       "link_is_search": false,
-      "blurb": "Tyler's sixth studio album is framed as a globe-trotting mixtape: DJ Drama hosts in his Gangsta Grillz persona while Tyler raps as the passport-stamping alter ego Tyler Baudelaire. After the sung, heartbroken IGOR, this one swings back toward straight rapping without giving up the lush soul and jazz-tinged production he's built since Flower Boy, with guests including Lil Wayne, Pharrell Williams and Brent Faiyaz. A deluxe edition, The Estate Sale, followed in 2023.",
-      "reception": "It debuted at No. 1 on the Billboard 200 with 169,000 first-week units and won Best Rap Album at the 2022 Grammy Awards, Tyler's second win in the category after IGOR."
+      "blurb": "Josh Tillman's sixth album as Father John Misty arrived on Sub Pop in November 2024, two years after the orchestral period piece Chloë and the Next 20th Century. Its eight songs run fifty minutes, opening with the nine-minute string-swathed title track — the name is Sanskrit for “great cremation ground” — and “Screamland” features Low's Alan Sparhawk.",
+      "reception": "It holds a Metacritic score of 86 based on 22 critic reviews, in the site's “universal acclaim” band."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Aldous Harding",
-      "album": "Designer",
-      "year": 2019,
+      "artist": "Four Tet",
+      "album": "Rounds",
+      "year": 2003,
       "genres": [
-        "indie folk",
-        "art pop"
+        "folktronica",
+        "electronic"
       ],
-      "spotify_url": "https://open.spotify.com/album/0QNJa03XQeMOuQhi9izThh",
+      "spotify_url": "https://open.spotify.com/album/2H49BEjjzWluWjmy2k9tdQ",
       "link_is_search": false,
-      "blurb": "Aldous Harding is the stage name of New Zealand songwriter Hannah Harding, whose deadpan, shape-shifting voice can go from breathy folk murmur to theatrical croon within a verse. Designer, her third album and second for 4AD, was produced by PJ Harvey collaborator John Parish and is noticeably brighter and more playful than the stark Party (2017), centered on the loping single \"The Barrel\".",
-      "reception": "Designer holds a Metacritic score of 88, reached No. 5 on the New Zealand albums chart, and its single \"The Barrel\" won the 2019 APRA Silver Scroll award."
+      "blurb": "Four Tet is Kieran Hebden, a London producer who started out in the post-rock trio Fridge. Rounds, his third album under the name, was released on Domino in May 2003: ten instrumental tracks that chop folk, jazz, and chamber samples into hip-hop-paced rhythms, the record that attached the “folktronica” tag to his work. “She Moves She” and “As Serious As Your Life” remain signature early tracks.",
+      "reception": "On Metacritic it scores 89 — the fourth-highest-rated album of 2003 on the site — and it made year-end lists at NME, The Wire, and Pitchfork, where it placed 15th."
     }
   ]
 }

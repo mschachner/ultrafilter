@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "title": "Three albums for 9 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Sonny Rollins",
+      "album": "Saxophone Colossus",
+      "year": 1956,
+      "genres": [
+        "hard bop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/0yodD8uAkAT5UmrlF2xy97",
+      "link_is_search": false,
+      "blurb": "Rollins recorded his sixth album in a single session on June 22, 1956, at Rudy Van Gelder's Hackensack studio, aged 25, leading a quartet of Tommy Flanagan on piano, Doug Watkins on bass, and Max Roach on drums. It opens with “St. Thomas,” a calypso adapted from a Caribbean song his mother sang to him, and closes with the blues “Blue 7,” the subject of Gunther Schuller's famous 1958 essay on Rollins' thematic improvisation.",
+      "reception": "The Penguin Guide to Jazz gave it four stars and a crown as one of its core-collection records, and the Library of Congress selected it for the National Recording Registry in 2016."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Father John Misty",
+      "album": "Mahashmashana",
+      "year": 2024,
+      "genres": [
+        "chamber pop",
+        "folk rock"
+      ],
+      "spotify_url": "https://open.spotify.com/album/3f4xN7DVAH8Qak6JVYjQ8a",
+      "link_is_search": false,
+      "blurb": "Josh Tillman's sixth album as Father John Misty arrived on Sub Pop in November 2024, two years after the orchestral period piece Chloë and the Next 20th Century. Its eight songs run fifty minutes, opening with the nine-minute string-swathed title track — the name is Sanskrit for “great cremation ground” — and “Screamland” features Low's Alan Sparhawk.",
+      "reception": "It holds a Metacritic score of 86 based on 22 critic reviews, in the site's “universal acclaim” band."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Four Tet",
+      "album": "Rounds",
+      "year": 2003,
+      "genres": [
+        "folktronica",
+        "electronic"
+      ],
+      "spotify_url": "https://open.spotify.com/album/2H49BEjjzWluWjmy2k9tdQ",
+      "link_is_search": false,
+      "blurb": "Four Tet is Kieran Hebden, a London producer who started out in the post-rock trio Fridge. Rounds, his third album under the name, was released on Domino in May 2003: ten instrumental tracks that chop folk, jazz, and chamber samples into hip-hop-paced rhythms, the record that attached the “folktronica” tag to his work. “She Moves She” and “As Serious As Your Life” remain signature early tracks.",
+      "reception": "On Metacritic it scores 89 — the fourth-highest-rated album of 2003 on the site — and it made year-end lists at NME, The Wire, and Pitchfork, where it placed 15th."
+    }
+  ]
+}
