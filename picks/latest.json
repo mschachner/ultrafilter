@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "artwork": {
-    "wikidata": "Q22056352",
-    "title": "Winter (Purvītis)",
-    "interest": "implandscape"
+    "wikidata": "Q3235562",
+    "title": "The Sixty-nine Stations of the Kiso Kaidō",
+    "interest": "ukiyoe"
   },
   "wikis": {
     "wikipedia": [
       {
-        "url": "https://en.wikipedia.org/wiki/Reversible_cellular_automaton",
-        "title": "Reversible cellular automaton",
+        "url": "https://en.wikipedia.org/wiki/Double_bubble_theorem",
+        "title": "Double bubble theorem",
         "topic": "math"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Cobalt",
-        "title": "Cobalt",
+        "url": "https://en.wikipedia.org/wiki/Modern_synthesis_(20th_century)",
+        "title": "Modern synthesis (20th century)",
         "topic": "sci"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Unisphere",
-        "title": "Unisphere",
-        "topic": "arthist"
+        "url": "https://en.wikipedia.org/wiki/Gravity_(Fred_Frith_album)",
+        "title": "Gravity (Fred Frith album)",
+        "topic": "arts"
       }
     ],
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/logic",
-      "title": "logic"
+      "url": "https://ncatlab.org/nlab/show/synthetic+topology",
+      "title": "synthetic topology"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/impossible-worlds/",
-      "title": "impossible worlds"
+      "url": "https://plato.stanford.edu/entries/church-turing/",
+      "title": "Church-Turing Thesis"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Church-Kleene",
-      "title": "Church-Kleene"
+      "url": "https://neugierde.github.io/cantors-attic/Rank_into_rank",
+      "title": "Rank into rank"
     },
     "oeis": {
-      "url": "https://oeis.org/A029938",
-      "title": "a(n) = (p-5)(p-7)/24, where p=prime(n)."
+      "url": "https://oeis.org/A261015",
+      "title": "Number of binary strings of length n whose smallest non-visible binary number is k (A261015)"
     }
   }
 }
