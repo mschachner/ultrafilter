@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T10:19:14.276Z",
+ "updated": "2026-12-11T10:12:57.599Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -631,10 +631,13 @@
    "topics": [
     "arts"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-10-30",
    "addedBy": "task",
-   "note": "Ethan Iverson, pianist formerly of The Bad Plus, writing deeply on jazz and classical music - continues his Do the Math blog, fits the daily-album habit"
+   "note": "Ethan Iverson, pianist formerly of The Bad Plus, writing deeply on jazz and classical music - continues his Do the Math blog, fits the daily-album habit",
+   "archived": "2026-12-11",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "Tanya Khovanova's Math Blog",
@@ -1043,6 +1046,19 @@
    "added": "2026-12-09",
    "addedBy": "task",
    "note": "Jordan Ellenberg's long-running personal blog: number theory and arithmetic geometry mixed with writing, culture, and everyday math."
+  },
+  {
+   "name": "We Can Fix It",
+   "author": "Kimberly Nicholas",
+   "site": "https://wecanfixit.substack.com",
+   "feed": "https://wecanfixit.substack.com/feed",
+   "topics": [
+    "climate"
+   ],
+   "status": "active",
+   "added": "2026-12-11",
+   "addedBy": "task",
+   "note": "Climate scientist Kimberly Nicholas's personal newsletter on practical climate action; posting monthly as of Dec 2026"
   }
  ]
 }

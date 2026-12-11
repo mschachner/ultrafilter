@@ -1,42 +1,51 @@
 {
-  "date": "2026-12-10",
-  "title": "Three albums for 10 December",
-  "albums": [
-    {
-      "category": "focus",
-      "header": "Focus",
-      "artist": "Augustus Pablo",
-      "album": "East of the River Nile",
-      "year": 1977,
-      "genres": ["dub", "instrumental reggae"],
-      "spotify_url": "https://open.spotify.com/album/5kkx2ENQR0qqWpWR4cCv4O",
-      "link_is_search": false,
-      "blurb": "Augustus Pablo, born Horace Swaby in Kingston, was the keyboardist who turned the melodica — a plastic schoolroom instrument — into a lead voice in Jamaican music. This all-instrumental set is the definitive statement of his minor-key \"Far East sound\": melodica and keyboards floating over deep roots rhythms, recorded at King Tubby's, Channel One, Harry J's and Lee Perry's Black Ark with session players drawn from the Wailers' circle. It followed his 1976 dub landmark King Tubbys Meets Rockers Uptown and appeared on his own Message label.",
-      "reception": "The New Rolling Stone Record Guide gave it five stars, writing that it \"takes dub melodicism to new heights,\" and Robert Christgau graded it an A."
-    },
-    {
-      "category": "familiar_artist",
-      "header": "Enjoy",
-      "artist": "Brad Mehldau",
-      "album": "Largo",
-      "year": 2002,
-      "genres": ["jazz", "crossover post-bop"],
-      "spotify_url": "https://open.spotify.com/album/7i4wN3UGvFhr663Hpjgscx",
-      "link_is_search": false,
-      "blurb": "After a decade defined by the acoustic Art of the Trio records, Mehldau made Largo at Capitol Studios in Hollywood with producer Jon Brion, the arranger behind Fiona Apple and Aimee Mann records. The trio format gives way to rotating drummers, horns, electronics and studio processing around Mehldau's piano, and the set mixes originals with covers of Radiohead's \"Paranoid Android\" and the Beatles' \"Dear Prudence.\" First issued on Warner Bros., it got its first vinyl release in a 2023 Nonesuch remaster.",
-      "reception": "The Boston Globe called the album \"gorgeous and brilliant,\" and Jazzwise named the 2023 Nonesuch reissue an Editor's Choice."
-    },
-    {
-      "category": "new_artist",
-      "header": "Explore",
-      "artist": "Thee Sacred Souls",
-      "album": "Thee Sacred Souls",
-      "year": 2022,
-      "genres": ["retro soul", "sweet soul"],
-      "spotify_url": "https://open.spotify.com/album/6ofJrAZaaX0iWTXYXObUxE",
-      "link_is_search": false,
-      "blurb": "Thee Sacred Souls are a San Diego trio — bassist Sal Samano and drummer Alex Garcia, who had been playing instrumental oldies together, plus lead singer Josh Lane — formed in 2019 and signed as the first act on Daptone's Penrose imprint. Their self-titled debut, produced by Daptone co-founder Gabriel Roth, works the early-seventies sweet-soul and Chicano-soul ballad tradition, gathering up the singles \"Can I Call You Rose?\" and \"Will I See You Again?\" that built their audience over the preceding two years.",
-      "reception": "The album reached No. 15 on the UK Independent Albums Chart, and No Depression called it \"one of the most pleasing debut albums to come out in quite some time.\""
-    }
-  ]
+    "date": "2026-12-11",
+    "title": "Three albums for 11 December",
+    "albums": [
+        {
+            "category": "focus",
+            "header": "Focus",
+            "artist": "Jeff Parker",
+            "album": "Forfolks",
+            "year": 2021,
+            "genres": [
+                "solo guitar",
+                "ambient jazz"
+            ],
+            "spotify_url": "https://open.spotify.com/album/5xu3KOOnK4xqROr66AVztS",
+            "link_is_search": false,
+            "blurb": "Jeff Parker has been the guitarist in Chicago post-rock band Tortoise since the late 1990s and a longtime figure in that city's jazz and improvised-music scene before relocating to Los Angeles, where he made the band records The New Breed and Suite for Max Brown for International Anthem. Forfolks is a solo electric guitar album recorded over two days in June 2021 at his home studio in Altadena: eight tracks of loop-layered, slowly shifting originals alongside Thelonious Monk's \"Ugly Beauty\" and the standard \"My Ideal.\" It is his second unaccompanied guitar record, after Slight Freedom (2016), and was released jointly by International Anthem and Nonesuch. There are no vocals anywhere on the album.",
+            "reception": "Forfolks holds a Metacritic score of 87 out of 100 from seven reviews, indicating \"universal acclaim,\" and The Guardian's review called it \"a meditative gem.\""
+        },
+        {
+            "category": "familiar_artist",
+            "header": "Enjoy",
+            "artist": "Norah Jones",
+            "album": "Come Away with Me",
+            "year": 2002,
+            "genres": [
+                "jazz-pop",
+                "singer-songwriter"
+            ],
+            "spotify_url": "https://open.spotify.com/album/3ul9GmXlTkmRMh3OciXxFR",
+            "link_is_search": false,
+            "blurb": "Jones was a 22-year-old pianist and singer working the Greenwich Village circuit when Blue Note released this debut in February 2002 — an unusual signing for the storied jazz label, since the record drifts between hushed jazz balladry, country, and soul-tinged pop rather than straight jazz. Veteran Atlantic producer Arif Mardin oversaw most of it, and the set mixes band originals like Jesse Harris's \"Don't Know Why\" and the title track with covers of Hank Williams's \"Cold Cold Heart\" and J.D. Loudermilk's \"Turn Me On.\" Its quiet word-of-mouth rise over 2002 became one of the industry's great sleeper stories.",
+            "reception": "It won Album of the Year at the 2003 Grammys as part of a five-award sweep for Jones, was certified Diamond by the RIAA in February 2005, and has sold over 27 million copies worldwide."
+        },
+        {
+            "category": "new_artist",
+            "header": "Explore",
+            "artist": "The Lemon Twigs",
+            "album": "Everything Harmony",
+            "year": 2023,
+            "genres": [
+                "power pop",
+                "baroque pop"
+            ],
+            "spotify_url": "https://open.spotify.com/album/0wrGcL4Q4cbOUdneA4CAbL",
+            "link_is_search": false,
+            "blurb": "The Lemon Twigs are brothers Brian and Michael D'Addario from Long Island, former child actors who have spent a decade writing meticulous 1960s-70s-style pop in the lineage of the Beach Boys, Big Star, and Simon & Garfunkel, trading lead vocals and playing most instruments themselves. Everything Harmony, their fourth album, arrived in May 2023 on Captured Tracks, self-produced; after the glam-leaning Songs for the General Public (2020) it turns quieter and more melancholy, with thirteen songs of close sibling harmony including \"Corner of My Eye\" and \"In My Head.\"",
+            "reception": "Everything Harmony holds a Metacritic score of 87 out of 100 from twelve reviews, indicating \"universal acclaim,\" with DIY awarding it four stars out of five."
+        }
+    ]
 }

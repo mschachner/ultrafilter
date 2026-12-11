@@ -1,0 +1,43 @@
+{
+    "date": "2026-12-11",
+    "artwork": {
+        "wikidata": "Q106405829",
+        "title": "Jeanne Hébuterne with Bare Shoulders",
+        "interest": "modern"
+    },
+    "wikis": {
+        "wikipedia": [
+            {
+                "url": "https://en.wikipedia.org/wiki/Opaque_set",
+                "title": "Opaque set",
+                "topic": "math"
+            },
+            {
+                "url": "https://en.wikipedia.org/wiki/Reinforcement_(speciation)",
+                "title": "Reinforcement (speciation)",
+                "topic": "sci"
+            },
+            {
+                "url": "https://en.wikipedia.org/wiki/English_Settlement",
+                "title": "English Settlement",
+                "topic": "arts"
+            }
+        ],
+        "nlab": {
+            "url": "https://ncatlab.org/nlab/show/locally+cartesian+closed",
+            "title": "locally cartesian closed"
+        },
+        "sep": {
+            "url": "https://plato.stanford.edu/entries/spacetime-supertasks/",
+            "title": "Supertasks"
+        },
+        "attic": {
+            "url": "https://neugierde.github.io/cantors-attic/Axiom_of_choice",
+            "title": "Axiom of choice"
+        },
+        "oeis": {
+            "url": "https://oeis.org/A371421",
+            "title": "Numbers whose aliquot-like sequence based on the largest aliquot divisor of the sum of divisors of n terminates in a fixed point (A371421)"
+        }
+    }
+}

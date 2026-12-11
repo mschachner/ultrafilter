@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-10",
-  "artwork": {
-    "wikidata": "Q3235562",
-    "title": "The Sixty-nine Stations of the Kiso Kaidō",
-    "interest": "ukiyoe"
-  },
-  "wikis": {
-    "wikipedia": [
-      {
-        "url": "https://en.wikipedia.org/wiki/Double_bubble_theorem",
-        "title": "Double bubble theorem",
-        "topic": "math"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Modern_synthesis_(20th_century)",
-        "title": "Modern synthesis (20th century)",
-        "topic": "sci"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Gravity_(Fred_Frith_album)",
-        "title": "Gravity (Fred Frith album)",
-        "topic": "arts"
-      }
-    ],
-    "nlab": {
-      "url": "https://ncatlab.org/nlab/show/synthetic+topology",
-      "title": "synthetic topology"
+    "date": "2026-12-11",
+    "artwork": {
+        "wikidata": "Q106405829",
+        "title": "Jeanne Hébuterne with Bare Shoulders",
+        "interest": "modern"
     },
-    "sep": {
-      "url": "https://plato.stanford.edu/entries/church-turing/",
-      "title": "Church-Turing Thesis"
-    },
-    "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Rank_into_rank",
-      "title": "Rank into rank"
-    },
-    "oeis": {
-      "url": "https://oeis.org/A261015",
-      "title": "Number of binary strings of length n whose smallest non-visible binary number is k (A261015)"
+    "wikis": {
+        "wikipedia": [
+            {
+                "url": "https://en.wikipedia.org/wiki/Opaque_set",
+                "title": "Opaque set",
+                "topic": "math"
+            },
+            {
+                "url": "https://en.wikipedia.org/wiki/Reinforcement_(speciation)",
+                "title": "Reinforcement (speciation)",
+                "topic": "sci"
+            },
+            {
+                "url": "https://en.wikipedia.org/wiki/English_Settlement",
+                "title": "English Settlement",
+                "topic": "arts"
+            }
+        ],
+        "nlab": {
+            "url": "https://ncatlab.org/nlab/show/locally+cartesian+closed",
+            "title": "locally cartesian closed"
+        },
+        "sep": {
+            "url": "https://plato.stanford.edu/entries/spacetime-supertasks/",
+            "title": "Supertasks"
+        },
+        "attic": {
+            "url": "https://neugierde.github.io/cantors-attic/Axiom_of_choice",
+            "title": "Axiom of choice"
+        },
+        "oeis": {
+            "url": "https://oeis.org/A371421",
+            "title": "Numbers whose aliquot-like sequence based on the largest aliquot divisor of the sum of divisors of n terminates in a fixed point (A371421)"
+        }
     }
-  }
 }
