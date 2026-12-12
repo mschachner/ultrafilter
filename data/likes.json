@@ -1,0 +1,2014 @@
+{
+ "generated": "2026-12-12T09:28:16.091Z",
+ "items": [
+  {
+   "kind": "album",
+   "key": "adrianne lenker::bright future",
+   "artist": "Adrianne Lenker",
+   "album": "Bright Future",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "big star::#1 record",
+   "artist": "Big Star",
+   "album": "#1 Record",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "booker t. & the m.g.'s::green onions",
+   "artist": "Booker T. & the M.G.'s",
+   "album": "Green Onions",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "bruno pernadas::private reasons",
+   "artist": "Bruno Pernadas",
+   "album": "Private Reasons",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "casiopea::mint jams",
+   "artist": "CASIOPEA",
+   "album": "MINT JAMS",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "cocteau twins::heaven or las vegas",
+   "artist": "Cocteau Twins",
+   "album": "Heaven or Las Vegas",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "cory wong::the optimist",
+   "artist": "Cory Wong",
+   "album": "The Optimist",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "crumb::jinx",
+   "artist": "Crumb",
+   "album": "Jinx",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "d'angelo::voodoo",
+   "artist": "D'Angelo",
+   "album": "Voodoo",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "dorothy ashby::afro-harping",
+   "artist": "Dorothy Ashby",
+   "album": "Afro-Harping",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "ernest ranglin::below the bassline",
+   "artist": "Ernest Ranglin",
+   "album": "Below the Bassline",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "erykah badu::mama's gun",
+   "artist": "Erykah Badu",
+   "album": "Mama's Gun",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "fela kuti::zombie",
+   "artist": "Fela Kuti",
+   "album": "Zombie",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "fleet foxes::crack-up",
+   "artist": "Fleet Foxes",
+   "album": "Crack-Up",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "hiroshi yoshimura::green",
+   "artist": "Hiroshi Yoshimura",
+   "album": "GREEN",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "jaga jazzist::a livingroom hush",
+   "artist": "Jaga Jazzist",
+   "album": "A Livingroom Hush",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "kaytranada::99.9%",
+   "artist": "KAYTRANADA",
+   "album": "99.9%",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "laufey::bewitched",
+   "artist": "Laufey",
+   "album": "Bewitched",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "little simz::sometimes i might be introvert",
+   "artist": "Little Simz",
+   "album": "Sometimes I Might Be Introvert",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "louis cole::quality over opinion",
+   "artist": "Louis Cole",
+   "album": "Quality Over Opinion",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "madison cunningham::revealer",
+   "artist": "Madison Cunningham",
+   "album": "Revealer",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "mdou moctar::afrique victime",
+   "artist": "Mdou Moctar",
+   "album": "Afrique Victime",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "men i trust::oncle jazz",
+   "artist": "Men I Trust",
+   "album": "Oncle Jazz",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "michael kiwanuka::kiwanuka",
+   "artist": "Michael Kiwanuka",
+   "album": "KIWANUKA",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "moses sumney::aromanticism",
+   "artist": "Moses Sumney",
+   "album": "Aromanticism",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "nala sinephro::space 1.8",
+   "artist": "Nala Sinephro",
+   "album": "Space 1.8",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "rodrigo amarante::drama",
+   "artist": "Rodrigo Amarante",
+   "album": "Drama",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "sault::untitled (black is)",
+   "artist": "SAULT",
+   "album": "Untitled (Black Is)",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "stan getz & charlie byrd::jazz samba",
+   "artist": "Stan Getz & Charlie Byrd",
+   "album": "Jazz Samba",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "steely dan::aja",
+   "artist": "Steely Dan",
+   "album": "Aja",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "stereolab::emperor tomato ketchup",
+   "artist": "Stereolab",
+   "album": "Emperor Tomato Ketchup",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "sudan archives::natural brown prom queen",
+   "artist": "Sudan Archives",
+   "album": "Natural Brown Prom Queen",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "sven wunder::natura morta",
+   "artist": "Sven Wunder",
+   "album": "Natura Morta",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "the avalanches::wildflower",
+   "artist": "The Avalanches",
+   "album": "Wildflower",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "the bad plus::these are the vistas",
+   "artist": "The Bad Plus",
+   "album": "These Are The Vistas",
+   "listened": "2026-08-08",
+   "liked": false,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "thundercat::drunk",
+   "artist": "Thundercat",
+   "album": "Drunk",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "tycho::epoch",
+   "artist": "Tycho",
+   "album": "Epoch",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "yasmin williams::urban driftwood",
+   "artist": "Yasmin Williams",
+   "album": "Urban Driftwood",
+   "listened": "2026-08-08",
+   "liked": true,
+   "when": "2026-08-08"
+  },
+  {
+   "kind": "album",
+   "key": "daniel caesar::freudian",
+   "artist": "Daniel Caesar",
+   "album": "Freudian",
+   "listened": "2026-08-09",
+   "liked": true,
+   "when": "2026-08-09"
+  },
+  {
+   "kind": "album",
+   "key": "anderson .paak::ventura",
+   "artist": "Anderson .Paak",
+   "album": "Ventura",
+   "listened": "2026-08-10",
+   "liked": true,
+   "when": "2026-08-10"
+  },
+  {
+   "kind": "album",
+   "key": "badbadnotgood::iii",
+   "artist": "BADBADNOTGOOD",
+   "album": "III",
+   "listened": "2026-08-10",
+   "liked": true,
+   "when": "2026-08-10"
+  },
+  {
+   "kind": "album",
+   "key": "paco de lucía::fuente y caudal",
+   "artist": "Paco de Lucía",
+   "album": "Fuente y Caudal",
+   "listened": "2026-08-10",
+   "liked": true,
+   "when": "2026-08-10"
+  },
+  {
+   "kind": "album",
+   "key": "ahmad jamal trio::at the pershing: but not for me",
+   "artist": "Ahmad Jamal Trio",
+   "album": "At the Pershing: But Not for Me",
+   "listened": "2026-08-11",
+   "liked": false,
+   "when": "2026-08-11"
+  },
+  {
+   "kind": "album",
+   "key": "mac miller::circles",
+   "artist": "Mac Miller",
+   "album": "Circles",
+   "listened": "2026-08-11",
+   "liked": true,
+   "when": "2026-08-11"
+  },
+  {
+   "kind": "album",
+   "key": "nils frahm::spaces",
+   "artist": "Nils Frahm",
+   "album": "Spaces",
+   "listened": "2026-08-11",
+   "liked": false,
+   "when": "2026-08-11"
+  },
+  {
+   "kind": "album",
+   "key": "sufjan stevens::illinois",
+   "artist": "Sufjan Stevens",
+   "album": "Illinois",
+   "listened": "2026-08-11",
+   "liked": true,
+   "when": "2026-08-11"
+  },
+  {
+   "kind": "album",
+   "key": "mulatu astatke::mulatu of ethiopia",
+   "artist": "Mulatu Astatke",
+   "album": "Mulatu of Ethiopia",
+   "listened": "2026-08-12",
+   "liked": false,
+   "when": "2026-08-12"
+  },
+  {
+   "kind": "album",
+   "key": "natalia lafourcade::musas, vol. 1",
+   "artist": "Natalia Lafourcade",
+   "album": "Musas, Vol. 1",
+   "listened": "2026-08-12",
+   "liked": false,
+   "when": "2026-08-12"
+  },
+  {
+   "kind": "album",
+   "key": "weyes blood::titanic rising",
+   "artist": "Weyes Blood",
+   "album": "Titanic Rising",
+   "listened": "2026-08-12",
+   "liked": true,
+   "when": "2026-08-12"
+  },
+  {
+   "kind": "album",
+   "key": "bill withers::still bill",
+   "artist": "Bill Withers",
+   "album": "Still Bill",
+   "listened": "2026-08-19",
+   "liked": true,
+   "when": "2026-08-19"
+  },
+  {
+   "kind": "album",
+   "key": "cymande::cymande",
+   "artist": "Cymande",
+   "album": "Cymande",
+   "listened": "2026-08-19",
+   "liked": false,
+   "when": "2026-08-19"
+  },
+  {
+   "kind": "album",
+   "key": "digable planets::reachin' (a new refutation of time and space)",
+   "artist": "Digable Planets",
+   "album": "Reachin' (A New Refutation of Time and Space)",
+   "listened": "2026-08-19",
+   "liked": true,
+   "when": "2026-08-19"
+  },
+  {
+   "kind": "album",
+   "key": "kiefer::happysad",
+   "artist": "Kiefer",
+   "album": "Happysad",
+   "listened": "2026-08-19",
+   "liked": true,
+   "when": "2026-08-19"
+  },
+  {
+   "kind": "album",
+   "key": "leo kottke::6- and 12-string guitar",
+   "artist": "Leo Kottke",
+   "album": "6- and 12-String Guitar",
+   "listened": "2026-08-19",
+   "liked": true,
+   "when": "2026-08-19"
+  },
+  {
+   "kind": "album",
+   "key": "pat metheny::bright size life",
+   "artist": "Pat Metheny",
+   "album": "Bright Size Life",
+   "listened": "2026-08-19",
+   "liked": false,
+   "when": "2026-08-19"
+  },
+  {
+   "kind": "album",
+   "key": "the meters::the meters",
+   "artist": "The Meters",
+   "album": "The Meters",
+   "listened": "2026-08-19",
+   "liked": false,
+   "when": "2026-08-19"
+  },
+  {
+   "kind": "album",
+   "key": "vince guaraldi trio::jazz impressions of black orpheus",
+   "artist": "Vince Guaraldi Trio",
+   "album": "Jazz Impressions of Black Orpheus",
+   "listened": "2026-08-19",
+   "liked": true,
+   "when": "2026-08-19"
+  },
+  {
+   "kind": "album",
+   "key": "mary lattimore::silver ladders",
+   "artist": "Mary Lattimore",
+   "album": "Silver Ladders",
+   "listened": "2026-08-22",
+   "liked": true,
+   "when": "2026-08-22"
+  },
+  {
+   "kind": "album",
+   "key": "portico quartet::knee-deep in the north sea",
+   "artist": "Portico Quartet",
+   "album": "Knee-Deep in the North Sea",
+   "listened": "2026-08-22",
+   "liked": true,
+   "when": "2026-08-22"
+  },
+  {
+   "kind": "album",
+   "key": "mort garson::mother earth's plantasia",
+   "artist": "Mort Garson",
+   "album": "Mother Earth's Plantasia",
+   "listened": "2026-09-08",
+   "liked": true,
+   "when": "2026-09-08"
+  },
+  {
+   "kind": "album",
+   "key": "return to forever::romantic warrior",
+   "artist": "Return To Forever",
+   "album": "Romantic Warrior",
+   "listened": "2026-09-08",
+   "liked": false,
+   "when": "2026-09-08"
+  },
+  {
+   "kind": "album",
+   "key": "andy shauf::the party",
+   "artist": "Andy Shauf",
+   "album": "The Party",
+   "listened": "2026-09-11",
+   "liked": false,
+   "when": "2026-09-11"
+  },
+  {
+   "kind": "album",
+   "key": "beach house::teen dream",
+   "artist": "Beach House",
+   "album": "Teen Dream",
+   "listened": "2026-09-11",
+   "liked": true,
+   "when": "2026-09-11"
+  },
+  {
+   "kind": "album",
+   "key": "el michels affair::sounding out the city",
+   "artist": "El Michels Affair",
+   "album": "Sounding Out the City",
+   "listened": "2026-09-11",
+   "liked": false,
+   "when": "2026-09-11"
+  },
+  {
+   "kind": "album",
+   "key": "mk.gee::two star & the dream police",
+   "artist": "Mk.gee",
+   "album": "Two Star & The Dream Police",
+   "listened": "2026-09-11",
+   "liked": true,
+   "when": "2026-09-11"
+  },
+  {
+   "kind": "album",
+   "key": "walter wanderley::rain forest",
+   "artist": "Walter Wanderley",
+   "album": "Rain Forest",
+   "listened": "2026-09-11",
+   "liked": false,
+   "when": "2026-09-11"
+  },
+  {
+   "kind": "album",
+   "key": "mahavishnu orchestra::birds of fire",
+   "artist": "Mahavishnu Orchestra",
+   "album": "Birds of Fire",
+   "listened": "2026-09-14",
+   "liked": false,
+   "when": "2026-09-14"
+  },
+  {
+   "kind": "album",
+   "key": "ravyn lenae::bird's eye",
+   "artist": "Ravyn Lenae",
+   "album": "Bird's Eye",
+   "listened": "2026-09-17",
+   "liked": true,
+   "when": "2026-09-17"
+  },
+  {
+   "artist": "Explosions in the Sky",
+   "album": "The Earth Is Not a Cold Dead Place",
+   "genres": [
+    "post-rock",
+    "instrumental rock"
+   ],
+   "listened": "2026-09-20",
+   "liked": true,
+   "kind": "album",
+   "key": "explosions in the sky::the earth is not a cold dead place",
+   "when": "2026-09-20"
+  },
+  {
+   "artist": "Yusef Lateef",
+   "album": "Eastern Sounds",
+   "genres": [
+    "modal jazz",
+    "hard bop"
+   ],
+   "listened": "2026-09-20",
+   "liked": true,
+   "kind": "album",
+   "key": "yusef lateef::eastern sounds",
+   "when": "2026-09-20"
+  },
+  {
+   "artist": "Ronnie Foster",
+   "album": "Two Headed Freap",
+   "genres": [
+    "jazz-funk",
+    "soul jazz"
+   ],
+   "listened": "2026-09-21",
+   "liked": false,
+   "kind": "album",
+   "key": "ronnie foster::two headed freap",
+   "when": "2026-09-21"
+  },
+  {
+   "artist": "Yola",
+   "album": "Walk Through Fire",
+   "genres": [],
+   "listened": "2026-09-21",
+   "liked": true,
+   "kind": "album",
+   "key": "yola::walk through fire",
+   "when": "2026-09-21"
+  },
+  {
+   "artist": "Frank Ocean",
+   "album": "Blonde",
+   "genres": [
+    "alternative R&B",
+    "art pop"
+   ],
+   "listened": "2026-09-22",
+   "liked": true,
+   "kind": "album",
+   "key": "frank ocean::blonde",
+   "when": "2026-09-22"
+  },
+  {
+   "artist": "Laraaji",
+   "album": "Ambient 3: Day of Radiance",
+   "genres": [
+    "ambient",
+    "new age"
+   ],
+   "listened": "2026-09-22",
+   "liked": false,
+   "kind": "album",
+   "key": "laraaji::ambient 3: day of radiance",
+   "when": "2026-09-22"
+  },
+  {
+   "artist": "Medeski Martin & Wood",
+   "album": "Shack-man",
+   "genres": [
+    "soul jazz",
+    "avant-funk"
+   ],
+   "listened": "2026-09-22",
+   "liked": false,
+   "kind": "album",
+   "key": "medeski martin & wood::shack-man",
+   "when": "2026-09-22"
+  },
+  {
+   "artist": "Tangerine Dream",
+   "album": "Phaedra",
+   "genres": [
+    "Berlin School electronic",
+    "ambient"
+   ],
+   "listened": "2026-09-22",
+   "liked": false,
+   "kind": "album",
+   "key": "tangerine dream::phaedra",
+   "when": "2026-09-22"
+  },
+  {
+   "artist": "Tommy Guerrero",
+   "album": "A Little Bit of Somethin'",
+   "genres": [
+    "instrumental lo-fi funk",
+    "downtempo"
+   ],
+   "listened": "2026-09-22",
+   "liked": true,
+   "kind": "album",
+   "key": "tommy guerrero::a little bit of somethin'",
+   "when": "2026-09-22"
+  },
+  {
+   "artist": "Oscar Peterson Trio",
+   "album": "Night Train",
+   "genres": [
+    "jazz",
+    "piano trio"
+   ],
+   "listened": "2026-09-24",
+   "liked": false,
+   "kind": "album",
+   "key": "oscar peterson trio::night train",
+   "when": "2026-09-24"
+  },
+  {
+   "artist": "Dexter Gordon",
+   "album": "Go!",
+   "genres": [
+    "hard bop"
+   ],
+   "listened": "2026-09-29",
+   "liked": false,
+   "kind": "album",
+   "key": "dexter gordon::go!",
+   "when": "2026-09-29"
+  },
+  {
+   "artist": "Jeff Beck",
+   "album": "Blow by Blow",
+   "genres": [
+    "jazz fusion",
+    "funk rock"
+   ],
+   "listened": "2026-09-29",
+   "liked": false,
+   "kind": "album",
+   "key": "jeff beck::blow by blow",
+   "when": "2026-09-29"
+  },
+  {
+   "artist": "Joe Pass",
+   "album": "Virtuoso",
+   "genres": [
+    "jazz",
+    "solo guitar"
+   ],
+   "listened": "2026-09-29",
+   "liked": true,
+   "kind": "album",
+   "key": "joe pass::virtuoso",
+   "when": "2026-09-29"
+  },
+  {
+   "artist": "Bobby Hutcherson",
+   "album": "Happenings",
+   "genres": [
+    "post-bop",
+    "modal jazz"
+   ],
+   "listened": "2026-10-06",
+   "liked": false,
+   "kind": "album",
+   "key": "bobby hutcherson::happenings",
+   "when": "2026-10-06"
+  },
+  {
+   "artist": "Dungen",
+   "album": "Häxan",
+   "genres": [
+    "instrumental psychedelic rock",
+    "film score"
+   ],
+   "listened": "2026-10-06",
+   "liked": true,
+   "kind": "album",
+   "key": "dungen::häxan",
+   "when": "2026-10-06"
+  },
+  {
+   "artist": "Penguin Cafe Orchestra",
+   "album": "Penguin Cafe Orchestra",
+   "genres": [
+    "chamber folk",
+    "minimalism"
+   ],
+   "listened": "2026-10-06",
+   "liked": true,
+   "kind": "album",
+   "key": "penguin cafe orchestra::penguin cafe orchestra",
+   "when": "2026-10-06"
+  },
+  {
+   "artist": "MONO",
+   "album": "Hymn to the Immortal Wind",
+   "genres": [
+    "post-rock",
+    "orchestral rock"
+   ],
+   "listened": "2026-10-12",
+   "liked": true,
+   "kind": "album",
+   "key": "mono::hymn to the immortal wind",
+   "when": "2026-10-12"
+  },
+  {
+   "artist": "Abdullah Ibrahim",
+   "album": "Water from an Ancient Well",
+   "genres": [
+    "Cape jazz",
+    "post-bop"
+   ],
+   "listened": "2026-10-26",
+   "liked": false,
+   "kind": "album",
+   "key": "abdullah ibrahim::water from an ancient well",
+   "when": "2026-10-26"
+  },
+  {
+   "artist": "Billy Cobham",
+   "album": "Spectrum",
+   "genres": [
+    "jazz fusion",
+    "jazz-funk"
+   ],
+   "listened": "2026-10-26",
+   "liked": false,
+   "kind": "album",
+   "key": "billy cobham::spectrum",
+   "when": "2026-10-26"
+  },
+  {
+   "artist": "Julian Lage",
+   "album": "View with a Room",
+   "genres": [
+    "jazz",
+    "jazz guitar"
+   ],
+   "listened": "2026-10-26",
+   "liked": true,
+   "kind": "album",
+   "key": "julian lage::view with a room",
+   "when": "2026-10-26"
+  },
+  {
+   "artist": "Tim Hecker",
+   "album": "Ravedeath, 1972",
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "listened": "2026-10-26",
+   "liked": false,
+   "kind": "album",
+   "key": "tim hecker::ravedeath, 1972",
+   "when": "2026-10-26"
+  },
+  {
+   "artist": "Jean-Michel Jarre",
+   "album": "Oxygène",
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "listened": "2026-10-28",
+   "liked": true,
+   "kind": "album",
+   "key": "jean-michel jarre::oxygène",
+   "when": "2026-10-28"
+  },
+  {
+   "artist": "Lindstrøm",
+   "album": "Where You Go I Go Too",
+   "genres": [
+    "space disco",
+    "electronic"
+   ],
+   "listened": "2026-11-01",
+   "liked": true,
+   "kind": "album",
+   "key": "lindstrøm::where you go i go too",
+   "when": "2026-11-01"
+  },
+  {
+   "artist": "The Durutti Column",
+   "album": "The Return of the Durutti Column",
+   "genres": [
+    "instrumental post-punk",
+    "ambient guitar"
+   ],
+   "listened": "2026-11-02",
+   "liked": true,
+   "kind": "album",
+   "key": "the durutti column::the return of the durutti column",
+   "when": "2026-11-02"
+  },
+  {
+   "artist": "Gustavo Santaolalla",
+   "album": "Ronroco",
+   "genres": [
+    "Andean folk",
+    "acoustic instrumental"
+   ],
+   "listened": "2026-11-12",
+   "liked": true,
+   "kind": "album",
+   "key": "gustavo santaolalla::ronroco",
+   "when": "2026-11-12"
+  },
+  {
+   "artist": "Jim Hall",
+   "album": "Concierto",
+   "genres": [
+    "jazz",
+    "jazz guitar"
+   ],
+   "listened": "2026-11-12",
+   "liked": false,
+   "kind": "album",
+   "key": "jim hall::concierto",
+   "when": "2026-11-12"
+  },
+  {
+   "artist": "Ryuichi Sakamoto",
+   "album": "BTTB",
+   "genres": [
+    "solo piano",
+    "minimalism"
+   ],
+   "listened": "2026-11-12",
+   "liked": true,
+   "kind": "album",
+   "key": "ryuichi sakamoto::bttb",
+   "when": "2026-11-12"
+  },
+  {
+   "artist": "Weather Report",
+   "album": "Black Market",
+   "genres": [
+    "jazz fusion"
+   ],
+   "listened": "2026-11-12",
+   "liked": false,
+   "kind": "album",
+   "key": "weather report::black market",
+   "when": "2026-11-12"
+  },
+  {
+   "artist": "BADBADNOTGOOD",
+   "album": "Talk Memory",
+   "genres": [
+    "instrumental jazz",
+    "jazz fusion"
+   ],
+   "listened": "2026-11-19",
+   "liked": false,
+   "kind": "album",
+   "key": "badbadnotgood::talk memory",
+   "when": "2026-11-19"
+  },
+  {
+   "artist": "Billy Joel",
+   "album": "The Stranger",
+   "genres": [
+    "pop rock",
+    "singer-songwriter"
+   ],
+   "listened": "2026-11-19",
+   "liked": true,
+   "kind": "album",
+   "key": "billy joel::the stranger",
+   "when": "2026-11-19"
+  },
+  {
+   "artist": "Jamie xx",
+   "album": "In Colour",
+   "genres": [
+    "electronic",
+    "UK dance"
+   ],
+   "listened": "2026-11-19",
+   "liked": true,
+   "kind": "album",
+   "key": "jamie xx::in colour",
+   "when": "2026-11-19"
+  },
+  {
+   "artist": "Hermanos Gutiérrez",
+   "album": "Sonido Cósmico",
+   "genres": [
+    "instrumental Latin guitar",
+    "desert psychedelia"
+   ],
+   "listened": "2026-11-20",
+   "liked": true,
+   "kind": "album",
+   "key": "hermanos gutiérrez::sonido cósmico",
+   "when": "2026-11-20"
+  },
+  {
+   "artist": "Caribou",
+   "album": "Andorra",
+   "genres": [
+    "psychedelic pop",
+    "electronic"
+   ],
+   "listened": "2026-11-23",
+   "liked": true,
+   "kind": "album",
+   "key": "caribou::andorra",
+   "when": "2026-11-23"
+  },
+  {
+   "artist": "Nala Sinephro",
+   "album": "Endlessness",
+   "genres": [
+    "ambient jazz",
+    "electronic"
+   ],
+   "listened": "2026-11-23",
+   "liked": true,
+   "kind": "album",
+   "key": "nala sinephro::endlessness",
+   "when": "2026-11-23"
+  },
+  {
+   "artist": "Ahmad Jamal",
+   "album": "The Awakening",
+   "genres": [
+    "jazz",
+    "post-bop"
+   ],
+   "listened": "2026-11-24",
+   "liked": true,
+   "kind": "album",
+   "key": "ahmad jamal::the awakening",
+   "when": "2026-11-24"
+  },
+  {
+   "artist": "Azymuth",
+   "album": "Light as a Feather",
+   "genres": [
+    "Brazilian jazz-funk",
+    "fusion"
+   ],
+   "listened": "2026-11-24",
+   "liked": true,
+   "kind": "album",
+   "key": "azymuth::light as a feather",
+   "when": "2026-11-24"
+  },
+  {
+   "artist": "Duke Ellington",
+   "album": "Far East Suite",
+   "genres": [
+    "big band jazz"
+   ],
+   "listened": "2026-11-24",
+   "liked": false,
+   "kind": "album",
+   "key": "duke ellington::far east suite",
+   "when": "2026-11-24"
+  },
+  {
+   "artist": "El Ten Eleven",
+   "album": "El Ten Eleven",
+   "genres": [
+    "post-rock",
+    "instrumental rock"
+   ],
+   "listened": "2026-11-24",
+   "liked": true,
+   "kind": "album",
+   "key": "el ten eleven::el ten eleven",
+   "when": "2026-11-24"
+  },
+  {
+   "artist": "Fennesz",
+   "album": "Endless Summer",
+   "genres": [
+    "ambient",
+    "glitch"
+   ],
+   "listened": "2026-11-24",
+   "liked": true,
+   "kind": "album",
+   "key": "fennesz::endless summer",
+   "when": "2026-11-24"
+  },
+  {
+   "artist": "Freddie Hubbard",
+   "album": "Red Clay",
+   "genres": [
+    "jazz-funk",
+    "hard bop"
+   ],
+   "listened": "2026-11-24",
+   "liked": false,
+   "kind": "album",
+   "key": "freddie hubbard::red clay",
+   "when": "2026-11-24"
+  },
+  {
+   "artist": "Dirty Three",
+   "album": "Ocean Songs",
+   "genres": [
+    "post-rock",
+    "instrumental rock"
+   ],
+   "listened": "2026-12-01",
+   "liked": true,
+   "kind": "album",
+   "key": "dirty three::ocean songs",
+   "when": "2026-12-01"
+  },
+  {
+   "artist": "George Winston",
+   "album": "December",
+   "genres": [
+    "solo piano",
+    "new age"
+   ],
+   "listened": "2026-12-01",
+   "liked": false,
+   "kind": "album",
+   "key": "george winston::december",
+   "when": "2026-12-01"
+  },
+  {
+   "title": "The Poppy Field near Argenteuil",
+   "url": "https://en.wikipedia.org/wiki/The_Poppy_Field_near_Argenteuil",
+   "artist": "Claude Monet",
+   "artistId": null,
+   "interest": "implandscape",
+   "kind": "artwork",
+   "key": "Q3231771",
+   "when": "2026-09-17"
+  },
+  {
+   "title": "Lordship Lane Station, Dulwich",
+   "url": "https://en.wikipedia.org/wiki/Lordship_Lane_Station%2C_Dulwich",
+   "artist": "Camille Pissarro",
+   "artistId": "Q134741",
+   "interest": "implandscape",
+   "kind": "artwork",
+   "key": "Q21448784",
+   "when": "2026-09-18"
+  },
+  {
+   "title": "In the Magic Mirror",
+   "url": "https://en.wikipedia.org/wiki/In_the_Magic_Mirror",
+   "artist": "Paul Klee",
+   "artistId": "Q44007",
+   "interest": "surrealism",
+   "kind": "artwork",
+   "key": "Q20268728",
+   "when": "2026-09-22"
+  },
+  {
+   "title": "The Gust of Wind (Renoir)",
+   "url": "https://en.wikipedia.org/wiki/The_Gust_of_Wind_(Renoir)",
+   "artist": "Pierre-Auguste Renoir",
+   "artistId": "Q39931",
+   "interest": "implandscape",
+   "kind": "artwork",
+   "key": "Q20854824",
+   "when": "2026-09-23"
+  },
+  {
+   "title": "The Badminton Game",
+   "url": "https://en.wikipedia.org/wiki/The_Badminton_Game",
+   "artist": "David Inshaw",
+   "artistId": "Q5235351",
+   "interest": "popart",
+   "kind": "artwork",
+   "key": "Q28553460",
+   "when": "2026-09-24"
+  },
+  {
+   "title": "Custard Apple (Annonaceae), Breadfruit (Moraceae) and Soursop (Annonaceae)",
+   "url": "https://en.wikipedia.org/wiki/Custard_Apple_(Annonaceae)%2C_Breadfruit_(Moraceae)_and_Soursop_(Annonaceae)",
+   "artist": "Veronica Ryan",
+   "artistId": "Q18161547",
+   "interest": "sculpture",
+   "kind": "artwork",
+   "key": "Q115802146",
+   "when": "2026-09-28"
+  },
+  {
+   "title": "Swamp Legend",
+   "url": "https://en.wikipedia.org/wiki/Swamp_Legend",
+   "artist": "Paul Klee",
+   "artistId": "Q44007",
+   "interest": "surrealism",
+   "kind": "artwork",
+   "key": "Q2365608",
+   "when": "2026-09-30"
+  },
+  {
+   "title": "The Magpie (Monet)",
+   "url": "https://en.wikipedia.org/wiki/The_Magpie_(Monet)",
+   "artist": "Claude Monet",
+   "artistId": "Q296",
+   "interest": "implandscape",
+   "kind": "artwork",
+   "key": "Q4429116",
+   "when": "2026-10-20"
+  },
+  {
+   "title": "Fish Magic",
+   "url": "https://en.wikipedia.org/wiki/Fish_Magic",
+   "artist": "Paul Klee",
+   "artistId": "Q44007",
+   "interest": null,
+   "kind": "artwork",
+   "key": "Q20816550",
+   "when": "2026-10-23"
+  },
+  {
+   "title": "Lobster Telephone",
+   "url": "https://en.wikipedia.org/wiki/Lobster_Telephone",
+   "artist": "Salvador Dalí",
+   "artistId": "Q5577",
+   "interest": "sculpture",
+   "kind": "artwork",
+   "key": "Q2990594",
+   "when": "2026-11-17"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Graph homomorphism",
+   "url": "https://en.wikipedia.org/wiki/Graph_homomorphism",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Graph_homomorphism",
+   "when": "2026-09-20"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Misti",
+   "url": "https://en.wikipedia.org/wiki/Misti",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Misti",
+   "when": "2026-09-20"
+  },
+  {
+   "source": "attic",
+   "title": "Extendible cardinal",
+   "url": "https://neugierde.github.io/cantors-attic/Extendible",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Extendible",
+   "when": "2026-09-20"
+  },
+  {
+   "source": "attic",
+   "title": "Jónsson cardinal",
+   "url": "https://neugierde.github.io/cantors-attic/Jonsson",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Jonsson",
+   "when": "2026-09-20"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Keller's conjecture",
+   "url": "https://en.wikipedia.org/wiki/Keller's_conjecture",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Keller's_conjecture",
+   "when": "2026-09-21"
+  },
+  {
+   "source": "nlab",
+   "title": "Haag-Kastler axioms",
+   "url": "https://ncatlab.org/nlab/show/Haag-Kastler+axioms",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/Haag-Kastler+axioms",
+   "when": "2026-09-21"
+  },
+  {
+   "source": "nlab",
+   "title": "statistical significance",
+   "url": "https://ncatlab.org/nlab/show/statistical+significance",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/statistical+significance",
+   "when": "2026-09-21"
+  },
+  {
+   "source": "sep",
+   "title": "Imre Lakatos",
+   "url": "https://plato.stanford.edu/entries/lakatos/",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://plato.stanford.edu/entries/lakatos/",
+   "when": "2026-09-21"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Alison Frantz",
+   "url": "https://en.wikipedia.org/wiki/Alison_Frantz",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Alison_Frantz",
+   "when": "2026-09-22"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Ordered Bell number",
+   "url": "https://en.wikipedia.org/wiki/Ordered_Bell_number",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Ordered_Bell_number",
+   "when": "2026-09-22"
+  },
+  {
+   "source": "attic",
+   "title": "Erdős cardinals",
+   "url": "https://neugierde.github.io/cantors-attic/Erdos",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Erdos",
+   "when": "2026-09-22"
+  },
+  {
+   "source": "sep",
+   "title": "Sorites Paradox",
+   "url": "https://plato.stanford.edu/entries/sorites-paradox/",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://plato.stanford.edu/entries/sorites-paradox/",
+   "when": "2026-09-22"
+  },
+  {
+   "source": "sep",
+   "title": "Alan Turing",
+   "url": "https://plato.stanford.edu/entries/turing/",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://plato.stanford.edu/entries/turing/",
+   "when": "2026-09-22"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Arrangement of lines",
+   "url": "https://en.wikipedia.org/wiki/Arrangement_of_lines",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Arrangement_of_lines",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Erdős–Ko–Rado theorem",
+   "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ko%E2%80%93Rado_theorem",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ko%E2%80%93Rado_theorem",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "nlab",
+   "title": "3-groupoid",
+   "url": "https://ncatlab.org/nlab/show/3-groupoid",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/3-groupoid",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "nlab",
+   "title": "empty subset",
+   "url": "https://ncatlab.org/nlab/show/empty+subset",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/empty+subset",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "attic",
+   "title": "Ackermann function",
+   "url": "https://neugierde.github.io/cantors-attic/Ackermann_function",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Ackermann_function",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "attic",
+   "title": "Extended Veblen function",
+   "url": "https://neugierde.github.io/cantors-attic/Extended_Veblen_function",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Extended_Veblen_function",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "attic",
+   "title": "The small countable ordinals",
+   "url": "https://neugierde.github.io/cantors-attic/Small_countable_ordinals",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Small_countable_ordinals",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "attic",
+   "title": "Strongly compact cardinal",
+   "url": "https://neugierde.github.io/cantors-attic/Strongly_compact",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Strongly_compact",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "oeis",
+   "title": "Decimal representation of the diagonal from the corner to the origin of the n-th stage of growth of the two-dimensional cellular automaton defined by \"Rule 485\", based on the 5-celled von Neumann neighborhood.",
+   "url": "https://oeis.org/A288594",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A288594",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "sep",
+   "title": "Feminist Ethics",
+   "url": "https://plato.stanford.edu/entries/feminism-ethics/",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://plato.stanford.edu/entries/feminism-ethics/",
+   "when": "2026-09-23"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Binary tiling",
+   "url": "https://en.wikipedia.org/wiki/Binary_tiling",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Binary_tiling",
+   "when": "2026-09-24"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Dynamism of a Dog on a Leash",
+   "url": "https://en.wikipedia.org/wiki/Dynamism_of_a_Dog_on_a_Leash",
+   "topic": "arthist",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Dynamism_of_a_Dog_on_a_Leash",
+   "when": "2026-09-24"
+  },
+  {
+   "source": "nlab",
+   "title": "axiom of union",
+   "url": "https://ncatlab.org/nlab/show/axiom+of+union",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/axiom+of+union",
+   "when": "2026-09-24"
+  },
+  {
+   "source": "nlab",
+   "title": "boxed knot",
+   "url": "https://ncatlab.org/nlab/show/boxed+knot",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/boxed+knot",
+   "when": "2026-09-24"
+  },
+  {
+   "source": "nlab",
+   "title": "point of a topos",
+   "url": "https://ncatlab.org/nlab/show/point+of+a+topos",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/point+of+a+topos",
+   "when": "2026-09-24"
+  },
+  {
+   "source": "attic",
+   "title": "Cardinal characteristics of the continuum",
+   "url": "https://neugierde.github.io/cantors-attic/Cardinal_characteristics",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Cardinal_characteristics",
+   "when": "2026-09-24"
+  },
+  {
+   "source": "attic",
+   "title": "Ineffable cardinal",
+   "url": "https://neugierde.github.io/cantors-attic/Ineffable",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Ineffable",
+   "when": "2026-09-24"
+  },
+  {
+   "source": "attic",
+   "title": "Reinhardt",
+   "url": "https://neugierde.github.io/cantors-attic/Reinhardt",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Reinhardt",
+   "when": "2026-09-24"
+  },
+  {
+   "source": "oeis",
+   "title": "Least k such that more than half the permutations of n elements have longest cycle <= k.",
+   "url": "https://oeis.org/A389262",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A389262",
+   "when": "2026-09-24"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Constructible number",
+   "url": "https://en.wikipedia.org/wiki/Constructible_number",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Constructible_number",
+   "when": "2026-09-28"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Tardigrade",
+   "url": "https://en.wikipedia.org/wiki/Tardigrade",
+   "topic": "sci",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Tardigrade",
+   "when": "2026-09-28"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Witch of Agnesi",
+   "url": "https://en.wikipedia.org/wiki/Witch_of_Agnesi",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Witch_of_Agnesi",
+   "when": "2026-09-28"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Circle packing theorem",
+   "url": "https://en.wikipedia.org/wiki/Circle_packing_theorem",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Circle_packing_theorem",
+   "when": "2026-09-30"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Pseudoforest",
+   "url": "https://en.wikipedia.org/wiki/Pseudoforest",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Pseudoforest",
+   "when": "2026-09-30"
+  },
+  {
+   "source": "mathoverflow",
+   "title": "Is $(\\text{Rel}(\\omega), \\circ)$ embeddable into $({}^\\omega\\omega,\\circ)$?",
+   "url": "https://mathoverflow.net/questions/515597/is-textrel-omega-circ-embeddable-into-omega-omega-circ",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://mathoverflow.net/questions/515597/is-textrel-omega-circ-embeddable-into-omega-omega-circ",
+   "when": "2026-09-30"
+  },
+  {
+   "source": "attic",
+   "title": "Knuth's up-arrow notation",
+   "url": "https://neugierde.github.io/cantors-attic/Knuth's_up-arrow_notation",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Knuth's_up-arrow_notation",
+   "when": "2026-09-30"
+  },
+  {
+   "source": "attic",
+   "title": "Slow-growing hierarchy",
+   "url": "https://neugierde.github.io/cantors-attic/Slow-growing_hierarchy",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Slow-growing_hierarchy",
+   "when": "2026-09-30"
+  },
+  {
+   "source": "attic",
+   "title": "Ultrapower",
+   "url": "https://neugierde.github.io/cantors-attic/Ultrapower",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Ultrapower",
+   "when": "2026-09-30"
+  },
+  {
+   "source": "oeis",
+   "title": "a(n) = 7^n mod 36.",
+   "url": "https://oeis.org/A070419",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A070419",
+   "when": "2026-09-30"
+  },
+  {
+   "source": "nlab",
+   "title": "weak homotopy equivalence",
+   "url": "https://ncatlab.org/nlab/show/weak+homotopy+equivalence",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/weak+homotopy+equivalence",
+   "when": "2026-10-01"
+  },
+  {
+   "source": "arxiv",
+   "title": "Condensed Whitehead Problem",
+   "url": "https://arxiv.org/abs/2610.11078",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://arxiv.org/abs/2610.11078",
+   "when": "2026-10-09"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Kawasaki's theorem",
+   "url": "https://en.wikipedia.org/wiki/Kawasaki's_theorem",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Kawasaki's_theorem",
+   "when": "2026-10-12"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Myxogastria",
+   "url": "https://en.wikipedia.org/wiki/Myxogastria",
+   "topic": "sci",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Myxogastria",
+   "when": "2026-10-12"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Paleotempestology",
+   "url": "https://en.wikipedia.org/wiki/Paleotempestology",
+   "topic": "climate",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Paleotempestology",
+   "when": "2026-10-12"
+  },
+  {
+   "source": "nlab",
+   "title": "Pontryagin's theorem",
+   "url": "https://ncatlab.org/nlab/show/Pontryagin's+theorem",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/Pontryagin's+theorem",
+   "when": "2026-10-12"
+  },
+  {
+   "source": "oeis",
+   "title": "Summarize the previous term (digits in increasing order), starting with a(1) = 1.",
+   "url": "https://oeis.org/A005151",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A005151",
+   "when": "2026-10-12"
+  },
+  {
+   "source": "sep",
+   "title": "Simpson’s Paradox",
+   "url": "https://plato.stanford.edu/entries/paradox-simpson/",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://plato.stanford.edu/entries/paradox-simpson/",
+   "when": "2026-10-12"
+  },
+  {
+   "source": "nlab",
+   "title": "curl",
+   "url": "https://ncatlab.org/nlab/show/curl",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/curl",
+   "when": "2026-10-19"
+  },
+  {
+   "source": "nlab",
+   "title": "p-adic number",
+   "url": "https://ncatlab.org/nlab/show/p-adic+number",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/p-adic+number",
+   "when": "2026-10-19"
+  },
+  {
+   "source": "attic",
+   "title": "Vopěnka's principle and Vopěnka cardinals",
+   "url": "https://neugierde.github.io/cantors-attic/Vopenka",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Vopenka",
+   "when": "2026-10-19"
+  },
+  {
+   "source": "oeis",
+   "title": "A self-describing sequence: when the sequence is read as a string of decimal digits, a(n) can be read from position n (ignoring leading zeros). This sequence is the lexicographically earliest sequence of distinct terms with this property.",
+   "url": "https://oeis.org/A263563",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A263563",
+   "when": "2026-10-19"
+  },
+  {
+   "source": "nlab",
+   "title": "shelf",
+   "url": "https://ncatlab.org/nlab/show/shelf",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/shelf",
+   "when": "2026-10-22"
+  },
+  {
+   "source": "attic",
+   "title": "Buchholz's ψ functions",
+   "url": "https://neugierde.github.io/cantors-attic/Buchholz's_ψ_functions",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Buchholz's_ψ_functions",
+   "when": "2026-10-22"
+  },
+  {
+   "source": "oeis",
+   "title": "a(0)=0; a(1)=2. Slowest increasing sequence where every digit \"d\" has a copy of itself in a(n+d).",
+   "url": "https://oeis.org/A102150",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A102150",
+   "when": "2026-10-22"
+  },
+  {
+   "source": "attic",
+   "title": "$\\text{Ord}$ is Mahlo",
+   "url": "https://neugierde.github.io/cantors-attic/ORD_is_Mahlo",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/ORD_is_Mahlo",
+   "when": "2026-10-23"
+  },
+  {
+   "source": "oeis",
+   "title": "a(n) is the least nonnegative number whose digits do not appear in order (not necessarily consecutively) in the concatenation of all previous terms.",
+   "url": "https://oeis.org/A308540",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A308540",
+   "when": "2026-10-23"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Turán's brick factory problem",
+   "url": "https://en.wikipedia.org/wiki/Tur%C3%A1n's_brick_factory_problem",
+   "topic": "math",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Tur%C3%A1n's_brick_factory_problem",
+   "when": "2026-10-25"
+  },
+  {
+   "source": "nlab",
+   "title": "adjoint functor",
+   "url": "https://ncatlab.org/nlab/show/adjoint+functor",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/adjoint+functor",
+   "when": "2026-10-25"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Peter II (cat)",
+   "url": "https://en.wikipedia.org/wiki/Peter_II_(cat)",
+   "topic": "sci",
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Peter_II_(cat)",
+   "when": "2026-10-28"
+  },
+  {
+   "source": "oeis",
+   "title": "Numbers n for which there is a unique k such that n = k + reverse(k).",
+   "url": "https://oeis.org/A072427",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A072427",
+   "when": "2026-10-28"
+  },
+  {
+   "source": "oeis",
+   "title": "Number of permutations p of [n] with no fixed points and displacement of elements restricted by five: 1 <= |p(i)-i| <= 5.",
+   "url": "https://oeis.org/A259778",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A259778",
+   "when": "2026-10-28"
+  },
+  {
+   "source": "attic",
+   "title": "The omega one of chess",
+   "url": "https://neugierde.github.io/cantors-attic/Omega_one_chess",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://neugierde.github.io/cantors-attic/Omega_one_chess",
+   "when": "2026-10-29"
+  },
+  {
+   "source": "oeis",
+   "title": "Numbers k such that k^3 has only odd digits.",
+   "url": "https://oeis.org/A030099",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A030099",
+   "when": "2026-10-29"
+  },
+  {
+   "source": "oeis",
+   "title": "Number of \"Reverse and Add\" steps needed to reach a palindrome using the complex base -1+i, or -1 if a palindrome is never reached.",
+   "url": "https://oeis.org/A193239",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A193239",
+   "when": "2026-10-29"
+  },
+  {
+   "source": "nlab",
+   "title": "poset of subobjects",
+   "url": "https://ncatlab.org/nlab/show/poset+of+subobjects",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/poset+of+subobjects",
+   "when": "2026-11-09"
+  },
+  {
+   "source": "oeis",
+   "title": "Number of polyominoes with n cells without holes that do not tile the plane.",
+   "url": "https://oeis.org/A054361",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A054361",
+   "when": "2026-11-09"
+  },
+  {
+   "source": "nlab",
+   "title": "inert morphism",
+   "url": "https://ncatlab.org/nlab/show/inert+morphism",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/inert+morphism",
+   "when": "2026-11-12"
+  },
+  {
+   "source": "nlab",
+   "title": "sober topological space",
+   "url": "https://ncatlab.org/nlab/show/sober+topological+space",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/sober+topological+space",
+   "when": "2026-11-12"
+  },
+  {
+   "source": "oeis",
+   "title": "Number of n-element algebras with 1 ternary operation.",
+   "url": "https://oeis.org/A001331",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A001331",
+   "when": "2026-11-12"
+  },
+  {
+   "source": "oeis",
+   "title": "Almost-squares: m such that m/p(m) >= k/p(k) for all k<m, where p(m) is the least perimeter of a rectangle with integer side lengths and area m.",
+   "url": "https://oeis.org/A033501",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A033501",
+   "when": "2026-11-12"
+  },
+  {
+   "source": "oeis",
+   "title": "Number of binary strings of length n which have more 00 than 01 substrings.",
+   "url": "https://oeis.org/A371358",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://oeis.org/A371358",
+   "when": "2026-11-16"
+  },
+  {
+   "source": "wikipedia",
+   "title": "Islands: Non-Places",
+   "url": "https://en.wikipedia.org/wiki/Islands%3A_Non-Places",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://en.wikipedia.org/wiki/Islands%3A_Non-Places",
+   "when": "2026-11-17"
+  },
+  {
+   "source": "nlab",
+   "title": "power set",
+   "url": "https://ncatlab.org/nlab/show/power+set",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/power+set",
+   "when": "2026-11-17"
+  },
+  {
+   "source": "nlab",
+   "title": "convergence space",
+   "url": "https://ncatlab.org/nlab/show/convergence+space",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/convergence+space",
+   "when": "2026-11-20"
+  },
+  {
+   "source": "sep",
+   "title": "Alonzo Church",
+   "url": "https://plato.stanford.edu/entries/church/",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://plato.stanford.edu/entries/church/",
+   "when": "2026-11-20"
+  },
+  {
+   "source": "nlab",
+   "title": "composite knot",
+   "url": "https://ncatlab.org/nlab/show/composite+knot",
+   "topic": null,
+   "kind": "wiki",
+   "key": "https://ncatlab.org/nlab/show/composite+knot",
+   "when": "2026-11-25"
+  },
+  {
+   "title": "Eye Candy for Today: M.J. Galt pencil portrait",
+   "url": "https://linesandcolors.com/2026/09/23/eye-candy-for-today-m-j-galt-pencil-portrait/",
+   "feed": "Lines and Colors",
+   "topics": [
+    "arthist",
+    "arts"
+   ],
+   "kind": "post",
+   "key": "https://linesandcolors.com/2026/09/23/eye-candy-for-today-m-j-galt-pencil-portrait/",
+   "when": "2026-09-24"
+  },
+  {
+   "title": "The Two Faces of Colibactin",
+   "url": "https://smallthingsconsidered.blog/schaechter/2026/09/the-two-faces-of-colibactin/",
+   "feed": "Small Things Considered",
+   "topics": [
+    "sci"
+   ],
+   "kind": "post",
+   "key": "https://smallthingsconsidered.blog/schaechter/2026/09/the-two-faces-of-colibactin/",
+   "when": "2026-09-24"
+  },
+  {
+   "title": "Eye Candy for Today: Rembrandt’s Sleeping Puppy etching",
+   "url": "https://linesandcolors.com/2026/10/10/eye-candy-for-today-rembrandts-sleeping-puppy-etching/",
+   "feed": "Lines and Colors",
+   "topics": [
+    "arthist",
+    "arts"
+   ],
+   "kind": "post",
+   "key": "https://linesandcolors.com/2026/10/10/eye-candy-for-today-rembrandts-sleeping-puppy-etching/",
+   "when": "2026-10-12"
+  },
+  {
+   "title": "I can’t believe it’s 1!",
+   "url": "https://aperiodical.com/2026/11/i-cant-believe-its-1/",
+   "feed": "The Aperiodical",
+   "topics": [
+    "math"
+   ],
+   "kind": "post",
+   "key": "https://aperiodical.com/2026/11/i-cant-believe-its-1/",
+   "when": "2026-11-17"
+  }
+ ]
+}

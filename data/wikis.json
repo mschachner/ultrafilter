@@ -1,0 +1,533 @@
+{
+ "generated": "2026-12-12T09:35:26.400Z",
+ "date": "2026-12-12",
+ "order": [
+  "wikipedia",
+  "nlab",
+  "sep",
+  "attic",
+  "oeis",
+  "mathoverflow",
+  "arxiv"
+ ],
+ "tabs": {
+  "wikipedia": {
+   "generated": "2026-12-12T09:35:20.857Z",
+   "date": "2026-12-12",
+   "topics": [
+    {
+     "id": "math",
+     "label": "Mathematics",
+     "articleTopics": [
+      "mathematics"
+     ]
+    },
+    {
+     "id": "sci",
+     "label": "Sciences",
+     "articleTopics": [
+      "physics",
+      "chemistry",
+      "biology",
+      "space"
+     ]
+    },
+    {
+     "id": "arthist",
+     "label": "Art history",
+     "articleTopics": [
+      "visual-arts",
+      "architecture"
+     ]
+    },
+    {
+     "id": "arts",
+     "label": "Arts",
+     "articleTopics": [
+      "performing-arts",
+      "music"
+     ]
+    },
+    {
+     "id": "climate",
+     "label": "Climate",
+     "articleTopics": [
+      "earth-and-environment"
+     ]
+    }
+   ],
+   "pickKey": "",
+   "tfa": {
+    "title": "Hurricane Frances",
+    "description": "Category 4 Atlantic hurricane in 2004",
+    "extract": "Hurricane Frances was the second of four Atlantic hurricanes to affect the U.S. state of Florida during the 2004 season. A deadly and destructive tropical cyclone, Frances also struck the Bahamas and other portions of the Southeastern United States. A Cape Verde hurricane, it formed on August 25 from a tropical wave in the tropical Atlantic Ocean. Within 18 hours of developing, the depression strengthened into Tropical Storm Frances, the sixth named storm of the season. By late the next day, Frances attained hurricane status, and it strengthened further to a major hurricane by August 27. On the following day, Frances became a Category 4 hurricane on the Saffir–Simpson scale, attaining maximum sustained winds of 145 mph (230 km/h). At the time, the hurricane was passing about 135 mi (215 km) north of Saint Thomas, U.S. Virgin Islands.",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Frances",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Frances_2004-08-31_1755Z.jpg/960px-Frances_2004-08-31_1755Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   "picks": [
+    {
+     "topicId": "math",
+     "topicLabel": "Mathematics",
+     "title": "Erdős–Anning theorem",
+     "description": "On sets of points with integer distances",
+     "extract": "The Erdős–Anning theorem states that, whenever an infinite number of points in the plane all have integer distances, the points lie on a straight line. The same result holds in higher dimensional Euclidean spaces. \nThe theorem cannot be strengthened to give a finite bound on the number of points: there exist arbitrarily large finite sets of points that are not on a line and have integer distances.",
+     "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Anning_theorem",
+     "thumbnail": null
+    },
+    {
+     "topicId": "sci",
+     "topicLabel": "Sciences",
+     "title": "Nelson (cat)",
+     "description": "Chief Mouser to the Cabinet Office in the 1940s",
+     "extract": "Nelson was a cat who served as the chief mouser to the Cabinet Office during the wartime coalition government as a pet of Winston Churchill. In the summer of 1940, after Churchill became the prime minister, Nelson moved from Admiralty House to 10 Downing Street, where he had a rivalry with his predecessor: Neville Chamberlain's cat, the Munich Mouser.",
+     "url": "https://en.wikipedia.org/wiki/Nelson_(cat)",
+     "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b1/Cartoon_of_Nelson_%28cat%29%2C_from_Edwin_Cox%27s_%22Private_Lives%22.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+     "topicId": "arthist",
+     "topicLabel": "Art history",
+     "title": "Meat dress of Lady Gaga",
+     "description": "Dress made of raw beef worn by Lady Gaga",
+     "extract": "On September 12, 2010, American singer Lady Gaga wore a dress to the 2010 MTV Video Music Awards made entirely out of raw beef. Designed by Franc Fernandez and styled by Nicola Formichetti, the dress was condemned by animal rights groups, while named by Time as the top fashion statement of 2010.",
+     "url": "https://en.wikipedia.org/wiki/Meat_dress_of_Lady_Gaga",
+     "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9f/Lady_Gaga_meat_dress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    }
+   ],
+   "id": "wikipedia",
+   "label": "Wikipedia"
+  },
+  "nlab": {
+   "items": [
+    {
+     "title": "Chern-Simons invariant",
+     "description": "The value of the action functional of Chern-Simons theory (see there for more) is sometimes referred to as the Chern-Simons invariant.",
+     "extract": "The value of the action functional of Chern-Simons theory (see there for more) is sometimes referred to as the Chern-Simons invariant. A related term is secondary characteristic class.",
+     "url": "https://ncatlab.org/nlab/show/Chern-Simons+invariant"
+    },
+    {
+     "title": "categorical Galois theory",
+     "description": "The flavor of Galois theory called categorical Galois theory is a variant of Grothendieck's Galois theory as generalised by George Janelidze.",
+     "extract": "The flavor of Galois theory called categorical Galois theory is a variant of Grothendieck's Galois theory as generalised by George Janelidze.",
+     "url": "https://ncatlab.org/nlab/show/categorical+Galois+theory"
+    },
+    {
+     "title": "affinoid domain",
+     "description": "In the context of non-archimedean analytic geometry, affinoid domains are basic model spaces: a Berkovich analytic space is, in particular, a topological space equipped with an atlas by (analytic spectra underlying) affinoid domains.",
+     "extract": "In the context of non-archimedean analytic geometry, affinoid domains are basic model spaces: a Berkovich analytic space is, in particular, a topological space equipped with an atlas by (analytic spectra underlying) affinoid domains.",
+     "url": "https://ncatlab.org/nlab/show/affinoid+domain"
+    },
+    {
+     "title": "exclusive disjunction",
+     "description": "In propositional logic, the exclusive disjunction (also called exclusive or or simply xor) of a family of statements (truth values, propositions, predicates, velc) is a statement that is true if and only if exactly one of the statements in the family is true.",
+     "extract": "In propositional logic, the exclusive disjunction (also called exclusive or or simply xor) of a family of statements (truth values, propositions, predicates, velc) is a statement that is true if and only if exactly one of the statements in the family is true. The corresponding operation on subsets (of a fixed set) or material sets is called exclusive union, and the binary operation agrees with symmetric difference (which is generalised to higher arities in a different way). If we think of quantifiers as infinitary operators, then exclusive disjunction becomes uniqueness quantification.",
+     "url": "https://ncatlab.org/nlab/show/exclusive+disjunction"
+    },
+    {
+     "title": "holomorphic block",
+     "description": "What are called holomorphic blocks for super Yang-Mills theory are roughly the analogue of conformal blocks for 2d conformal field theory (see Beem-Dimofte-Pasquetti 12, section 2.2).",
+     "extract": "What are called holomorphic blocks for super Yang-Mills theory are roughly the analogue of conformal blocks for 2d conformal field theory (see Beem-Dimofte-Pasquetti 12, section 2.2).",
+     "url": "https://ncatlab.org/nlab/show/holomorphic+block"
+    },
+    {
+     "title": "representation theory",
+     "description": "Representation theory is concerned with the study of algebraic structures via their representations.",
+     "extract": "Representation theory is concerned with the study of algebraic structures via their representations. This concerns notably groups, directly or in their incarnation as group algebras, Hopf algebras or Lie algebras, and usually concerns linear representations, hence modules of these structures. But more generally representation theory also studies representations/modules/actions of generalizations of such structures, such as coalgebras via their comodules etc. See also at geometric representation theory.",
+     "url": "https://ncatlab.org/nlab/show/representation+theory"
+    },
+    {
+     "title": "level structure on an elliptic curve",
+     "description": "Over the complex numbers an elliptic curve (hence a complex torus) may be, and often is, presented as a quotient of the complex plane by a framed lattice, determined by a point $\\tau$ in the upper half plane $\\mathfrak{h}$.",
+     "extract": "Over the complex numbers an elliptic curve (hence a complex torus) may be, and often is, presented as a quotient of the complex plane by a framed lattice, determined by a point $\\tau$ in the upper half plane $\\mathfrak{h}$. But indeed this data determines a framed elliptic curve, namely the underlying curve $\\Sigma$ together with the “edges along which it is glued” by this construction. These are equivalently a choice of ordered basis of the first ordinary homology of $\\Sigma$ with integer coefficients (and vanishing intersection number). The modular special linear group $SL_2(\\mathbb{Z})$ naturally acts on this data (by Möbius transformations on $\\tau$) and the quotient projection exhibits an infinite covering (atlas) of the moduli stack of elliptic curves over the complex numbers",
+     "url": "https://ncatlab.org/nlab/show/level+structure+on+an+elliptic+curve"
+    },
+    {
+     "title": "isolated point",
+     "description": "A point $P$ of a topological space $X$ is isolated if it is a neighbourhood of itself, in other words if the singleton subset $\\{P\\}$ is open.",
+     "extract": "A point $P$ of a topological space $X$ is isolated if it is a neighbourhood of itself, in other words if the singleton subset $\\{P\\}$ is open. More generally, a point $P$ of a subset $A$ of a space $X$ is isolated in $A$ if it is isolated when viewed as a point in the subspace $A$ with the subspace topology. More explicitly, for some neighbourhood $U$ of $P$ (in $X$), $U \\cap A = \\{P\\}$. The antithetical concept is that of an accumulation point.",
+     "url": "https://ncatlab.org/nlab/show/isolated+point"
+    },
+    {
+     "title": "hypercomputation",
+     "description": "A concept of computation assuming computable operations more powerful than in traditional computability (more powerful than partial recursive functions and computable functions in computable analysis).",
+     "extract": "A concept of computation assuming computable operations more powerful than in traditional computability (more powerful than partial recursive functions and computable functions in computable analysis). For instance a Turing machine that could not just run forever, but actually process an infinite number of steps “in finite time” would be a hypercomputer. Bauer provides a realizability topos for infinite time computation; see also Hamkins. It has been argued that there are spacetimes – see at Malament–Hogarth spacetime – which are such that they allow trajectories on which a computer could travel indefinitely together with spacetime points at which an observer could observe the whole infinite history of the computer in finite time. If this indeed were physically realizable it would to some extent contradict the physical Church-Turing thesis, which asserts that no physical process can realize a computer more powerful than a Turing machine.",
+     "url": "https://ncatlab.org/nlab/show/hypercomputation"
+    },
+    {
+     "title": "skyrmion",
+     "description": "Skyrme had studied with attention Kelvin's ideas on vortex atoms.",
+     "extract": "Skyrme had studied with attention Kelvin's ideas on vortex atoms. A Skyrmion is a soliton in certain (flavour) gauge field theories. The concept exists quite generally (see Rho-Zahed 16), but its original use (Skyrme 62), and still the most important one, realizes baryons and atomic nuclei as solitons in the light meson-fields of chiral perturbation theory, thus serving as a putative theory of non-perturbative quantum chromodynamics, the formulation of the latter being by and large an open problem (due to confinement, see mass gap problem).",
+     "url": "https://ncatlab.org/nlab/show/skyrmion"
+    },
+    {
+     "title": "blob homology",
+     "description": "The blob complex may be thought of as a generalization of the Hochschild complex to higher categories and higher dimensional manifolds.",
+     "extract": "The blob complex may be thought of as a generalization of the Hochschild complex to higher categories and higher dimensional manifolds. One thinks of the Hochschild complex as associated to a 1-category and a 1-manifold (the circle). It’s a fairly small complex, analogous to cellular homology. The blob complex for the same input data (1-category and circle) yields a quasi-isomorphic but much much larger chain complex, analogous to singular homology. Its advantage over the Hochschild complex is that it is “local”. In higher dimensions this locality means that it is easy to (well-) define the blob complex of an n-category + n-manifold without choosing any sort of decomposition of the n-manifold.",
+     "url": "https://ncatlab.org/nlab/show/blob+homology"
+    },
+    {
+     "title": "Bloch group",
+     "description": "The Bloch group $\\mathcal{B}(\\mathbb{C})$ is the quotient of the degree-3 group homology $H_3^{grp}(\\flat PSL(2,\\mathbb{C}), \\mathbb{Z})$ of the complex projective linear group $PSL(2,\\mathbb{C})$ (with discrete topology) by its torsion subgroup, which is $\\mathbb{Q}/\\mathbb{Z}$.",
+     "extract": "The Bloch group $\\mathcal{B}(\\mathbb{C})$ is the quotient of the degree-3 group homology $H_3^{grp}(\\flat PSL(2,\\mathbb{C}), \\mathbb{Z})$ of the complex projective linear group $PSL(2,\\mathbb{C})$ (with discrete topology) by its torsion subgroup, which is $\\mathbb{Q}/\\mathbb{Z}$. Accordingly $H_3^{grp}(\\flat PSL(2,\\mathbb{C}), \\mathbb{Z})$ itself is also called the extended Bloch group (Neumann 04).",
+     "url": "https://ncatlab.org/nlab/show/Bloch+group"
+    }
+   ],
+   "perPage": 3,
+   "pool": 20235,
+   "id": "nlab",
+   "label": "nLab",
+   "pickKey": "",
+   "date": "2026-12-12",
+   "generated": "2026-12-12T09:35:22.310Z",
+   "math": true
+  },
+  "sep": {
+   "items": [
+    {
+     "title": "Panentheism",
+     "description": "First published Dec 4, 2008; revised Apr 24, 2023",
+     "extract": "“Panentheism” is a constructed word composed of the English equivalents of the Greek terms “pan”, meaning all, “en”, meaning in, and “theism”, derived from the Greek ‘theos’ meaning God. Panentheism considers God and the world to be inter-related with the world being in God and God being in the world. While panentheism offers an increasingly popular alternative to classical theism, both panentheism and classical theistic systems affirm divine transcendence and immanence. But, classical theistic systems by prioritizing the difference between God and the world reject any influence by the world upon God while panentheism affirms the world’s influence upon God. On the other hand, while pantheism emphasizes God’s identity with the world, panentheism maintains the identity and significance of the non-divine. Anticipations of panentheistic understandings of God have occurred in both philosophical and theological writings throughout history (Hartshorne and Reese 1953; J. Cooper, 2006). However, a rich diversity of panentheistic understandings has developed in the past two centuries primarily in Christian traditions responding to scientific thought (Clayton and Peacocke 2004). Although panentheism affirms God’s presence in the world without losing the distinct identity of either God or the world, specific forms of panentheism, drawing from different sources, explain the nature of the relationship of God to the world in a variety of ways and come to different conclusions about the nature of the significance of the world for the identity of God. Panentheists have responded to two primary criticisms: (1) the panentheistic God is a limited God, and (2) panentheism cannot be distinguished from other forms of theism such as classical theism or pantheism.",
+     "url": "https://plato.stanford.edu/entries/panentheism/"
+    },
+    {
+     "title": "Process Theism",
+     "description": "First published Jul 29, 2004; revised Aug 28, 2026",
+     "extract": "Process theism typically refers to a family of theological ideas originating in, inspired by, or in agreement with the metaphysical orientation of the English philosopher-mathematician Alfred North Whitehead (1861–1947) and the American philosopher-ornithologist Charles Hartshorne (1897–2000). For both Whitehead and Hartshorne, it is an essential attribute of God to be fully involved in and affected by temporal processes. This idea contrasts neatly with traditional forms of theism that hold God to be or at least conceived as being, in all respects non-temporal (eternal), unchanging (immutable,) and unaffected by the world (impassible). Process theism does not deny that God is in some respects eternal, immutable, and impassible, but it contradicts the classical view by insisting that God is in some respects temporal, mutable, and passible. The views of Whitehead and Hartshorne should also be distinguished from those that affirm that the divine being, by an act of self-limitation, opens itself to influence from the world. Some neo-Thomists hold this view and a group of Evangelical Christian philosophers, calling themselves “open theists,” promote similar ideas. These forms of theism were influenced by process theism, but they deny its claim that God is essentially in a give-and-take relationship with the world. Moreover, process theism is a genuinely philosophical theology in the sense that it is not grounded in claims of special insight or revealed truth but in philosophical reflection. Specifically, process theism is a product of theorizing that takes the categories of becoming, change, and time as foundational for metaphysics. The debt that process theism owes to the western theistic tradition is undeniable, but it extends well beyond that milieu, being especially open to other traditions, as well as incorporating the staggering dimensions of the universe revealed by modern science, including the possibilities of extraterrestrial perspectives (Davis 2023). As Andrew Davis observes, “if there is even one living perspective elsewhere in the cosmos … then we are extraterrestrials doing extraterrestrial metaphysics” (Davis 2025, 441). The metaphysical underpinning of process theism is often called process philosophy, a label suggested by the title of Whitehead’s magnum opus, Process and Reality. In order to bring out this philosophy’s emphasis on relatedness, many scholars follow Bernard Loomer in calling it process-relational philosophy. Whitehead’s preferred expression for his metaphysical viewpoint is “the philosophy of organism.” This article concerns primarily the concept of God in process theism, although we shall conclude with a brief discussion of arguments for the existence of God in process thought.",
+     "url": "https://plato.stanford.edu/entries/process-theism/"
+    },
+    {
+     "title": "Philosophy of Film",
+     "description": "First published Aug 18, 2004; revised Jul 30, 2015",
+     "extract": "The philosophy of film is now a firmly established subfield of contemporary philosophy of art. Although philosophers were among the first academics to publish studies of the new artform in the early decades of the twentieth century, the field did not experience significant growth until the 1980s when a renaissance occurred. There are many reasons for the field’s recent growth. Suffice it to say here that changes in both academic philosophy and the cultural role of the movies in general made it imperative for philosophers to take film seriously as an artform on a par with the more traditional ones like theater, dance, and painting. As a result of this surge in interest in film as a subject for philosophical reflection, the philosophy of film has become an important area of research in aesthetics.",
+     "url": "https://plato.stanford.edu/entries/film/"
+    },
+    {
+     "title": "Folk Psychology as Mental Simulation",
+     "description": "First published Dec 8, 1997; revised Nov 27, 2026",
+     "extract": "Folk psychology is the capacity to understand and interact with other agents. Until recently, it was commonly held in both philosophy and cognitive science that folk psychology is mainly underwritten by mindreading—i.e., the ability to represent what an agent thinks, feels, and wants, and to interpret and anticipate their behavior in light of those mental state attributions (Stich and Ravenscroft 1994).[1] For example, when we see that a student is walking up and down the department hallway, we infer that they are trying to find a certain room and do not know where that room is. On this basis, we stop them to offer assistance in locating the room.",
+     "url": "https://plato.stanford.edu/entries/folkpsych-simulation/"
+    },
+    {
+     "title": "Scottish Philosophy in the 18th Century",
+     "description": "First published Jun 27, 2001; revised Jul 14, 2026",
+     "extract": "Philosophy was at the core of the eighteenth century movement known as the Scottish Enlightenment. The movement included major figures, such as Francis Hutcheson, David Hume, Adam Smith, Thomas Reid and Adam Ferguson, and also many others who produced notable works, such as Gershom Carmichael, Archibald Campbell, George Turnbull, George Campbell, James Beattie, Alexander Gerard, Henry Home (Lord Kames) and Dugald Stewart. I discuss some of the leading ideas of these thinkers, though paying less attention than I otherwise would to Hume, Smith, and Reid, who have separate Encyclopedia entries. Amongst the topics covered in this entry are aesthetics, Moral philosophy (particularly Hutcheson’s and Smith’s), Turnbull’s providential naturalism, Kames’s doctrines on divine goodness and human freedom, Campbell’s criticism of the Humean account of miracles, the philosophy of rhetoric, Ferguson’s criticism of the idea of a state of nature, and the concept of conjectural history, a concept especially associated with Dugald Stewart.",
+     "url": "https://plato.stanford.edu/entries/scottish-18th/"
+    },
+    {
+     "title": "The Epistemology of Modality",
+     "description": "First published Dec 5, 2007; revised Jul 7, 2023",
+     "extract": "Actual facts are facts about how things are. For example, Mary actually wore her white dress to the party. Modal facts, by contrast, are facts about how things could, must, or could not have been. For example, Mary could have worn her red dress; but she couldn’t have worn a dress that is red and green all over at the same time. Modal reasoning is central to human cognition, since it is pervasive both in philosophy and in every-day contexts. It involves investigating and evaluating claims about what is possible, impossible, essential, necessary, and contingent. Some things could have been different than they actually are, other things could not have been. And some things could have more easily been true than other things. Here are some examples of different kinds of modal claims:",
+     "url": "https://plato.stanford.edu/entries/modality-epistemology/"
+    },
+    {
+     "title": "Emotions in the Christian Tradition",
+     "description": "First published Feb 1, 2006; revised Nov 6, 2026",
+     "extract": "This article discusses several interrelated questions that philosophers, theologians, and psychologists address about religious emotions. Do they have some essence? Is there one emotion-type that warrants the title “religious,” or are there many religious emotion-types? How do religious emotions differ from “ordinary” emotions? Is ‘emotion’ the right word for the experiences under consideration? Are religious emotions “cognitive” or “non-cognitive,” “rational” or “non-rational”? What good are they? What epistemic import, if any, have they? This article will focus on emotions in or purportedly in the Judeo-Christian tradition.",
+     "url": "https://plato.stanford.edu/entries/emotion-Christian-tradition/"
+    },
+    {
+     "title": "Mysticism in Arabic and Islamic Philosophy",
+     "description": "First published Mar 7, 2009; revised Jan 19, 2021",
+     "extract": "Mysticism in the Islamic context has traditionally been intertwined with the notion of Ḥikmah, which is at once both wisdom and philosophy (Nasr 1996). The source of mysticism and the mystical elements in Islam are to be traced to the Qur’an and the Islamic doctrine itself. Some of the Qur’anic verses have been viewed by the mystics and philosopher-mystics of Islam as allegorical and esoteric hints for those who can see them. “God is the Outward and the Inward” (Qu’ran 57:3), “he for whom wisdom is given, he truly has received abundant good” (Qu’ran 2:269), and the famous light verses",
+     "url": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/"
+    },
+    {
+     "title": "Korean Philosophy",
+     "description": "First published Jan 14, 2022",
+     "extract": "Korean philosophy presents basic and sweeping insights about the nature of human beings and their ways of communal life in society as well as the constitution of reality. Over the past two thousand years or so it has been gradually developing on the Korean peninsula and its adjacent areas sandwiched by the Chinese landmass mainly to the north and the Japanese archipelago mainly to the south. For Korean philosophers, philosophy and its actual practice in communal life typically go hand in hand. In his “Theses on Feuerbach” (1845), Karl Marx famously complained that philosophers have only interpreted the world without altering it. Marx’s criticism, however, would be pointless if directed against Korean philosophy. For the latter has always been preoccupied with altering reality with its practice in the concrete daily context beyond “theories” (from the Greek verb, “theorein”). Korean Buddhism, Confucianism and other philosophies are, by their very nature, at bottom, practically oriented, regardless of any shortcomings they are occasionally perceived to have. Thus, Korean philosophy steadily emphasized self-cultivation, character building, and leadership in a community for the sake of promoting public good. In the familiar division of philosophy influenced by Western approaches, we commonly conceive it as being composed of three parts: metaphysics, ethics and epistemology. For Korean philosophy, this would be insufficient. For it does not do justice to the most essential part of it—the art of self-cultivation (or as we can put it, “sage learning”) is the most important part of philosophy proper. Just like metaphysics, epistemology, and ethics, the art of self-cultivation surely has theoretical components but the most essential component of it is its practical part. One who studies it must not only possess a theoretical understanding of it but also internalize it and actively practice it in his or her concrete relations with others. The practical orientation as a general trend in Korean philosophy stems from the close relation of philosophy with religion in their joint effort to set human beings free from their existential predicaments and shortcomings (Cawley 2019). While religion pursued the liberation through the experience of the unity with the ultimate reality, philosophy tried to help achieve this goal by making sense of the unity, in other words, by giving a conceptual justification of the relation between the ultimate reality and its conditioned manifestations. From the oldest form of Buddhism in Korea in the dawn of the philosophical tradition to the Korean native philosophy of Tonghak (Eastern Learning, see below) as well as the North Korean state philosophy of chuch’e (self-reliance, see below), we witness this general character. All the major philosophical movements in Korea thus developed within, or its close association with, the religious or quasi-religious practices either as the foundations or ramifications.",
+     "url": "https://plato.stanford.edu/entries/korean-philosophy/"
+    }
+   ],
+   "perPage": 3,
+   "pool": 1876,
+   "id": "sep",
+   "label": "SEP",
+   "pickKey": "",
+   "date": "2026-12-12",
+   "generated": "2026-12-12T09:35:24.078Z"
+  },
+  "attic": {
+   "items": [
+    {
+     "title": "Supercompact cardinal",
+     "description": "Supercompact cardinals are best motivated as a generalization of measurable cardinals, particularly the characterization of measurable cardinals in terms of elementary embeddings and strong closure properties.",
+     "extract": "Supercompact cardinals are best motivated as a generalization of measurable cardinals, particularly the characterization of measurable cardinals in terms of elementary embeddings and strong closure properties. The notion of supercompactness and its consequences was initially developed by Solovay and Reinhardt and further elaborated on by Magidor and Gitik, among many others. Assuming the existence of a supercompact is a very strong assumption and the large cardinal strength of supercompact cardinals is seen in a wide (and bewildering) array of set-theoretic contexts, especially the development of strong forcing axioms and establishing regularity properties of sets of reals. The inner model program has yet to reach the level of a supercompact cardinal and this is considered a prominent open problem in the program itself. Curiously, by results of Woodin, should the inner program reach the level of a supercompact, there is a sense in which it will have reached all greater large cardinals, a startling contrast to previous advances in the program.",
+     "url": "https://neugierde.github.io/cantors-attic/Supercompact"
+    },
+    {
+     "title": "Tall cardinal",
+     "description": "A cardinal $\\kappa$ is **$\\theta$-tall** iff there is an elementary embedding $j:V\\to M$ into a transitive class $M$ with critical point $\\kappa$ such that $j(\\kappa)>\\theta$ and $M^\\kappa\\subset M$.",
+     "extract": "A cardinal $\\kappa$ is **$\\theta$-tall** iff there is an elementary embedding $j:V\\to M$ into a transitive class $M$ with critical point $\\kappa$ such that $j(\\kappa)>\\theta$ and $M^\\kappa\\subset M$. $\\kappa$ is tall iff it is $\\theta$-tall for every $\\theta$; i.e. $j(\\kappa)$ can be made arbitrarily large. Every strong cardinal is tall and every strongly compact cardinal is tall, but measurable cardinals are not necessarily tall. It is relatively consistent, however, that the least measurable cardinal is tall. Nevertheless, the existence of a tall cardinal is equiconsistent with the existence of a strong cardinal. Any tall cardinal $\\kappa$ can be made indestructible by a variety of forcing notions, including forcing that pumps up the value of $2^\\kappa$ as high as desired. See {% cite Hamkins2009 %}",
+     "url": "https://neugierde.github.io/cantors-attic/Tall"
+    },
+    {
+     "title": "Inaccessible cardinal",
+     "description": "Inaccessible cardinals are the traditional entry-point to the large cardinal hierarchy, although weaker notions such as the worldly cardinals can still be viewed as large cardinals.",
+     "extract": "Inaccessible cardinals are the traditional entry-point to the large cardinal hierarchy, although weaker notions such as the worldly cardinals can still be viewed as large cardinals.",
+     "url": "https://neugierde.github.io/cantors-attic/Inaccessible"
+    },
+    {
+     "title": "Erdős cardinals",
+     "description": "The $\\alpha$-Erdős cardinals were introduced by Erdős and Hajnal in {% cite Erdoes1958 %} and arose out of their study of partition relations.",
+     "extract": "The $\\alpha$-Erdős cardinals were introduced by Erdős and Hajnal in {% cite Erdoes1958 %} and arose out of their study of partition relations. A cardinal $\\kappa$ is $\\alpha$-Erdős for an infinite limit ordinal $\\alpha$ if it is the least cardinal $\\kappa$ such that $\\kappa\\rightarrow (\\alpha)^{\\lt\\omega}\\_2$ (if any such cardinal exists).",
+     "url": "https://neugierde.github.io/cantors-attic/Erdos"
+    },
+    {
+     "title": "Stable",
+     "description": "Stability was developed as a large countable ordinal property in order to try to generalize the different strengthened variants of admissibility.",
+     "extract": "Stability was developed as a large countable ordinal property in order to try to generalize the different strengthened variants of admissibility. More specifically, they capture the various assertions that $L\\_\\alpha\\models\\text{KP}+A$ for different axioms $A$ by saying that $L\\_\\alpha\\models\\text{KP}+A$ for many axioms $A$. One could also argue that stability is a weakening of [$\\Sigma\\_1$-correctness](Reflecting \"Reflecting\") (which is trivial) to a nontrivial form.",
+     "url": "https://neugierde.github.io/cantors-attic/Stable"
+    },
+    {
+     "title": "Transitive",
+     "description": "A set is transitive if and only if all of its elements are subsets.",
+     "extract": "A set is transitive if and only if all of its elements are subsets.",
+     "url": "https://neugierde.github.io/cantors-attic/Transitive"
+    },
+    {
+     "title": "Hardy hierarchy",
+     "description": "The Hardy hierarchy, named after G.",
+     "extract": "The Hardy hierarchy, named after G. H. Hardy, is a family of functions \\((H\\_\\alpha:\\mathbb N\\rightarrow\\mathbb N)\\_{\\alpha<\\mu}\\) where \\(\\mu\\) is a large countable ordinal such that a fundamental sequence is assigned for each limit ordinal less than \\(\\mu\\). The Hardy hierarchy is defined as follows:",
+     "url": "https://neugierde.github.io/cantors-attic/Hardy_hierarchy"
+    },
+    {
+     "title": "The Feferman-Schütte ordinal, $\\Gamma_0$",
+     "description": "The Feferman-Schütte ordinal, denoted $\\Gamma\\_0$ (\"gamma naught\"), is the first ordinal fixed point of the Veblen function.",
+     "extract": "The Feferman-Schütte ordinal, denoted $\\Gamma\\_0$ (\"gamma naught\"), is the first ordinal fixed point of the Veblen function. It figures prominently in the ordinal-analysis of the proof-theoretic strength of several mathematical theories.",
+     "url": "https://neugierde.github.io/cantors-attic/Feferman-Schütte"
+    },
+    {
+     "title": "Buchholz's ψ functions",
+     "description": "Buchholz's functions are a hierarchy of single-argument ordinal functions \\( (\\psi \\_{\\nu }:On\\rightarrow On)\\_{\\nu\\le\\omega}\\) introduced by German mathematician Wilfried Buchholz in 1981.",
+     "extract": "Buchholz's functions are a hierarchy of single-argument ordinal functions \\( (\\psi \\_{\\nu }:On\\rightarrow On)\\_{\\nu\\le\\omega}\\) introduced by German mathematician Wilfried Buchholz in 1981.",
+     "url": "https://neugierde.github.io/cantors-attic/Buchholz's_ψ_functions"
+    }
+   ],
+   "perPage": 3,
+   "pool": 125,
+   "id": "attic",
+   "label": "Cantor's Attic",
+   "pickKey": "",
+   "date": "2026-12-12",
+   "generated": "2026-12-12T09:35:25.103Z",
+   "math": true
+  },
+  "oeis": {
+   "items": [
+    {
+     "title": "Partial sums of A050406.",
+     "description": "A052254 · Barry E. Williams · easy",
+     "extract": "1, 17, 108, 444, 1410, 3762, 8844, 18876, 37323, 69355, 122408, 206856, 336804, 531012, 813960, 1217064, 1780053, 2552517, 3595636, 4984100, 6808230, 9176310, 12217140, 16082820, 20951775",
+     "mono": true,
+     "url": "https://oeis.org/A052254"
+    },
+    {
+     "title": "Number of 5 X n integer matrices (m_{i,j}) such that m_{1,1}=0, m_{5,n}=2, and all rows, columns, and falling diagonals are (weakly) monotonic without jumps of 2.",
+     "description": "A323969 · Alois P. Heinz · easy",
+     "extract": "1, 6, 41, 266, 1247, 4657, 14795, 41586, 106067, 249814, 550334, 1145148, 2268140, 4302757, 7857830, 13873160, 23763590, 39612078, 64424311, 102459670, 159655885, 244167521, 367041525, 543056454, 791755709, 1138709134, 1617041716, 2269272856, 3149514786",
+     "mono": true,
+     "url": "https://oeis.org/A323969"
+    },
+    {
+     "title": "Number of tilings of a 4 X n rectangle using 2 X 2 tiles, right trominoes and dominoes.",
+     "description": "A354012 · Gerhard Kirchner · easy",
+     "extract": "1, 1, 17, 81, 702, 4623, 35044, 248045, 1819731, 13110984, 95362462, 690253391, 5008926698, 36300216768, 263252448712, 1908449014617, 13837881924141, 100326715619679, 727420462629671, 5274035027493046, 38238994112367061, 277246970248002472, 2010151423463689959",
+     "mono": true,
+     "url": "https://oeis.org/A354012"
+    },
+    {
+     "title": "Quasi-Riordan triangle ((2-z)/(1-z), -z^2/(1-z)). Row reversed monic Chebyshev T-polynomials without vanishing columns.",
+     "description": "A244422 · Wolfdieter Lang · easy · tabl",
+     "extract": "2, 1, 0, 1, -2, 0, 1, -3, 0, 0, 1, -4, 2, 0, 0, 1, -5, 5, 0, 0, 0, 1, -6, 9, -2, 0, 0, 0, 1, -7, 14, -7, 0, 0, 0, 0, 1, -8, 20, -16, 2, 0, 0, 0, 0, 1, -9, 27, -30, 9, 0, 0, 0, 0, 0, 1, -10, 35, -50, 25, -2, 0, 0, 0, 0, 0, 1, -11, 44, -77, 55, -11, 0, 0, 0, 0, 0, 0, 1, -12, 54, -112, 105, -36, 2, 0, 0, 0, 0, 0, 0",
+     "mono": true,
+     "url": "https://oeis.org/A244422"
+    },
+    {
+     "title": "a(n) = A196563(n)*A196564(n).",
+     "description": "A374097 · Paolo Xausa · easy",
+     "extract": "0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2",
+     "mono": true,
+     "url": "https://oeis.org/A374097"
+    },
+    {
+     "title": "Decimal expansion of log_11 (18).",
+     "description": "A154954 · N. J. A. Sloane",
+     "extract": "1, 2, 0, 5, 3, 7, 8, 6, 4, 6, 3, 0, 0, 5, 4, 0, 3, 0, 4, 2, 3, 0, 6, 4, 7, 4, 7, 5, 4, 8, 5, 7, 6, 8, 8, 0, 4, 0, 4, 0, 5, 3, 3, 3, 8, 7, 2, 3, 5, 3, 3, 0, 6, 6, 0, 9, 5, 0, 9, 8, 0, 5, 1, 2, 2, 5, 3, 1, 2, 9, 1, 8, 8, 8, 0, 5, 9, 3, 8, 3, 0, 0, 8, 2, 1, 8, 8, 9, 1, 8, 8, 5, 0, 8, 3, 6, 8, 8, 4",
+     "mono": true,
+     "url": "https://oeis.org/A154954"
+    },
+    {
+     "title": "The coefficient of t^n in the power series solution of u in the equation -t+(1-t+t^2+t^3)*u-(t+t^4)*u^2+(t^3+t^5)*u^3-t^4*u^4=0.",
+     "description": "A190591 · This sequence was derived by Dr. Aaron Meyerowitz and submitted by Shanzhen Gao",
+     "extract": "0, 1, 1, 1, 1, 2, 4, 7, 12, 23, 47, 96, 195, 402, 843, 1781, 3772, 8020, 17143, 36810, 79304, 171368, 371450, 807516, 1760145, 3845770, 8421528, 18480552, 40634154, 89507024, 197496651, 436469232, 966043263, 2141158866, 4751978668",
+     "mono": true,
+     "url": "https://oeis.org/A190591"
+    },
+    {
+     "title": "Number of (n+1)X(3+1) 0..2 arrays with no element equal to a strict majority of its horizontal, diagonal and antidiagonal neighbors, with values 0..2 introduced in row major order.",
+     "description": "A231415 · R. H. Hardin",
+     "extract": "514, 20896, 844061, 34099824, 1378646988, 55743171795, 2253925687328, 91135639532050, 3684995866308397, 148999828418108116, 6024687611678499118, 243603373370750396584, 9849905481191885220441, 398272965802692213756388",
+     "mono": true,
+     "url": "https://oeis.org/A231415"
+    }
+   ],
+   "perPage": 3,
+   "id": "oeis",
+   "label": "OEIS",
+   "pickKey": "",
+   "date": "2026-12-12",
+   "generated": "2026-12-12T09:35:26.168Z"
+  },
+  "mathoverflow": {
+   "items": [
+    {
+     "title": "Belief in some fragment of ZFC but not its entirety",
+     "description": "▲ 25 · 3 answers ✓ · reference-request, mathematical-philosophy",
+     "extract": "I hope this question is within the scope of MO. I have a twin brother. He and I have have read the same (finitely many!) mathematical proofs in our lifetime. For the sake of simplicity, let's assume that they were all valid proofs from ZFC. He and I both have recognized the validity of the proofs and believed in the axioms used in them. So my belief in the consequences of those proofs is shared by him. But he and I are different in one crucial point: whereas I believe that every axiom of ZFC is true, my brother does not. Every time he sees an instance of Separation, an axiom schema, he ponders about it a bit, and decides if he accepts that instance as true. (Let's forget about Replacement for now as it's mostly irrelevant for \"ordinary\" mathematics, but the story remains largely the same there.) So far he has accepted every such instance, and he will likely accept every instance of Separation that has appeared in proofs written so far. But he reserves the possibility that one day he might reject one instance. Note that while he has an idiosyncratic view on the foundation of mathematics, he in practice accepts exactly the same arguments as I (or average mathematicians) do. One possible difference between him and us is that knowledge of a mere existence of a ZFC proof of a proposition does not convince him of it; before doing so, he needs to go through the proof and examine each instance of the axiom schemata. Question: has the kind of belief in ZFC that my brother has been described and studied in philosophy of mathematics? That is, on an agent who believes in only some instances, but not necessarily all, of the axiom schemata of ZFC? My agent in question may have a fixed set $S$ of instances of the schemata beforehand, or make a case-by-case judgment. In the former case, if $S$ is based on the Levy hierarchy, there is a lot that have been said about this, so I would like a reference on the latter case, or the former case with weirder $S$. Addendum. There are a lot of moving parts to the set-up above, some of them closer to my original idea and others further, and I believe many of them are equally interesting. But the following is what I had in mind. My brother is a Platonist, and when he ponders about whether or not he accepts a given ZFC proof, he ponders if the instances of Separation (and Replacement) appearing there are true. I wanted to be vague about how belief in an mathematical principle as a true proposition might arise (as I was aware of some of the literature about this).",
+     "url": "https://mathoverflow.net/questions/518347/belief-in-some-fragment-of-zfc-but-not-its-entirety",
+     "when": "2026-12-01"
+    },
+    {
+     "title": "Automorphisms of the embeddability order of linear orders",
+     "description": "▲ 12 · 0 answers · lo.logic, order-theory, automorphism-groups",
+     "extract": "Let $\\mathbb{LO}$ be the class of all linearly ordered sets. For $L,M\\in\\mathbb{LO}$, write $L\\leq M$ if $L$ is order-embeddable into $M$, and let $L\\sim M$ mean that $L\\leq M$ and $M\\leq L$. Let $\\mathbb{LO}_\\kappa\\subseteq \\mathbb{LO}$ be a class of linear ordered sets of size $\\kappa$. Consider the quotient partial order $P=\\mathbb{LO}/\\sim$ and $P_\\kappa=\\mathbb{LO}_\\kappa/\\sim$ ordered by embeddability. There are two obvious automorphisms of $P$ and $P_\\kappa$: the identity and the order-reversal map $[L]\\longmapsto [L^*]$, where $L^*$ is the reverse of $L$. Question. Are these the only automorphisms of $P$? For which infinite cardinals $\\kappa$ does the same hold for $P_\\kappa$? Here, automorphisms of $P$ are understood as class automorphisms, for instance in GBC. For any $x\\in P$, the principal down-set $\\{y\\in P : y\\leq x\\}$ is linearly ordered if and only if $x$ is represented by a well-order or a reverse well-order. Indeed, any linear order which is neither a well-order nor a reverse well-order contains copies of both $\\omega$ and $\\omega^*$, which are incomparable under embeddability. Consequently, every automorphism of $P$, after possibly composing it with order reversal, fixes the equivalence classes of all well-orders and reverse well-orders. The same applies to $P_\\omega$. $[\\mathbb{Q}]$ is the largest element of $P_\\omega$ and Laver's theorem implies that $P_\\omega$ is well-quasi-ordered. PFA might be useful in the case of $P_{\\omega_1}$, since Moore proved that PFA implies the existence of a five-element basis for the uncountable linear orders. Any partial answers or relevant references would be welcome!",
+     "url": "https://mathoverflow.net/questions/518417/automorphisms-of-the-embeddability-order-of-linear-orders",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "Dedekind finite to Bishop finite under countable choice",
+     "description": "▲ 8 · 1 answer ✓ · lo.logic, axiom-of-choice, constructive-mathematics",
+     "extract": "To be careful by Dedekind finite I mean the following, $$ \\operatorname{DedFin}(X) := \\forall (f : X \\rightarrow X), \\textbf{ injective } f \\implies \\textbf{ bijective } f. $$ By Bishop finite I mean for some natural number $n$, some equivalence to the standard finite set $[n] := \\{k \\in \\mathbb{N} \\mid k < n \\} $. I have variously read that under countable choice Dedekind finite is equivalent to Bishop finite. But I seem to only find this for the other version of Dedekind finite, that is $$ \\operatorname{OtherDedFin}(X) := \\forall (f : \\mathbb{N} \\rightarrow X), \\exists m , n; m \\neq n \\land f(m)=f(n). $$ Can one prove assuming in let's say IZF+countable choice that DedFin implies finite?",
+     "url": "https://mathoverflow.net/questions/518428/dedekind-finite-to-bishop-finite-under-countable-choice",
+     "when": "2026-12-05"
+    },
+    {
+     "title": "Borel decomposition of $\\mathbb{R}^n$ into isometric copies of $S^1$",
+     "description": "▲ 8 · 0 answers · lo.logic, mg.metric-geometry, descriptive-set-theory",
+     "extract": "There are some results on the problem of covering $\\mathbb{R}^m$ with disjoint copies of $S^n$. For a brief history of the problem and the existing literature on the problem, one can read Section 1.1 of this paper by Fatalini. It is known that there exits a decomposition of $\\mathbb{R}^3$ into isometric copies of $S^1$, for example, see this MathOverflow question. It is also known that there exists a Borel decomposition of $\\mathbb{R}^3$ into homeomorphic copies of $S^1$, for example, see Szulkin's paper. The problem of the existence of a Borel decomposition of $\\mathbb{R}^3$ into isometric copies of $S^1$ was raised by Joel David Hamkins on MathOverflow. While pondering on this problem, I have come to realize that the existing literature does not seem to answer the following weakening of Joel's question. Does there exist an integer $n \\geq 1$ such that there exists a Borel decomposition of $\\mathbb{R}^n$ into isometric copies of $S^1$? Here a decomposition being Borel may be interpreted as the equivalence relation of lying on the same unit circle being a Borel subset of $\\mathbb{R}^n \\times \\mathbb{R}^n$.",
+     "url": "https://mathoverflow.net/questions/518342/borel-decomposition-of-mathbbrn-into-isometric-copies-of-s1",
+     "when": "2026-12-01"
+    },
+    {
+     "title": "Do universal-set theories offer a substantial contribution to Feferman's programme for unlimited category theory?",
+     "description": "▲ 4 · 1 answer ✓ · ct.category-theory, lo.logic, foundations",
+     "extract": "One often hears of the category of all groups, the category of all sets, or even the category of all categories. Feferman's programme for unlimited category theory sought a foundational system in which such unrestricted categories could be constructed while retaining familiar mathematical operations. However, the usual set-theoretic approaches to category theory rely on distinctions between small and large sets, proper classes, or Grothendieck universes. Even in stratified set theories such as NF and NFU, strongly Cantorian sets are typically invoked to recover an ordinary elementary topos. There are also fundamental obstacles to Feferman's programme. McLarty [2] established the failure of Cartesian closedness of the categories of sets and small categories in NF under natural assumptions on function coding. More generally, Ernst [3] showed that Feferman's requirements for unlimited category theory, under their intended formulation, are jointly inconsistent. In recent personal attempts to accommodate large categories, I have investigated two systems, both of which admit relative-consistency arguments with respect to ZFC. The first approach extends NFU by a partial injective coding relation, together with axioms of local function representation and power representation. The resulting category contains every NFU set of sets as an object, including the set of all NFU sets itself, which is non-Cantorian. With Choice, this category satisfies the axioms of Lawvere's Elementary Theory of the Category of Sets (ETCS). Thus, ordinary categorical power objects, exponentials and natural numbers objects become available even for certain non-Cantorian large sets. Forster, Lewicki and Vidrine [4] obtain a modified notion of a topos adapted to stratified set theory, while recovering an ordinary elementary topos on the strongly Cantorian sets. The distinguishing feature of the present approach is that it obtains an ordinary elementary topos containing every NFU set of sets, regardless of its Cantorianity, including the set of all sets itself. The second approach extends Multi-Level Extension Set Theory (MLEST), in which countably many extensional membership relations coexist on a single domain, with comprehension proceeding from one membership language to the next. In this system, categories are represented by ordered tuples whose collections of objects, morphisms and structural graphs are given by second-membership extensions. The theory admits a category of all such categories, with all represented functors between them as its morphisms. Since this category is itself represented in exactly the same manner, it is an object of itself. The system also admits functor categories with represented natural transformations and their composition operations. A possible further development is to address the obstruction to Cartesian closedness by representing evaluation maps at higher membership levels without changing the underlying domain. My question is: Do these two approaches represent a substantial contribution towards realizing Feferman's programme for unlimited category theory, notwithstanding the limitations established by McLarty and Ernst? In particular, what is the mathematical or foundational significance of having: A category satisfying ETCS that contains every ambient set of sets, including the set of all sets itself, among its objects? A category of all categories represented in a specified manner, containing itself as an object and admitting represented functor categories? Do these achievements offer genuine advantages over traditional approaches based on small sets, proper classes and Grothendieck universes? Or can comparable results be obtained through suitable coding within conventional set-theoretic foundations, making recourse to universal-set theories dispensable? References [1] S. Feferman, Foundations of unlimited category theory: What remains to be done, Review of Symbolic Logic, 6 (2013), 6–15. [2] C. McLarty, Failure of Cartesian closedness in NF, Journal of Symbolic Logic, 57 (1992), 555–556. [3] M. Ernst, The prospects of unlimited category theory: Doing what remains to be done, Review of Symbolic Logic, 8 (2015), 306–327. [4] T. Forster, A. Lewicki and A. Vidrine, Category Theory with Stratified Set Theory, 2019. [5] A. Enayat, P. Gorbow and Z. McKenzie, Feferman's Forays into the Foundations of Category Theory, 2016. [6] M. A. Shulman, Set Theory for Category Theory, 2008. [7] C. McLarty, Axiomatizing a category of categories, Journal of Symbolic Logic, 56 (1991), 1243–1260.",
+     "url": "https://mathoverflow.net/questions/518419/do-universal-set-theories-offer-a-substantial-contribution-to-fefermans-program",
+     "when": "2026-12-04"
+    },
+    {
+     "title": "Theory of $Σ_n$ chains",
+     "description": "▲ 4 · 0 answers · lo.logic, proof-theory, ordinal-numbers",
+     "extract": "Consider the first order theory of countable ordinals with infinitely many relations '$<_n$': $α <_n β ⇔L_α ≺_{Σ_n} L_β$ and $α <_0 β ⇔α < β$. Is the theory decidable? What is the order type of ordinals definable in the theory? ($n$ is a numeral rather than something that we quantify over; $≺_{Σ_n}$ means being a proper $Σ_n$ elementary substructure). I suspect that the theory is unaffected by using ordinals $<δ$ in place of ordinals $<ω_1$ provided that $L_δ$ satisfies ZFC\\P. I suspect that it is unaffected if we remove $<_i$ for an arbitrary co-infinite subset of $i>1$ and relabel the rest. I suspect that it is unaffected if we use $(L[A],∈,A)$ for arbitrary $A$ in place of $L$. I suspect that if we exclude $<_1$ (which I suspect does not affect the order type of definable ordinals), we get the same theory as obtained by using all ordinals (or ordinals below an inaccessible cardinal) with $α <_n β ⇔V_α ≺_{Σ_n} V_β$. In other words, there is a general theory of $Σ_n$ elementary chains that applies in many instantiations. And I welcome partial answers elucidating the theory. The theory of ordinals under addition (and hence comparison) is decidable, with definable ordinals being precisely those $<ω^ω$ (but addition together with $x→ωx$ yields undecidability). I do not know whether including ordinal addition would affect decidability here. If the theory is decidable or just hyperarithmetic, then the order type of definable ordinals is computable, and there is reason to suspect that the order type here corresponds to second order arithmetic $Z_2$. Note that high order type need not imply that decidability is extremely slow (e.g. a weak theory can prove basic properties of a putative ordinal notation system without proving well-foundedness). If I understand correctly, Bashicu Matrix System was proved to be well-ordered (by Rachel Hunter in the above link) by bounding its ordinal order type by the order type here. In turn, a recent result (Lean-verified, but not yet refereed to confirm that the formal theorem is what was intended) shows that the order type of Bashicu Matrix System equals the proof ordinal of $Z_2$ (see this question). The definitions of ordinals used for the Bashicu Matrix System well-ordering proof appear to be all of the form $α = \\min(x:φ(x))$ where $φ$ is an existential one-free-variable formula in our theory, and I would welcome an answer showing decidability of comparison for ordinal representations of this form. In turn, all such ordinals are below the least $δ$ with $L_δ ≺_{Σ_1} L$ (as we do not have a quantifier-free $x <_n ω_1$), and conversely I suspect that restricting to that form does not change the order type of definable (in our theory) ordinals $<δ$, and that this order type equals the proof ordinal of $Z_2$. (However, it reduces the order type of definable ordinals $<ω_1^\\text{CK}$ from $ω^ω$ to $ω$.) Definable ordinals $≥δ$ may reflect that natural ordinal notation systems tend to capture all ordinals (or just many ordinals if the gaps are larger than optimal) with a canonical definition in the theory, including nonrecursive ones, and thus slightly overshoot the proof ordinal in order type. My own work on ordinal analysis and ordinal notation systems is here, although it might not really help with the question. A digression: If $F = \\{(n>1,α,β): V_α ≺_{Σ_n} V_β\\}$, then $(L[F],∈,F)$ should be (not sure if it has been proved) a version of Friedman's stable core, with $V$ Ord-cc class generic over $(L[F],∈,F)$, and with under large cardinal axioms $\\mathrm{Theory}(L[F],∈,F)$ invariant under forcing, with the reals in $L[F]$ being exactly those in the minimal inner model with \"Ord is Woodin\".",
+     "url": "https://mathoverflow.net/questions/518538/theory-of-%ce%a3-n-chains",
+     "when": "2026-12-08"
+    },
+    {
+     "title": "HoTT finiteness puzzle with constructive principles",
+     "description": "▲ 3 · 1 answer ✓ · lo.logic, axiom-of-choice, constructive-mathematics",
+     "extract": "This question is inspired by Homotopy type theory and stated in HoTT, but I am looking for principles and proofs in IZF too. I was hoping that Dedekind finiteness might satisfy my desiderata, but see Naïm Camille Favier's answer to my previous question refuting this hope. The puzzle goes as follows, come up with a propositional notion of finiteness that biimplies untruncated bishop finiteness. let's call a type untruncated bishop, if there exists an n such that it is equivalent to Fin n. $\\mathbf{UntruncBishop}(X) := \\Sigma n :\\mathbb{N}, X \\simeq \\mathbf{Fin}(n)$. The issue here is being finite is not a proposition but a structure. In HoTT $\\mathbf{UntruncBishop}(X)$ is not a homotopy proposition. This is even though $n$ is unique there can be many equivalences between $X$ and $\\mathbf{Fin}(n)$. Now to construct finite products out of terminals and binary products in a precategory we need to have access to this equivalence, we can not get away with just truncating away, $\\mathbf{UntruncBishop}$. My hope is as follows, there is another notion of finiteness $\\mathbf{NewFinite}$ such that assuming an axiom that is not a full constructive taboo. So that we have a hope of adding such a principle, while keeping computational properties, existence principle, numerical existence principle and disjuction principle. Think countable choice, Markov's priciple. This new finiteness should satisfy the following: $\\mathbf{NewFinite}(X)$ is a proposition, i.e. has at most a single inhabitant under this constructive axiom we can prove that $\\mathbf{NewFinite}(X)$ is in biimplication with $\\mathbf{UntruncBishop}(X)$ Is there such a constructive notion of finiteness? While personally I am thinking in terms of type theory, maybe there are principles that apply from IZF. One possibility based on Bishop finite sets having decidable equality and Prop not having it unless you assume excluded middle is, Dedekind finite set with decidable equality.",
+     "url": "https://mathoverflow.net/questions/518433/hott-finiteness-puzzle-with-constructive-principles",
+     "when": "2026-12-05"
+    },
+    {
+     "title": "Is there a choice principle equivalent to the statement that every PID is factorial?",
+     "description": "▲ 3 · 0 answers · lo.logic, axiom-of-choice",
+     "extract": "Disclaimer: All of the following takes place in $\\mathsf{ZF}$. Let $\\mathsf{PIF}$ denote the statement that every PID is factorial. It's known that $\\mathsf{ZF}$ does not prove $\\mathsf{PIF}$. Recently, it was discussed that $\\mathsf{PIF}$ is strictly weaker than $\\mathsf{DC}$ (and some other statements). However, an exact set-theoretic characterization of its strength is yet to be given, at least to my knowledge. I am interested in finding a choice principle equivalent to $\\mathsf{PIF}$. Here, \"choice principle\" is a deliberately vague term; I am aware that there are differing preferences. To filter trivialities, I must state that I'm looking for a statement without any reference to algebraic structures (and their set-theoretic encodings). More specifically, I would be interested in a statement of the form $$\\forall X \\;\\; \\forall\\mathcal A\\subseteq\\mathcal P(X) \\;\\; (\\varphi(X,\\mathcal A)\\Rightarrow\\exists\\mathcal B\\subseteq\\mathcal A\\;\\psi(X,\\mathcal A,\\mathcal B)),$$ where $\\varphi$ and $\\psi$ express reasonably natural combinatorial properties of sets and families of sets. Additionally, if it turns out that $\\mathsf{PIF}$ is equivalent to a previously studied weak choice principle, I would be happy to see any proofs or references about it, regardless of its compatibility with my preferred form above. Thank you for your attention in advance.",
+     "url": "https://mathoverflow.net/questions/519563/is-there-a-choice-principle-equivalent-to-the-statement-that-every-pid-is-factor",
+     "when": "2026-12-10"
+    }
+   ],
+   "perPage": 5,
+   "window": 14,
+   "daily": false,
+   "id": "mathoverflow",
+   "label": "MathOverflow",
+   "pickKey": "",
+   "date": "2026-12-12",
+   "generated": "2026-12-12T09:35:26.344Z",
+   "math": true
+  },
+  "arxiv": {
+   "items": [
+    {
+     "title": "A short note on the pseudofiniteness of regular graphs",
+     "description": "Darío García · 2026-12-11",
+     "extract": "We study the pseudofiniteness of infinite regular graphs, motivated by recent assertions in the literature concerning their model-theoretic properties. We construct a connected countably infinite $3$-regular graph that is not pseudofinite, and extend the construction to $r$-regular graphs for every integer $r\\geq 3$. Our examples are based on a combinatorial arrangement of triangles and other finite configurations whose definable incidence relations yield incompatible counting conditions in finite graphs. These results provide counterexamples to assertions of Markhabatov and Sudoplatov in [Approximations of Regular Graphs, 2022] concerning infinite regular graphs, and show that regularity does not guarantee pseudofiniteness.",
+     "url": "https://arxiv.org/abs/2612.15720",
+     "when": "2026-12-11"
+    },
+    {
+     "title": "Ideals Dichotomies in the Solovay Model",
+     "description": "Osvaldo Guzmán González, Jareb Navarro-Castillo · 2026-12-11",
+     "extract": "We prove several dichotomies regarding ideals on $\\omega$ in the Solovay model, which are based on the work on filter games by Laflamme. Our main tool is the Closed-Sets Covering Property (CCP) of Solecki, which holds by a Theorem of Todorcevic and Di Prisco. Our dichotomies are true in ZFC for analytic ideals. We also prove a characterization of the CCP principle with the determinacy of a game on the reals defined by Martin.",
+     "url": "https://arxiv.org/abs/2612.16133",
+     "when": "2026-12-11"
+    },
+    {
+     "title": "Nonuniqueness of Substitutional Necessity",
+     "description": "Jiaxi Feng, Hexuan Zhang · 2026-12-11",
+     "extract": "We construct two Boolean truth assignments under the substitutional interpretation of necessity for any prescribed values of the propositional letters. The assignments disagree on whether Grzegorczyk's formula is necessary. The proof uses finite Kripke frames to construct the substitutions required by this interpretation. The core idea and technical work of the construction is due to ChatGPT sol 5.6 in Sep 14th. The text contained in the present paper was written entirely by the authors.",
+     "url": "https://arxiv.org/abs/2612.16929",
+     "when": "2026-12-11"
+    },
+    {
+     "title": "Every transcendental entire function defines $\\mathbb{Z}$ over the real field",
+     "description": "Philipp Hieronymi · 2026-12-11",
+     "extract": "Let $f\\colon\\mathbb{C}^n\\to\\mathbb{C}$ be an entire function that is not a polynomial. We show that $\\mathbb{Z}$ is definable in the expansion $(\\mathbb{R},+,\\cdot,f)$ of the real field. Thus in every expansion of the real field that does not define $\\mathbb{Z}$, every definable entire function is a polynomial. More generally, $\\mathbb{Z}$ is definable in the expansion of the real field by every holomorphic function of one variable with an isolated essential singularity. We also give an example of a closed irreducible analytic curve in $\\mathbb{C}^2$ that is not algebraic but is definable in an expansion of the real field that does not define $\\mathbb{Z}$.",
+     "url": "https://arxiv.org/abs/2612.16939",
+     "when": "2026-12-11"
+    },
+    {
+     "title": "When is the Rezk completion of a polynomial closed under $\\Sigma$ and $\\Pi$?",
+     "description": "Eric Makoto Schmid Jr · 2026-12-11 · cross-list from math.CT",
+     "extract": "Aberlé and Spivak axiomatise models of dependent type theory as polynomial universes: univalent polynomials in homotopy type theory equipped with cartesian lenses expressing closure under type formers. Every polynomial has a universal univalent quotient, its Rezk completion, and they leave open which conditions on a non-univalent polynomial guarantee that its completion is again closed under $\\Sigma$ or $\\Pi$. We answer this as follows. (1) The completion of $u$ is closed under a dependent type former $F$ exactly when the image of $u$ in the universe is closed under $F$. (2) A sufficient condition is that $u$ is merely closed under $F$ and that the fibres of $u$ are projective with respect to the unit of the completion, a choice principle that holds automatically for univalent polynomials and for polynomials with finite fibres. (3) The condition cannot be dropped: we exhibit a polynomial with $\\Sigma$- and $\\Pi$-structures whose completion has no $\\Pi$-structure, and a polynomial with a $\\Sigma$-structure whose completion has no $\\Sigma$-structure. Both counterexamples are theorems of plain homotopy type theory with a circle; no choice-violating model is required. Projectivity is not necessary.",
+     "url": "https://arxiv.org/abs/2612.16604",
+     "when": "2026-12-11"
+    },
+    {
+     "title": "A universe operator and a successor for polynomial universes",
+     "description": "Eric Makoto Schmid Jr · 2026-12-11 · cross-list from math.CT",
+     "extract": "Awodey's Martin-Löf algebras are a type-theoretic counterpart of the Zermelo-Fraenkel algebras of algebraic set theory, with one acknowledged gap: they have no successor operation. Working with the polynomial universes of Aberlé and Spivak in homotopy type theory, we study what a successor can be. For a polynomial $p$ we consider Palmgren's universe operator, the inductive-recursive universe $\\mathcal{U}(p)$ generated by $p$ under $\\mathbf{1}$, $\\Sigma$ and $\\Pi$, and we introduce its univalent closure $\\overline{\\mathcal{U}}(p)$, defined by a proposition-valued inductive predicate on the universe. We prove that $\\overline{\\mathcal{U}}(p)$ is the initial univalent polynomial with unit, $\\Sigma$- and $\\Pi$-structures under $p$, so that $\\overline{\\mathcal{U}}$ is a closure operator; that the Rezk completion of $\\mathcal{U}(p)$ embeds in $\\overline{\\mathcal{U}}(p)$, with equality exactly when that completion is closed under $\\Sigma$ and $\\Pi$; that equality holds for finitary $p$ and fails for the polynomial of pointed types. The successor of a polynomial $u$ is $\\mathrm{succ}(u)=\\overline{\\mathcal{U}}(u^{+})$, where $u^{+}$ adjoins a name for the type of positions of $u$; it is the least univalent Martin-Löf polynomial containing $u$ as an internal family, and it is closed under the polynomial functor of $u$. Finally we formulate a superuniverse structure on a polynomial universe as a single cartesian lens, on a par with the lenses for $\\Sigma$ and $\\Pi$, and derive from it a universe operator and a successor on positions. Whether a univalent superuniverse can be constructed is left open.",
+     "url": "https://arxiv.org/abs/2612.16606",
+     "when": "2026-12-11"
+    },
+    {
+     "title": "An almost full embedding of graphs into topological groups via small cancellation",
+     "description": "Anthony Genevois, Gianluca Paolini · 2026-12-11 · cross-list from math.GR",
+     "extract": "Using small cancellation theory over free products of groups, we construct a new functor from the category of graphs to the category of groups. It is an almost full embedding: every nontrivial homomorphism between groups in its image is induced by a unique map of graphs followed by conjugation by a unique element of the target group. Moreover, unlike the restriction to simple graphs of the functor constructed by Przeździecki [28], it sends vertex-surjective maps to surjective homomorphisms and preserves every existing colimit. We give two kinds of applications. The first concerns topological groups. Passing to inverse limits, we obtain an almost full embedding of the category of limit-onto inverse systems of graphs into the category of topological groups and continuous homomorphisms, whose values are prodiscrete groups. Under this embedding epimorphisms correspond to homomorphisms with dense image and regular monomorphisms to closed topological embeddings. The second concerns descriptive set theory. We prove that, on countably infinite perfect groups, the epimorphism relation is an invariantly universal quasi-order, and that the same holds for the relation of admitting a nontrivial homomorphism, once restricted to a suitable isomorphism-invariant Borel class of such groups.",
+     "url": "https://arxiv.org/abs/2612.16651",
+     "when": "2026-12-11"
+    },
+    {
+     "title": "Partitions of primitive Boolean spaces",
+     "description": "Andrew B. Apps · 2026-12-11 · replacement",
+     "extract": "A Boolean ring and its Stone space (Boolean space) are primitive if the ring is disjointly generated by its pseudo-indecomposable (PI) elements. Hanf showed that a primitive PI Boolean algebra can be uniquely defined by a structure diagram. In a previous paper we defined trim $P$-partitions of a Stone space, where $P$ is a PO system (poset with a distinguished subset), and showed how they provide a physical representation within the Stone space of these structure diagrams. In this paper we study the class of trim partitions of a fixed primitive Boolean space, which may not be compact, and show how they can be structured as a quasi-ordered set via an appropriate refinement relation. This refinement relation corresponds to a surjective morphism of the associated PO systems, and we establish a quasi-order isomorphism between the class of well-behaved partitions of a primitive space and a class of extended PO systems. We also define rank partitions, which generalise the rank diagrams introduced by Myers, and the ideal completion of a trim $P$-partition, whose underlying PO system is the ideal completion of $P$, and show that rank partitions are just the ideal completions of trim partitions. In the process, we extend a number of existing results regarding primitive Boolean algebras or compact primitive Boolean spaces to locally compact Boolean spaces.",
+     "url": "https://arxiv.org/abs/2306.01702",
+     "when": "2026-12-11"
+    },
+    {
+     "title": "Embedding stable groups into algebraic groups",
+     "description": "Charlotte Bartnick · 2026-12-11 · replacement",
+     "extract": "Adapting a proof of Bouscaren and Delon, we show that every type-definable group in a given stable theory of fields embeds into an algebraic group, under a condition on the definable closure. We also present general hypotheses which yield a uniform description of the definable closure in such theories of fields. The setting includes in particular the theories of separably closed fields of arbitrary degree of imperfection and differentially closed fields of arbitrary characteristic. Building on a result of Wang and generalizing a proof of Messmer, we further characterize definable fields. For instance, we show that every definable field in a differentially closed field of positive characteristic is separably closed of infinite degree of imperfection.",
+     "url": "https://arxiv.org/abs/2510.24504",
+     "when": "2026-12-11"
+    },
+    {
+     "title": "Composition Ax-Kochen/Ershov principles and tame fields of mixed characteristic",
+     "description": "Margarete Ketelsen, Philip Dittmann · 2026-12-11 · replacement",
+     "extract": "We study in which settings we have a composition AKE principle, i.e. when the theory of the coarsening $(K,w)$ and the theory of the induced valuation $(Kw,\\overline{v})$ determine the theory of the composition $(K,v)$. We show that this is the case when $(K,w)$ is tame of equal characteristic, and provide counterexamples in mixed characteristic. We further show that, for a tame field of mixed characteristic, the theory of the valued field cannot, in general, be determined solely by the theories of its underlying field, its residue field, and its value group.",
+     "url": "https://arxiv.org/abs/2601.05790",
+     "when": "2026-12-11"
+    }
+   ],
+   "perPage": 5,
+   "daily": false,
+   "listed": "2026-12-12T02:59:47.701Z",
+   "id": "arxiv",
+   "label": "arXiv",
+   "pickKey": "",
+   "date": "2026-12-12",
+   "generated": "2026-12-12T09:35:26.400Z",
+   "math": true
+  }
+ }
+}

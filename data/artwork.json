@@ -1,0 +1,126 @@
+{
+ "generated": "2026-12-11T10:27:06.821Z",
+ "date": "2026-12-11",
+ "interests": [
+  {
+   "id": "modern",
+   "label": "Modern art",
+   "movements": [
+    "Q38166"
+   ],
+   "weight": 3,
+   "viaCreator": true
+  },
+  {
+   "id": "implandscape",
+   "label": "Impressionist landscapes",
+   "movements": [
+    "Q40415"
+   ],
+   "genres": [
+    "Q191163"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "abex",
+   "label": "Abstract Expressionism",
+   "movements": [
+    "Q177725"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "surrealism",
+   "label": "Surrealism",
+   "movements": [
+    "Q39427"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "ukiyoe",
+   "label": "Ukiyo-e",
+   "genres": [
+    "Q185905"
+   ],
+   "classes": [
+    "Q3305213",
+    "Q11060274",
+    "Q28913685",
+    "Q18219090",
+    "Q19960510"
+   ]
+  },
+  {
+   "id": "popart",
+   "label": "Pop Art",
+   "movements": [
+    "Q134147"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "contemporary",
+   "label": "Contemporary",
+   "movements": [
+    "Q186030"
+   ],
+   "from": 1960,
+   "viaCreator": true
+  },
+  {
+   "id": "sculpture",
+   "label": "Sculpture",
+   "classes": [
+    "Q860861"
+   ],
+   "from": 1900
+  }
+ ],
+ "interestId": "modern",
+ "interestLabel": "Modern art",
+ "picked": true,
+ "pickKey": "Q106405829",
+ "recent": [
+  "Q49829654",
+  "Q3220784",
+  "Q3220784",
+  "Q537640",
+  "Q537640",
+  "Q108470906",
+  "Q108470906",
+  "Q2907210",
+  "Q2907210",
+  "Q2907210",
+  "Q2907210",
+  "Q107570380",
+  "Q107570380",
+  "Q22056352",
+  "Q22056352",
+  "Q30079721",
+  "Q30079721",
+  "Q3235562",
+  "Q3235562",
+  "Q106405829"
+ ],
+ "artwork": {
+  "wikidata": "Q106405829",
+  "title": "Jeanne Hébuterne with Bare Shoulders",
+  "description": "1919 painting by Amedeo Modigliani",
+  "extract": "Jeanne Hébuterne with Bare Shoulders is an oil on canvas painting by Italian painter Amedeo Modigliani created in 1919. Modigliani depicted Jeanne Hébuterne in more than twenty works but never nude.",
+  "url": "https://en.wikipedia.org/wiki/Jeanne_H%C3%A9buterne_with_Bare_Shoulders",
+  "year": 1919,
+  "location": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Modigliani%20%28secretmodigliani%29%20-%201919-w-21.jpg?width=1100",
+  "imageLarge": "https://commons.wikimedia.org/wiki/Special:FilePath/Modigliani%20%28secretmodigliani%29%20-%201919-w-21.jpg?width=1800"
+ },
+ "artist": {
+  "name": "Amedeo Modigliani",
+  "wikidata": "Q120993",
+  "description": "Italian painter and sculptor (1884–1920)",
+  "extract": "Amedeo Clemente Modigliani was an Italian painter and sculptor of the École de Paris who worked mainly in France. He is known for portraits and nudes in a modern style characterised by a surreal elongation of faces, necks, and figures — works that were not received well during his lifetime, but later became much sought after. Modigliani was born and spent his youth in Italy, where he studied the art of antiquity and the Renaissance. In 1906, he moved to Paris, where he came into contact with such artists as Pablo Picasso and Constantin Brâncuși. By 1912, Modigliani was exhibiting highly stylised sculptures with Cubists of the Section d'Or group at the Salon d'Automne.",
+  "url": "https://en.wikipedia.org/wiki/Amedeo_Modigliani"
+ },
+ "stale": true
+}
