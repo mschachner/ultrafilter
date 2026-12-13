@@ -1,43 +1,43 @@
 {
-    "date": "2026-12-11",
-    "artwork": {
-        "wikidata": "Q106405829",
-        "title": "Jeanne Hébuterne with Bare Shoulders",
-        "interest": "modern"
+  "date": "2026-12-13",
+  "artwork": {
+    "wikidata": "Q2663568",
+    "title": "The Face of War",
+    "interest": "surrealism"
+  },
+  "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sylvester's_sequence",
+        "title": "Sylvester's sequence",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Crocodile_shark",
+        "title": "Crocodile shark",
+        "topic": "sci"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/C._R._W._Nevinson",
+        "title": "C. R. W. Nevinson",
+        "topic": "arthist"
+      }
+    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/radical",
+      "title": "radical"
     },
-    "wikis": {
-        "wikipedia": [
-            {
-                "url": "https://en.wikipedia.org/wiki/Opaque_set",
-                "title": "Opaque set",
-                "topic": "math"
-            },
-            {
-                "url": "https://en.wikipedia.org/wiki/Reinforcement_(speciation)",
-                "title": "Reinforcement (speciation)",
-                "topic": "sci"
-            },
-            {
-                "url": "https://en.wikipedia.org/wiki/English_Settlement",
-                "title": "English Settlement",
-                "topic": "arts"
-            }
-        ],
-        "nlab": {
-            "url": "https://ncatlab.org/nlab/show/locally+cartesian+closed",
-            "title": "locally cartesian closed"
-        },
-        "sep": {
-            "url": "https://plato.stanford.edu/entries/spacetime-supertasks/",
-            "title": "Supertasks"
-        },
-        "attic": {
-            "url": "https://neugierde.github.io/cantors-attic/Axiom_of_choice",
-            "title": "Axiom of choice"
-        },
-        "oeis": {
-            "url": "https://oeis.org/A371421",
-            "title": "Numbers whose aliquot-like sequence based on the largest aliquot divisor of the sum of divisors of n terminates in a fixed point (A371421)"
-        }
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/epistemic-paradoxes/",
+      "title": "epistemic paradoxes"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Googol",
+      "title": "Googol"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A327073",
+      "title": "Number of labeled simple connected graphs with n vertices and exactly one bridge."
     }
+  }
 }

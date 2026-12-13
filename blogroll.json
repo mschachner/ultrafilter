@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T10:12:57.599Z",
+ "updated": "2026-12-13T10:18:11.925Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -647,10 +647,13 @@
    "topics": [
     "math"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-01",
    "addedBy": "task",
-   "note": "Tanya Khovanova's long-running recreational math blog - puzzles, integer sequences and OEIS curiosities, matching the liked OEIS and puzzle-flavored wiki entries"
+   "note": "Tanya Khovanova's long-running recreational math blog - puzzles, integer sequences and OEIS curiosities, matching the liked OEIS and puzzle-flavored wiki entries",
+   "archived": "2026-12-13",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "The Public Domain Review",
@@ -1059,6 +1062,19 @@
    "added": "2026-12-11",
    "addedBy": "task",
    "note": "Climate scientist Kimberly Nicholas's personal newsletter on practical climate action; posting monthly as of Dec 2026"
+  },
+  {
+   "name": "Why Evolution Is True",
+   "author": "Jerry Coyne",
+   "site": "https://whyevolutionistrue.com",
+   "feed": "https://whyevolutionistrue.com/feed/",
+   "topics": [
+    "sci"
+   ],
+   "status": "active",
+   "added": "2026-12-13",
+   "addedBy": "task",
+   "note": "Jerry Coyne's daily evolutionary-biology blog with wildlife photos and science commentary; fits the natural-history likes around Small Things Considered."
   }
  ]
 }
