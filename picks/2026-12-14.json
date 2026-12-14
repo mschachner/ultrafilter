@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-14",
+  "artwork": {
+    "wikidata": "Q47485629",
+    "title": "Colonne Pascale",
+    "interest": "sculpture"
+  },
+  "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Isosceles_triangle",
+        "title": "Isosceles triangle",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Podoserpula",
+        "title": "Podoserpula",
+        "topic": "sci"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system",
+        "title": "Tipping points in the climate system",
+        "topic": "climate"
+      }
+    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/multiverse",
+      "title": "multiverse"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/structuralism-mathematics/",
+      "title": "Structuralism in the Philosophy of Mathematics"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Con_ZFC",
+      "title": "Con ZFC"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A046942",
+      "title": "A046942: Numbers k such that k and prime(k) are both palindromes"
+    }
+  }
+}

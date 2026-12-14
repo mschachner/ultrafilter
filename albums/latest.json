@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-13",
-  "title": "Three albums for 13 December",
+  "date": "2026-12-14",
+  "title": "Three albums for 14 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Ramsey Lewis Trio",
-      "album": "The In Crowd",
-      "year": 1965,
+      "artist": "Casiopea",
+      "album": "Casiopea",
+      "year": 1979,
       "genres": [
-        "soul jazz",
-        "jazz"
+        "jazz fusion",
+        "city pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/6sZDWA7DMLLHGUCcQ50YWW",
+      "spotify_url": "https://open.spotify.com/album/5ShaVOG8QHOltyWh5ZCxuB",
       "link_is_search": false,
-      "blurb": "Chicago pianist Ramsey Lewis had cut a string of straight-ahead trio records for Argo with bassist Eldee Young and drummer Redd Holt before this live set, taped over three nights at the Bohemian Caverns club in Washington, D.C. in May 1965. A last-minute decision to cover Dobie Gray's then-current single \"The 'In' Crowd\" produced the gospel-tinged, hand-clapping title track that turned the trio into unlikely pop stars; the rest of the set works ballads, bossa nova and standards in the same easy, danceable piano-trio groove, with no vocals anywhere on the record.",
-      "reception": "The title track reached No. 5 on the Billboard Hot 100 and won the 1966 Grammy for Best Instrumental Jazz Performance, carrying the album to No. 2 on the Billboard 200."
+      "blurb": "The debut of the Tokyo fusion quartet led by guitarist Issei Noro, released on Alfa Records in May 1979 and recorded partly in New York, where Randy and Michael Brecker and David Sanborn sat in on horns. Its bright melodic heads, airtight grooves and showpiece technique set the template Casiopea carried through one of the longest careers in Japanese fusion — this is the studio ancestor of the live set MINT JAMS. All eight tracks are instrumental.",
+      "reception": "It remains Casiopea's most-streamed album on Spotify, and Rate Your Music listeners currently rank it #11 among all albums of 1979, from nearly 12,000 ratings."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Radiohead",
-      "album": "In Rainbows",
-      "year": 2007,
+      "artist": "Lake Street Dive",
+      "album": "Bad Self Portraits",
+      "year": 2014,
       "genres": [
-        "art rock",
-        "electronic"
+        "soul-pop",
+        "retro soul"
       ],
-      "spotify_url": "https://open.spotify.com/album/5vkqYmiPBYLaalcmjujWxK",
+      "spotify_url": "https://open.spotify.com/album/5I4L2Ka63C2NfLvW5ioPcd",
       "link_is_search": false,
-      "blurb": "Radiohead's seventh album was their first after their EMI contract ran out, and they released it themselves in October 2007 as a name-your-price download before a physical edition followed on XL. It is the warmest record in their catalogue: the paranoia of the Kid A years relaxes into something close to love songs, with \"Nude,\" \"Reckoner\" and \"House of Cards\" built on live-band grooves, strings and Thom Yorke's falsetto rather than electronics-first abstraction.",
-      "reception": "It debuted at No. 1 on both the UK Albums Chart and the Billboard 200 and won the 2009 Grammy for Best Alternative Music Album."
+      "blurb": "Lake Street Dive formed at Boston's New England Conservatory in 2004, with Rachael Price on lead vocals and Bridget Kearney's upright bass anchoring a jazz-trained rhythm section. Bad Self Portraits (February 2014, Signature Sounds), their fourth studio album, is the record that took them from conservatory side project to national act, folding Motown, British Invasion pop and jazz chops into eleven originals.",
+      "reception": "The album was the band's first to chart, debuting at No. 18 on the Billboard 200 on about 14,000 first-week copies and reaching No. 2 on Billboard's Independent Albums chart."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Kikagaku Moyo",
-      "album": "Masana Temples",
-      "year": 2018,
+      "artist": "XTC",
+      "album": "English Settlement",
+      "year": 1982,
       "genres": [
-        "psychedelic rock",
-        "folk-psych"
+        "new wave",
+        "art pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/5g5l9entA4bTztfpLJd1kS",
+      "spotify_url": "https://open.spotify.com/album/2fDm6GpssR8S6uQnDE4MKM",
       "link_is_search": false,
-      "blurb": "Kikagaku Moyo were a Tokyo psych five-piece formed in 2012 around drummer Go Kurosawa and guitarist Tomo Katsurada, who ran their own label Guruguru Brain and threaded Ryu Kurosawa's electric sitar through music that swings between motorik drive and pastoral acoustic folk. Their fourth album was recorded in Lisbon in April 2018 with Portuguese jazz guitarist Bruno Pernadas producing, an outside ear the band chose precisely because he came from a different musical world; the group went on indefinite hiatus after a farewell tour in 2022.",
-      "reception": "It carries a \"generally favorable\" Metacritic score of 69 from eight critic reviews, none of them negative."
+      "blurb": "By 1982 the Swindon band of songwriters Andy Partridge and Colin Moulding had traded their wiry new wave attack for something more pastoral: acoustic and 12-string guitars, fretless bass, longer and stranger songs. English Settlement, their fifth album and first double LP, was the result, and it proved a hinge — Partridge's onstage collapse during the 1982 tour ended XTC's performing life, and they worked as a studio-only band from then on.",
+      "reception": "It reached No. 5 on the UK Albums Chart and its lead single \"Senses Working Overtime\" hit No. 10, the band's highest-charting UK album and single."
     }
   ]
 }
