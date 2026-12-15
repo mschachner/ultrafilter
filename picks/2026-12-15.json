@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-15",
+  "artwork": {
+    "wikidata": "Q573949",
+    "title": "Marilyn Diptych",
+    "interest": "popart"
+  },
+  "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pick's_theorem",
+        "title": "Pick's theorem",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Vanth_(moon)",
+        "title": "Vanth (moon)",
+        "topic": "sci"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Boston_City_Hall",
+        "title": "Boston City Hall",
+        "topic": "arthist"
+      }
+    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/Moufang+loop",
+      "title": "Moufang loop"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/poincare/",
+      "title": "Poincaré, Henri"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/L_of_V_lambda+1",
+      "title": "L of V lambda+1"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A376084",
+      "title": "Number of cryptarithmically unique primes with n decimal digits."
+    }
+  }
+}

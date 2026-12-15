@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T10:20:06.464Z",
+ "updated": "2026-12-15T10:17:25.522Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -680,10 +680,13 @@
    "topics": [
     "sci"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-03",
    "addedBy": "task",
-   "note": "Phil Plait's long-running astronomy newsletter, posting several times a week - approachable deep dives on planets, comets and the night sky"
+   "note": "Phil Plait's long-running astronomy newsletter, posting several times a week - approachable deep dives on planets, comets and the night sky",
+   "archived": "2026-12-15",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "The Crucial Years",
@@ -1092,6 +1095,19 @@
    "added": "2026-12-14",
    "addedBy": "task",
    "note": "Daily image-rich writing on London art, craft and local history by The Gentle Author; close cousin of the representational-art blogs Mark likes."
+  },
+  {
+   "name": "nanoscale views",
+   "author": "Doug Natelson",
+   "site": "https://nanoscale.blogspot.com/",
+   "feed": "https://nanoscale.blogspot.com/feeds/posts/default",
+   "topics": [
+    "sci"
+   ],
+   "status": "active",
+   "added": "2026-12-15",
+   "addedBy": "task",
+   "note": "Condensed-matter physicist Doug Natelson's long-running blog, still posting weekly after 20 years"
   }
  ]
 }

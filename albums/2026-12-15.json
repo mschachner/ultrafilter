@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-15",
+  "title": "Three albums for 15 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Trent Reznor and Atticus Ross",
+      "album": "The Social Network",
+      "year": 2010,
+      "genres": [
+        "electronic",
+        "dark ambient"
+      ],
+      "spotify_url": "https://open.spotify.com/album/1ijkFiMeHopKkHyvQCWxUa",
+      "link_is_search": false,
+      "blurb": "Trent Reznor's first full film score, composed with his longtime Nine Inch Nails studio collaborator Atticus Ross for David Fincher's 2010 drama about the founding of Facebook, and released on Reznor's own Null Corporation label. Across nineteen instrumental tracks the pair set brooding piano figures inside modular-synth textures and dark ambient drones, and the project launched a scoring partnership that has since carried through Gone Girl, Mank, and their second Oscar winner, Soul.",
+      "reception": "The score won the Academy Award for Best Original Score at the 2011 ceremony — beating nominees including Hans Zimmer's Inception — after taking the Golden Globe in the same category that January."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Simon & Garfunkel",
+      "album": "Bridge Over Troubled Water",
+      "year": 1970,
+      "genres": [
+        "folk rock"
+      ],
+      "spotify_url": "https://open.spotify.com/album/0JwHz5SSvpYWuuCNbtYZoV",
+      "link_is_search": false,
+      "blurb": "Simon & Garfunkel's fifth and final studio album, released on Columbia in January 1970 as the partnership was coming apart — Art Garfunkel was away filming Catch-22 for stretches of the sessions, and the duo split within months of its release. Alongside the gospel-inflected title track it carries \"The Boxer,\" \"Cecilia,\" and \"El Cóndor Pasa (If I Could),\" the record's detour into Andean folk melody.",
+      "reception": "It won six awards at the 1971 Grammys, including Album of the Year, spent ten consecutive weeks at No. 1 on the Billboard pop albums chart, and is reported to have sold more than 25 million copies worldwide."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Fela Kuti",
+      "album": "Expensive Shit",
+      "year": 1975,
+      "genres": [
+        "Afrobeat",
+        "funk"
+      ],
+      "spotify_url": "https://open.spotify.com/album/2d8GrwCV4vIwdSza0VlMCV",
+      "link_is_search": false,
+      "blurb": "Fela Kuti, the Nigerian bandleader who forged Afrobeat out of highlife, jazz, and James Brown-style funk, recorded this twelfth album with his Africa 70 band, anchored by drummer Tony Allen. It follows his standard LP format of two side-long grooves: the title track answers a police raid on his compound in which he allegedly swallowed a joint planted as evidence — the \"expensive\" specimen the authorities then waited to recover — while the slow-burning \"Water No Get Enemy\" fills the flip side.",
+      "reception": "Pitchfork placed the album at number 78 on its Top 100 Albums of the 1970s, and Rolling Stone ranked it number 402 in the 2020 edition of its 500 Greatest Albums of All Time."
+    }
+  ]
+}
