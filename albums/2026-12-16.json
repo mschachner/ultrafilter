@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16",
+  "title": "Three albums for 16 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Nils Frahm",
+      "album": "Felt",
+      "year": 2011,
+      "genres": [
+        "modern classical",
+        "solo piano"
+      ],
+      "spotify_url": "https://open.spotify.com/album/6CeYXSqblX7zVhaPjvbRYk",
+      "link_is_search": false,
+      "blurb": "Berlin-based composer and pianist Nils Frahm made Felt by laying felt over his piano's strings, a fix he first used to soften the sound for playing late at night and then kept for its muted, close-up tone. Microphones placed inside the instrument let the hammers, pedals and room noise become part of the texture. Released by Erased Tapes in October 2011, it sits between Unter/Über (2010) and Spaces (2013), before the larger synth-and-ensemble records such as All Melody (2018).",
+      "reception": "It holds a Metacritic score of 87 from five reviews, with Drowned in Sound giving it 9/10 and PopMatters 8/10."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Drugdealer",
+      "album": "Raw Honey",
+      "year": 2019,
+      "genres": [
+        "soft rock",
+        "psychedelic pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/5kNlXRgH4imZfk8MciMwAA",
+      "link_is_search": false,
+      "blurb": "Drugdealer is the Los Angeles project of Michael Collins, who came out of lo-fi tape experiments before turning to a lush, Laurel Canyon-style 1970s sound on the debut The End of Comedy (2016). Raw Honey, released by Mexican Summer in April 2019, is the second album: nine songs engineered by Mac DeMarco, with Weyes Blood returning on \"Honey\" and Harley and the Hummingbirds on \"Lonely\". A third album, Hiding in Plain Sight, followed in 2022.",
+      "reception": "Reviews were mostly favourable: NME and DIY each scored it 4/5 and Pitchfork 7.4, while The Line of Best Fit (6/10) called it derivative but accomplished."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Gal Costa",
+      "album": "Gal Costa",
+      "year": 1969,
+      "genres": [
+        "tropicália",
+        "MPB"
+      ],
+      "spotify_url": "https://open.spotify.com/album/5ZVLLME05cmciSZz4IGcZu",
+      "link_is_search": false,
+      "blurb": "Gal Costa (1945–2022) was one of Brazil's defining singers and a central voice of Tropicália, the late-1960s movement led by Caetano Veloso and Gilberto Gil. After the bossa nova-leaning Domingo (1967, shared with Veloso) and her part on the manifesto LP Tropicália: ou Panis et Circencis (1968), this was her first solo album, produced by Manoel Barenbein for Philips. Veloso wrote much of it, including \"Não Identificado\", \"Baby\" and \"Divino, Maravilhoso\" (with Gil), alongside songs by Jorge Ben, Tom Zé and Roberto and Erasmo Carlos. A second, more psychedelic album, Gal, followed later the same year.",
+      "reception": "Rolling Stone Brasil ranked it the 80th greatest Brazilian album of all time, and AllMusic rates it five stars."
+    }
+  ]
+}

@@ -1,50 +1,51 @@
 {
-  "date": "2026-12-15",
-  "title": "Three albums for 15 December",
+  "date": "2026-12-16",
+  "title": "Three albums for 16 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Trent Reznor and Atticus Ross",
-      "album": "The Social Network",
-      "year": 2010,
+      "artist": "Nils Frahm",
+      "album": "Felt",
+      "year": 2011,
       "genres": [
-        "electronic",
-        "dark ambient"
+        "modern classical",
+        "solo piano"
       ],
-      "spotify_url": "https://open.spotify.com/album/1ijkFiMeHopKkHyvQCWxUa",
+      "spotify_url": "https://open.spotify.com/album/6CeYXSqblX7zVhaPjvbRYk",
       "link_is_search": false,
-      "blurb": "Trent Reznor's first full film score, composed with his longtime Nine Inch Nails studio collaborator Atticus Ross for David Fincher's 2010 drama about the founding of Facebook, and released on Reznor's own Null Corporation label. Across nineteen instrumental tracks the pair set brooding piano figures inside modular-synth textures and dark ambient drones, and the project launched a scoring partnership that has since carried through Gone Girl, Mank, and their second Oscar winner, Soul.",
-      "reception": "The score won the Academy Award for Best Original Score at the 2011 ceremony — beating nominees including Hans Zimmer's Inception — after taking the Golden Globe in the same category that January."
+      "blurb": "Berlin-based composer and pianist Nils Frahm made Felt by laying felt over his piano's strings, a fix he first used to soften the sound for playing late at night and then kept for its muted, close-up tone. Microphones placed inside the instrument let the hammers, pedals and room noise become part of the texture. Released by Erased Tapes in October 2011, it sits between Unter/Über (2010) and Spaces (2013), before the larger synth-and-ensemble records such as All Melody (2018).",
+      "reception": "It holds a Metacritic score of 87 from five reviews, with Drowned in Sound giving it 9/10 and PopMatters 8/10."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Simon & Garfunkel",
-      "album": "Bridge Over Troubled Water",
-      "year": 1970,
+      "artist": "Drugdealer",
+      "album": "Raw Honey",
+      "year": 2019,
       "genres": [
-        "folk rock"
+        "soft rock",
+        "psychedelic pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/0JwHz5SSvpYWuuCNbtYZoV",
+      "spotify_url": "https://open.spotify.com/album/5kNlXRgH4imZfk8MciMwAA",
       "link_is_search": false,
-      "blurb": "Simon & Garfunkel's fifth and final studio album, released on Columbia in January 1970 as the partnership was coming apart — Art Garfunkel was away filming Catch-22 for stretches of the sessions, and the duo split within months of its release. Alongside the gospel-inflected title track it carries \"The Boxer,\" \"Cecilia,\" and \"El Cóndor Pasa (If I Could),\" the record's detour into Andean folk melody.",
-      "reception": "It won six awards at the 1971 Grammys, including Album of the Year, spent ten consecutive weeks at No. 1 on the Billboard pop albums chart, and is reported to have sold more than 25 million copies worldwide."
+      "blurb": "Drugdealer is the Los Angeles project of Michael Collins, who came out of lo-fi tape experiments before turning to a lush, Laurel Canyon-style 1970s sound on the debut The End of Comedy (2016). Raw Honey, released by Mexican Summer in April 2019, is the second album: nine songs engineered by Mac DeMarco, with Weyes Blood returning on \"Honey\" and Harley and the Hummingbirds on \"Lonely\". A third album, Hiding in Plain Sight, followed in 2022.",
+      "reception": "Reviews were mostly favourable: NME and DIY each scored it 4/5 and Pitchfork 7.4, while The Line of Best Fit (6/10) called it derivative but accomplished."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Fela Kuti",
-      "album": "Expensive Shit",
-      "year": 1975,
+      "artist": "Gal Costa",
+      "album": "Gal Costa",
+      "year": 1969,
       "genres": [
-        "Afrobeat",
-        "funk"
+        "tropicália",
+        "MPB"
       ],
-      "spotify_url": "https://open.spotify.com/album/2d8GrwCV4vIwdSza0VlMCV",
+      "spotify_url": "https://open.spotify.com/album/5ZVLLME05cmciSZz4IGcZu",
       "link_is_search": false,
-      "blurb": "Fela Kuti, the Nigerian bandleader who forged Afrobeat out of highlife, jazz, and James Brown-style funk, recorded this twelfth album with his Africa 70 band, anchored by drummer Tony Allen. It follows his standard LP format of two side-long grooves: the title track answers a police raid on his compound in which he allegedly swallowed a joint planted as evidence — the \"expensive\" specimen the authorities then waited to recover — while the slow-burning \"Water No Get Enemy\" fills the flip side.",
-      "reception": "Pitchfork placed the album at number 78 on its Top 100 Albums of the 1970s, and Rolling Stone ranked it number 402 in the 2020 edition of its 500 Greatest Albums of All Time."
+      "blurb": "Gal Costa (1945–2022) was one of Brazil's defining singers and a central voice of Tropicália, the late-1960s movement led by Caetano Veloso and Gilberto Gil. After the bossa nova-leaning Domingo (1967, shared with Veloso) and her part on the manifesto LP Tropicália: ou Panis et Circencis (1968), this was her first solo album, produced by Manoel Barenbein for Philips. Veloso wrote much of it, including \"Não Identificado\", \"Baby\" and \"Divino, Maravilhoso\" (with Gil), alongside songs by Jorge Ben, Tom Zé and Roberto and Erasmo Carlos. A second, more psychedelic album, Gal, followed later the same year.",
+      "reception": "Rolling Stone Brasil ranked it the 80th greatest Brazilian album of all time, and AllMusic rates it five stars."
     }
   ]
 }

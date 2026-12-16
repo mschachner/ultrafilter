@@ -1,43 +1,25 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "artwork": {
-    "wikidata": "Q573949",
-    "title": "Marilyn Diptych",
-    "interest": "popart"
+    "wikidata": "Q16487556",
+    "title": "Ad Parnassum"
   },
   "wikis": {
-    "wikipedia": [
-      {
-        "url": "https://en.wikipedia.org/wiki/Pick's_theorem",
-        "title": "Pick's theorem",
-        "topic": "math"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Vanth_(moon)",
-        "title": "Vanth (moon)",
-        "topic": "sci"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Boston_City_Hall",
-        "title": "Boston City Hall",
-        "topic": "arthist"
-      }
-    ],
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/Moufang+loop",
-      "title": "Moufang loop"
+      "url": "https://ncatlab.org/nlab/show/monoidal+category+with+diagonals",
+      "title": "monoidal category with diagonals"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/poincare/",
-      "title": "Poincaré, Henri"
+      "url": "https://plato.stanford.edu/entries/husserl/",
+      "title": "Husserl, Edmund"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/L_of_V_lambda+1",
-      "title": "L of V lambda+1"
+      "url": "https://neugierde.github.io/cantors-attic/Ackermann_function",
+      "title": "Ackermann function"
     },
     "oeis": {
-      "url": "https://oeis.org/A376084",
-      "title": "Number of cryptarithmically unique primes with n decimal digits."
+      "url": "https://oeis.org/A064692",
+      "title": "Total number of holes in decimal expansion of the number n, assuming 4 has 1 hole."
     }
   }
 }
