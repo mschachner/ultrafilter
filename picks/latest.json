@@ -1,25 +1,43 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "artwork": {
-    "wikidata": "Q16487556",
-    "title": "Ad Parnassum"
+    "wikidata": "Q17492818",
+    "title": "The Small Meadows at By, Stormy Weather",
+    "interest": "implandscape"
   },
   "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Parabolic_subgroup_of_a_reflection_group",
+        "title": "Parabolic subgroup of a reflection group",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ocelot",
+        "title": "Ocelot",
+        "topic": "sci"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Skull_Tower",
+        "title": "Skull Tower",
+        "topic": "arthist"
+      }
+    ],
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/monoidal+category+with+diagonals",
-      "title": "monoidal category with diagonals"
+      "url": "https://ncatlab.org/nlab/show/fibration+fibered+in+groupoids",
+      "title": "fibration fibered in groupoids"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/husserl/",
-      "title": "Husserl, Edmund"
+      "url": "https://plato.stanford.edu/entries/wittgenstein-mathematics/",
+      "title": "Wittgenstein, Ludwig: philosophy of mathematics"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Ackermann_function",
-      "title": "Ackermann function"
+      "url": "https://neugierde.github.io/cantors-attic/Ordinal",
+      "title": "Ordinal"
     },
     "oeis": {
-      "url": "https://oeis.org/A064692",
-      "title": "Total number of holes in decimal expansion of the number n, assuming 4 has 1 hole."
+      "url": "https://oeis.org/A004999",
+      "title": "Sums of two nonnegative cubes."
     }
   }
 }

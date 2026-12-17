@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-17",
+  "title": "Three albums for 17 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Michael Hedges",
+      "album": "Aerial Boundaries",
+      "year": 1984,
+      "genres": [
+        "acoustic guitar",
+        "new age"
+      ],
+      "spotify_url": "https://open.spotify.com/album/2hgrTinAeHSNaSPzLFoamH",
+      "link_is_search": false,
+      "blurb": "Michael Hedges (1953–1997) was an American steel-string guitarist whose two-handed tapping, harmonics and altered tunings reshaped what solo acoustic guitar could sound like. Aerial Boundaries, his second album for Windham Hill after Breakfast in the Field (1981), was produced by label founder Will Ackerman and recorded almost entirely as solo guitar on a 1971 Martin D-28; alongside originals such as the title track and \"Ménage à Trois\" it includes an instrumental reading of Neil Young's \"After the Gold Rush\". Hedges began singing on his next record, Watching My Life Go By (1985).",
+      "reception": "It was nominated for Best Engineered Recording – Non-Classical at the 27th Annual Grammy Awards, and AllMusic rates it five stars."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Tom Misch & Yussef Dayes",
+      "album": "What Kinda Music",
+      "year": 2020,
+      "genres": [
+        "neo-soul",
+        "acid jazz"
+      ],
+      "spotify_url": "https://open.spotify.com/album/6iOCv7oGL5sGi2aVnRz2BI",
+      "link_is_search": false,
+      "blurb": "A one-off collaboration between South London guitarist-singer-producer Tom Misch and drummer Yussef Dayes, formerly half of the jazz duo Yussef Kamaal. The two met at the launch party for Misch's 2018 debut Geography and built the record from jam sessions, some fully improvised, pairing Misch's R&B melodies with Dayes's looser, jazz-rooted drumming and touches of psychedelia, hip-hop and electronica. It came out in April 2020 on Misch's Beyond the Groove label through Blue Note.",
+      "reception": "It reached No. 4 on the UK Albums Chart, Misch's highest-charting album and Dayes's first chart appearance, and holds a Metacritic score of 71 (\"generally favorable\")."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Kraftwerk",
+      "album": "Computer World",
+      "year": 1981,
+      "genres": [
+        "synth-pop",
+        "electro"
+      ],
+      "spotify_url": "https://open.spotify.com/album/2wMdhmAVCs6Es6oMTdXwLw",
+      "link_is_search": false,
+      "blurb": "Kraftwerk, the Düsseldorf group founded by Ralf Hütter and Florian Schneider, set the template for electronic pop through the 1970s. Computer World, their eighth studio album, followed The Man-Machine (1978) and turned to the spread of computers into everyday life — pocket calculators, home computers, data and surveillance — released in parallel German (Computerwelt) and English editions. Its stripped, machine-tight rhythms travelled quickly: Afrika Bambaataa drew on \"Numbers\" for \"Planet Rock\" (1982). The band would not release another album until Electric Café in 1986.",
+      "reception": "NME ranked it the second-best album of 1981, and \"Computer Love\" topped the UK Singles Chart as a double A-side in early 1982."
+    }
+  ]
+}

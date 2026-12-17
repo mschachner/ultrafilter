@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-16",
-  "title": "Three albums for 16 December",
+  "date": "2026-12-17",
+  "title": "Three albums for 17 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Nils Frahm",
-      "album": "Felt",
-      "year": 2011,
+      "artist": "Michael Hedges",
+      "album": "Aerial Boundaries",
+      "year": 1984,
       "genres": [
-        "modern classical",
-        "solo piano"
+        "acoustic guitar",
+        "new age"
       ],
-      "spotify_url": "https://open.spotify.com/album/6CeYXSqblX7zVhaPjvbRYk",
+      "spotify_url": "https://open.spotify.com/album/2hgrTinAeHSNaSPzLFoamH",
       "link_is_search": false,
-      "blurb": "Berlin-based composer and pianist Nils Frahm made Felt by laying felt over his piano's strings, a fix he first used to soften the sound for playing late at night and then kept for its muted, close-up tone. Microphones placed inside the instrument let the hammers, pedals and room noise become part of the texture. Released by Erased Tapes in October 2011, it sits between Unter/Über (2010) and Spaces (2013), before the larger synth-and-ensemble records such as All Melody (2018).",
-      "reception": "It holds a Metacritic score of 87 from five reviews, with Drowned in Sound giving it 9/10 and PopMatters 8/10."
+      "blurb": "Michael Hedges (1953–1997) was an American steel-string guitarist whose two-handed tapping, harmonics and altered tunings reshaped what solo acoustic guitar could sound like. Aerial Boundaries, his second album for Windham Hill after Breakfast in the Field (1981), was produced by label founder Will Ackerman and recorded almost entirely as solo guitar on a 1971 Martin D-28; alongside originals such as the title track and \"Ménage à Trois\" it includes an instrumental reading of Neil Young's \"After the Gold Rush\". Hedges began singing on his next record, Watching My Life Go By (1985).",
+      "reception": "It was nominated for Best Engineered Recording – Non-Classical at the 27th Annual Grammy Awards, and AllMusic rates it five stars."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Drugdealer",
-      "album": "Raw Honey",
-      "year": 2019,
+      "artist": "Tom Misch & Yussef Dayes",
+      "album": "What Kinda Music",
+      "year": 2020,
       "genres": [
-        "soft rock",
-        "psychedelic pop"
+        "neo-soul",
+        "acid jazz"
       ],
-      "spotify_url": "https://open.spotify.com/album/5kNlXRgH4imZfk8MciMwAA",
+      "spotify_url": "https://open.spotify.com/album/6iOCv7oGL5sGi2aVnRz2BI",
       "link_is_search": false,
-      "blurb": "Drugdealer is the Los Angeles project of Michael Collins, who came out of lo-fi tape experiments before turning to a lush, Laurel Canyon-style 1970s sound on the debut The End of Comedy (2016). Raw Honey, released by Mexican Summer in April 2019, is the second album: nine songs engineered by Mac DeMarco, with Weyes Blood returning on \"Honey\" and Harley and the Hummingbirds on \"Lonely\". A third album, Hiding in Plain Sight, followed in 2022.",
-      "reception": "Reviews were mostly favourable: NME and DIY each scored it 4/5 and Pitchfork 7.4, while The Line of Best Fit (6/10) called it derivative but accomplished."
+      "blurb": "A one-off collaboration between South London guitarist-singer-producer Tom Misch and drummer Yussef Dayes, formerly half of the jazz duo Yussef Kamaal. The two met at the launch party for Misch's 2018 debut Geography and built the record from jam sessions, some fully improvised, pairing Misch's R&B melodies with Dayes's looser, jazz-rooted drumming and touches of psychedelia, hip-hop and electronica. It came out in April 2020 on Misch's Beyond the Groove label through Blue Note.",
+      "reception": "It reached No. 4 on the UK Albums Chart, Misch's highest-charting album and Dayes's first chart appearance, and holds a Metacritic score of 71 (\"generally favorable\")."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Gal Costa",
-      "album": "Gal Costa",
-      "year": 1969,
+      "artist": "Kraftwerk",
+      "album": "Computer World",
+      "year": 1981,
       "genres": [
-        "tropicália",
-        "MPB"
+        "synth-pop",
+        "electro"
       ],
-      "spotify_url": "https://open.spotify.com/album/5ZVLLME05cmciSZz4IGcZu",
+      "spotify_url": "https://open.spotify.com/album/2wMdhmAVCs6Es6oMTdXwLw",
       "link_is_search": false,
-      "blurb": "Gal Costa (1945–2022) was one of Brazil's defining singers and a central voice of Tropicália, the late-1960s movement led by Caetano Veloso and Gilberto Gil. After the bossa nova-leaning Domingo (1967, shared with Veloso) and her part on the manifesto LP Tropicália: ou Panis et Circencis (1968), this was her first solo album, produced by Manoel Barenbein for Philips. Veloso wrote much of it, including \"Não Identificado\", \"Baby\" and \"Divino, Maravilhoso\" (with Gil), alongside songs by Jorge Ben, Tom Zé and Roberto and Erasmo Carlos. A second, more psychedelic album, Gal, followed later the same year.",
-      "reception": "Rolling Stone Brasil ranked it the 80th greatest Brazilian album of all time, and AllMusic rates it five stars."
+      "blurb": "Kraftwerk, the Düsseldorf group founded by Ralf Hütter and Florian Schneider, set the template for electronic pop through the 1970s. Computer World, their eighth studio album, followed The Man-Machine (1978) and turned to the spread of computers into everyday life — pocket calculators, home computers, data and surveillance — released in parallel German (Computerwelt) and English editions. Its stripped, machine-tight rhythms travelled quickly: Afrika Bambaataa drew on \"Numbers\" for \"Planet Rock\" (1982). The band would not release another album until Electric Café in 1986.",
+      "reception": "NME ranked it the second-best album of 1981, and \"Computer Love\" topped the UK Singles Chart as a double A-side in early 1982."
     }
   ]
 }

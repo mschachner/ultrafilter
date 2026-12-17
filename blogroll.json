@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T10:14:10.569Z",
+ "updated": "2026-12-17T10:11:15.830Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -713,10 +713,13 @@
     "arts",
     "arthist"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-05",
    "addedBy": "task",
-   "note": "Group blog by working illustrators on craft, process and picture-making - fits the liked Lines and Colors drawing posts"
+   "note": "Group blog by working illustrators on craft, process and picture-making - fits the liked Lines and Colors drawing posts",
+   "archived": "2026-12-17",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "The Universe of Discourse",
@@ -1124,6 +1127,20 @@
    "added": "2026-12-16",
    "addedBy": "task",
    "note": "Independent climate and energy analyst Ketan Joshi's personal blog - data-driven pieces on clean energy, tech emissions and greenwashing, posting every few weeks"
+  },
+  {
+   "name": "Art Blart",
+   "author": "Marcus Bunyan",
+   "site": "https://artblart.com",
+   "feed": "https://artblart.com/feed/",
+   "topics": [
+    "arthist",
+    "arts"
+   ],
+   "status": "active",
+   "added": "2026-12-17",
+   "addedBy": "task",
+   "note": "Melbourne artist Marcus Bunyan's long-running blog of exhibition write-ups, strong on photography and art history"
   }
  ]
 }
