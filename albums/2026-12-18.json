@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-18",
+  "title": "Three albums for 18 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "John Scofield",
+      "album": "A Go Go",
+      "year": 1998,
+      "genres": [
+        "jazz-funk",
+        "soul jazz"
+      ],
+      "spotify_url": "https://open.spotify.com/album/3FC4qyLwPcRfnhq6nxyznE",
+      "link_is_search": false,
+      "blurb": "John Scofield came up in the 1970s alongside Billy Cobham and Charles Mingus and spent 1982–85 in Miles Davis's electric band before building a long solo career on Blue Note and Verve. A Go Go, recorded in New York for Verve with Medeski Martin & Wood — John Medeski on organ, Wurlitzer and clavinet, Chris Wood on bass, Billy Martin on drums — was his first collaboration with the trio. All ten tunes are Scofield originals, and the record opened the groove-centred, jam-band-friendly phase he continued on Bump and Überjam; he and the trio reunited for Out Louder in 2006.",
+      "reception": "All About Jazz gave it four and a half stars and AllMusic four, while The Penguin Guide to Jazz Recordings awarded three and a half."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Kishi Bashi",
+      "album": "151a",
+      "year": 2012,
+      "genres": [
+        "indie pop",
+        "chamber pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/2dzjjarlfEuvS2EwklRNdb",
+      "link_is_search": false,
+      "blurb": "Kishi Bashi is Kaoru Ishibashi, a Seattle-born, Virginia-raised violinist who studied film scoring at Berklee, fronted the New York electronic-rock band Jupiter One, and played violin for Regina Spektor and of Montreal before going solo. 151a, his debut, was partly funded through Kickstarter, self-produced mostly in Norfolk, Virginia, and released on Joyful Noise; its nine songs are built from the violin and voice he loops live in his solo shows. The title echoes the Japanese phrase ichi-go ichi-e, \"one time, one meeting\". It was followed by Lighght (2014), Sonderlust (2016), Omoiyari (2019) and Kantos (2024).",
+      "reception": "It holds a Metacritic score of 77 from seven reviews, and its song \"Bright Whites\" was named one of NPR Music's 100 Favorite Songs of 2012 before soundtracking a Windows 8 commercial."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Labi Siffre",
+      "album": "Remember My Song",
+      "year": 1975,
+      "genres": [
+        "soul",
+        "singer-songwriter"
+      ],
+      "spotify_url": "https://open.spotify.com/album/1wTqD7FSQ8XgKPy8xBUaEV",
+      "link_is_search": false,
+      "blurb": "Labi Siffre is a London-born singer-songwriter whose early-1970s hits included \"It Must Be Love\", later a bigger hit for Madness, and who returned in 1987 with the anti-apartheid anthem \"(Something Inside) So Strong\". Remember My Song, his fifth album and the first of two he released in 1975 (the other was Happy), came out on Pye International and was co-produced by session guitarist Big Jim Sullivan and Derek Lawrence. Siffre wrote or co-wrote everything except \"Old Time Song\", by Chas Hodges and Dave Peacock — the future Chas & Dave, who also played on the sessions.",
+      "reception": "It did not chart on release and stayed obscure until Eminem and Dr. Dre built 1999's \"My Name Is\" on the opening track \"I Got The...\" (Jay-Z had sampled it in 1997), which led to a 2006 reissue; AllMusic rates it three and a half stars."
+    }
+  ]
+}
