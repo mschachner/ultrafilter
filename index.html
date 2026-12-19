@@ -1,0 +1,2371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Keeps this page out of search results. Note: it does NOT make the page
+     private — anyone with the URL can still read it. Do not add a robots.txt
+     "Disallow" rule for this path: that would stop crawlers from fetching the
+     page, which means they'd never see this noindex tag and could still list
+     the bare URL if they found a link to it. -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<title>Ultrafilter</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- KaTeX typesets the TeX in the wiki tabs whose sources write it (wikis.json
+     flags them `math`). Deferred: the page renders without it, showing the
+     TeX source, and ufMathReady() renders the wiki section again once the
+     auto-render script has run. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.18.7/dist/katex.min.css"
+      integrity="sha384-JctiRyLzXCrSoOOzFlSoWLdyzQl7OrrRnhyeBmzB6ZWtcjccUyc8lCQJqIbs3uQX" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.18.7/dist/katex.min.js"
+        integrity="sha384-+7Keh381hSkXmXqnjC0JBM/kzsN6TFj+wMKychSLjTvJ8/0ElMde2uKl8i6p6Buj" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.18.7/dist/contrib/auto-render.min.js"
+        integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz" crossorigin="anonymous"
+        onload="window.ufMathReady && window.ufMathReady()"></script>
+<script>
+  // Apply the stored theme before first paint so there is no flash. Values
+  // saved by the old single-mode themes ("slate", ...) map onto the same
+  // family; with nothing saved, the system light/dark preference decides.
+  try {
+    const legacyDark = ["slate", "console", "nocturne"];
+    const f = localStorage.getItem("ultrafilter:theme") || "broadsheet";
+    let m = localStorage.getItem("ultrafilter:mode");
+    if (!m) m = legacyDark.includes(f) ? "dark"
+      : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = `${f}-${m}`;
+  } catch {}
+</script>
+<style>
+  /* ------------------------------- themes -------------------------------
+     Fourteen theme families, each with a light and a dark variant. The
+     palette button in the masthead picks the family, a Light/Dark switch
+     picks the mode, and both persist in this browser (a first visit follows
+     the system preference). Broadsheet light is the default and the :root
+     fallback. Fonts are set once per family via the prefix selector; some
+     families lay a faint tiling texture from transparenttextures.com over
+     the ground colour — if the texture fails to load, the plain colour
+     simply shows. */
+  :root {                                    /* Broadsheet — cream newsprint */
+    --bg: #F7F3EB; --ink: #20262B; --muted: #6B7278; --faint: #9AA1A6;
+    --line: #E0D9CB; --hover: #EFEAE0; --accent: #4756A8; --ok: #557A33; --fail: #A33B2E;
+    --texture: none; color-scheme: light;
+    --display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --body: Seravek, "Gill Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --mono: "SF Mono", Menlo, Consolas, monospace;
+  }
+  html[data-theme$="-dark"] { color-scheme: dark; }
+  html[data-theme="broadsheet-dark"] {       /* the same newsroom, after close */
+    --bg: #231F19; --ink: #E9E2D3; --muted: #A79E8D; --faint: #6F6759;
+    --line: #3A3429; --hover: #2B2620; --accent: #9AA9E2; --ok: #9CBB80; --fail: #DB9384;
+  }
+
+  html[data-theme^="preprint"] {             /* Preprint — LaTeX manners */
+    --display: Baskerville, "Libre Baskerville", "Times New Roman", Georgia, serif;
+    --body: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+    --mono: "Courier New", Courier, monospace;
+  }
+  html[data-theme="preprint-light"] {
+    --bg: #FEFEFC; --ink: #1B1B1F; --muted: #5F6268; --faint: #9B9EA4;
+    --line: #E5E4DF; --hover: #F1F0EB; --accent: #3A5BA0; --ok: #46783A; --fail: #A63B2E;
+  }
+  html[data-theme="preprint-dark"] {
+    --bg: #1E1D1A; --ink: #E7E4DB; --muted: #9E9B91; --faint: #6B6960;
+    --line: #343330; --hover: #272622; --accent: #90A6D8; --ok: #93B57E; --fail: #D08D7E;
+  }
+
+  html[data-theme^="gallery"] {              /* Gallery — catalogue sans */
+    --display: Optima, Candara, "Gill Sans", "Segoe UI", sans-serif;
+    --body: "Avenir Next", Avenir, "Helvetica Neue", Helvetica, sans-serif;
+    --mono: "SF Mono", Menlo, Consolas, monospace;
+  }
+  html[data-theme="gallery-light"] {
+    --bg: #FAFAF7; --ink: #26282B; --muted: #6F747B; --faint: #A2A6AB;
+    --line: #E4E3DE; --hover: #F0EFEA; --accent: #497A8A; --ok: #5B8046; --fail: #B0503F;
+  }
+  html[data-theme="gallery-dark"] {
+    --bg: #212426; --ink: #E2E2DD; --muted: #9CA1A6; --faint: #686D72;
+    --line: #35383B; --hover: #292C2E; --accent: #88B0C0; --ok: #9FBE85; --fail: #D6907F;
+  }
+
+  html[data-theme^="moss"] {                 /* Moss — forest floor */
+    --display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --body: Seravek, "Gill Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --mono: "SF Mono", Menlo, Consolas, monospace;
+  }
+  html[data-theme="moss-light"] {
+    --bg: #EFF1E5; --ink: #2B3327; --muted: #68715F; --faint: #979D8C;
+    --line: #D9DDC8; --hover: #E5E8D6; --accent: #5B7C45; --ok: #557A33; --fail: #A6513A;
+    --texture: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+  }
+  html[data-theme="moss-dark"] {
+    --bg: #1E231B; --ink: #DEE3D0; --muted: #A3AB94; --faint: #6F7764;
+    --line: #343B2C; --hover: #262C21; --accent: #A3C284; --ok: #9CBB80; --fail: #D08D7E;
+    --texture: url("https://www.transparenttextures.com/patterns/black-felt.png");
+  }
+
+  html[data-theme^="flax"] {                 /* Flax — oat, wool, and linen */
+    --display: "Palatino Linotype", Palatino, Georgia, serif;
+    --body: "Gill Sans", Seravek, "Segoe UI", system-ui, sans-serif;
+    --mono: Menlo, Consolas, monospace;
+  }
+  html[data-theme="flax-light"] {
+    --bg: #F6F1E6; --ink: #3A342A; --muted: #7B7263; --faint: #A69E8D;
+    --line: #E3DCC9; --hover: #EEE8D9; --accent: #7C6636; --ok: #5E7A38; --fail: #A6513A;
+    --texture: url("https://www.transparenttextures.com/patterns/light-wool.png");
+  }
+  html[data-theme="flax-dark"] {
+    --bg: #221F19; --ink: #E6E0D1; --muted: #A89E8C; --faint: #736C5C;
+    --line: #393326; --hover: #2A261F; --accent: #CCAA6C; --ok: #9CBB80; --fail: #D08D7E;
+    --texture: url("https://www.transparenttextures.com/patterns/black-linen.png");
+  }
+
+  html[data-theme^="clay"] {                 /* Clay — terracotta and umber */
+    --display: "Hoefler Text", "Palatino Linotype", Palatino, Georgia, serif;
+    --body: Seravek, "Gill Sans", "Segoe UI", system-ui, sans-serif;
+    --mono: Menlo, Consolas, monospace;
+  }
+  html[data-theme="clay-light"] {
+    --bg: #F7EDE2; --ink: #3C2C23; --muted: #826859; --faint: #AE9B8D;
+    --line: #E8D8C7; --hover: #F0E3D4; --accent: #B3593B; --ok: #6B8047; --fail: #A33B2E;
+    --texture: url("https://www.transparenttextures.com/patterns/arches.png");
+  }
+  html[data-theme="clay-dark"] {
+    --bg: #261C15; --ink: #EBDFD2; --muted: #B09A8A; --faint: #7C6A5C;
+    --line: #402F25; --hover: #2F231C; --accent: #DE9471; --ok: #A3BC85; --fail: #E09A88;
+    --texture: url("https://www.transparenttextures.com/patterns/dark-leather.png");
+  }
+
+  html[data-theme^="tidepool"] {             /* Tidepool — sea glass and kelp */
+    --display: Optima, Candara, "Gill Sans", "Segoe UI", sans-serif;
+    --body: "Avenir Next", Avenir, "Helvetica Neue", Helvetica, sans-serif;
+    --mono: "SF Mono", Menlo, Consolas, monospace;
+  }
+  html[data-theme="tidepool-light"] {
+    --bg: #E9F0EC; --ink: #223732; --muted: #5E736D; --faint: #8FA19B;
+    --line: #D2DED7; --hover: #DEE8E2; --accent: #337568; --ok: #4C7A55; --fail: #A6513A;
+    --texture: url("https://www.transparenttextures.com/patterns/wavecut.png");
+  }
+  html[data-theme="tidepool-dark"] {
+    --bg: #16211E; --ink: #D8E2DC; --muted: #93A69F; --faint: #64756E;
+    --line: #2A3832; --hover: #1F2B27; --accent: #7FB5A8; --ok: #93BC93; --fail: #D08D7E;
+    --texture: url("https://www.transparenttextures.com/patterns/dark-fish-skin.png");
+  }
+
+  html[data-theme^="dune"] {                 /* Dune — warm sand, long light */
+    --display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --body: "Avenir Next", Avenir, Seravek, "Helvetica Neue", sans-serif;
+    --mono: Menlo, Consolas, monospace;
+  }
+  html[data-theme="dune-light"] {
+    --bg: #F5ECDB; --ink: #453729; --muted: #85735B; --faint: #AE9F87;
+    --line: #E5D8C0; --hover: #EEE4CF; --accent: #9A7130; --ok: #6E7F3C; --fail: #A6432E;
+    --texture: url("https://www.transparenttextures.com/patterns/sandpaper.png");
+  }
+  html[data-theme="dune-dark"] {
+    --bg: #251E14; --ink: #EAE1CD; --muted: #AC9F84; --faint: #786C57;
+    --line: #3C3324; --hover: #2D261B; --accent: #DAB56B; --ok: #A9BC80; --fail: #DB9384;
+    --texture: url("https://www.transparenttextures.com/patterns/black-paper.png");
+  }
+
+  html[data-theme^="cartographer"] {         /* Cartographer — the map room */
+    --display: Baskerville, "Hoefler Text", "Times New Roman", Georgia, serif;
+    --body: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+    --mono: "Courier New", Courier, monospace;
+  }
+  html[data-theme="cartographer-light"] {
+    --bg: #F2E9D7; --ink: #3B3123; --muted: #7C6F57; --faint: #A89C83;
+    --line: #E0D3B8; --hover: #EAE0CA; --accent: #9C4A38; --ok: #5F7A3C; --fail: #A33B2E;
+    --texture: url("https://www.transparenttextures.com/patterns/cartographer.png");
+  }
+  html[data-theme="cartographer-dark"] {
+    --bg: #1F242A; --ink: #E2DECD; --muted: #A1A08D; --faint: #6E7061;
+    --line: #343B43; --hover: #282E35; --accent: #CBA260; --ok: #9CBB80; --fail: #DB9384;
+    --texture: url("https://www.transparenttextures.com/patterns/black-thread.png");
+  }
+
+  html[data-theme^="observatory"] {          /* Observatory — dawn sky, star chart */
+    --display: "New York", ui-serif, Georgia, serif;
+    --body: system-ui, -apple-system, "Helvetica Neue", sans-serif;
+    --mono: "SF Mono", Menlo, Consolas, monospace;
+  }
+  html[data-theme="observatory-light"] {
+    --bg: #EDF1F7; --ink: #232837; --muted: #626B7F; --faint: #969DAE;
+    --line: #D7DEE9; --hover: #E2E7F0; --accent: #47539D; --ok: #4F7A3F; --fail: #A84636;
+  }
+  html[data-theme="observatory-dark"] {
+    --bg: #151826; --ink: #DCDEE8; --muted: #9BA0B3; --faint: #676D82;
+    --line: #2B2F43; --hover: #1D2132; --accent: #D9B75E; --ok: #98BC7D; --fail: #DB9384;
+    --texture: url("https://www.transparenttextures.com/patterns/stardust.png");
+  }
+
+  html[data-theme^="slate"] {                /* Slate — the ring palette's blue */
+    --display: "New York", ui-serif, Georgia, serif;
+    --body: system-ui, -apple-system, "Helvetica Neue", sans-serif;
+    --mono: "SF Mono", Menlo, Consolas, monospace;
+  }
+  html[data-theme="slate-light"] {
+    --bg: #EDF0F4; --ink: #232A33; --muted: #606B77; --faint: #96A0AB;
+    --line: #D7DDE4; --hover: #E2E7ED; --accent: #43619E; --ok: #4F7A3F; --fail: #A84636;
+  }
+  html[data-theme="slate-dark"] {
+    --bg: #242B34; --ink: #E6E1D5; --muted: #9AA2AC; --faint: #67707B;
+    --line: #3A434F; --hover: #2C3541; --accent: #98ABDC; --ok: #98BC7D; --fail: #DB9384;
+  }
+
+  html[data-theme^="nocturne"] {             /* Nocturne — plum, dusk and dawn */
+    --display: "Hoefler Text", "Palatino Linotype", Palatino, Georgia, serif;
+    --body: Seravek, "Gill Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --mono: Menlo, Consolas, monospace;
+  }
+  html[data-theme="nocturne-light"] {
+    --bg: #F5F0F4; --ink: #342C38; --muted: #7C7182; --faint: #A99FAE;
+    --line: #E4DAE2; --hover: #ECE3EA; --accent: #8A5878; --ok: #5B8046; --fail: #A9503F;
+  }
+  html[data-theme="nocturne-dark"] {
+    --bg: #221E26; --ink: #E9E2D8; --muted: #A79DAC; --faint: #746B79;
+    --line: #37313E; --hover: #2B2531; --accent: #C39FB4; --ok: #9CBB80; --fail: #D68D7E;
+  }
+
+  html[data-theme^="console"] {              /* Console — everything mono */
+    --display: "SF Mono", Menlo, Consolas, monospace;
+    --body: "SF Mono", Menlo, Consolas, monospace;
+    --mono: "SF Mono", Menlo, Consolas, monospace;
+  }
+  html[data-theme="console-light"] {
+    --bg: #F2F1E8; --ink: #30372D; --muted: #6E7669; --faint: #9BA294;
+    --line: #DBDCCD; --hover: #E8E8DB; --accent: #4C7A3F; --ok: #4C7A3F; --fail: #A6503C;
+  }
+  html[data-theme="console-dark"] {
+    --bg: #17191B; --ink: #D6D3C9; --muted: #8E9296; --faint: #5C6165;
+    --line: #2B2E31; --hover: #202326; --accent: #93B383; --ok: #93B383; --fail: #CD8B7C;
+  }
+
+  html[data-theme^="zine"] {                 /* Zine — risograph duotone */
+    --display: Futura, "Avenir Next", "Century Gothic", "Gill Sans", sans-serif;
+    --body: "Avenir Next", Avenir, "Helvetica Neue", Helvetica, sans-serif;
+    --mono: "SF Mono", Menlo, Consolas, monospace;
+  }
+  html[data-theme="zine-light"] {
+    --bg: #FAF6EE; --ink: #232244; --muted: #5F5F7B; --faint: #9A9AB1;
+    --line: #E4E0D1; --hover: #F0EBDE; --accent: #2C50C8; --ok: #3F8A4F; --fail: #C24634;
+    --texture: url("https://www.transparenttextures.com/patterns/noisy.png");
+  }
+  html[data-theme="zine-dark"] {
+    --bg: #191A26; --ink: #E6E4EC; --muted: #A2A0B7; --faint: #6E6C83;
+    --line: #2F3043; --hover: #222331; --accent: #E87A9E; --ok: #7FBE8A; --fail: #D97A5F;
+    --texture: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { font-size: 16px; }
+  body {
+    background: var(--bg);
+    background-image: var(--texture);
+    color: var(--ink);
+    font-family: var(--body);
+    line-height: 1.5;
+    padding: 2.5rem 2rem 5rem;
+  }
+  .cols { display: flex; gap: 3rem; align-items: flex-start; }
+  .main { flex: 1 1 46rem; min-width: 0; max-width: 46rem; }
+  .rail { flex: 1 1 36rem; min-width: 0; }
+
+  header { border-bottom: 3px double var(--ink); padding-bottom: .5rem; }
+  .mast-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem 2rem; }
+  h1 { font-family: var(--display); font-weight: 400; font-size: 2.35rem; letter-spacing: .01em; line-height: 1.15; }
+
+  button {
+    font-family: var(--body); font-size: .8rem; color: var(--ink);
+    background: none; border: 1px solid var(--line); border-radius: 999px;
+    padding: .3rem .85rem; cursor: pointer;
+  }
+  button:hover { background: var(--hover); }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* ------------------------------ weather ------------------------------ */
+  #weather { display: none; align-items: flex-end; flex-wrap: wrap; gap: .5rem 1.5rem; margin-left: auto; }
+  #weather.on { display: flex; }
+  .wx-now { display: flex; align-items: center; gap: .6rem; }
+  .wx-now .ticon { width: 1.4rem; height: 1.4rem; color: var(--muted); }
+  .wx-temp { font-family: var(--display); font-size: 1.55rem; line-height: 1; }
+  .wx-desc { font-size: .76rem; color: var(--muted); line-height: 1.3; }
+  /* Two lines per day — day + icon, then temps — so the type stays readable
+     while the strip fits inside the masthead title's height. */
+  .wx-days { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+  .wx-day { text-align: center; line-height: 1.25; }
+  .wx-day .d { font-family: var(--mono); font-size: .66rem; letter-spacing: .05em;
+               text-transform: uppercase; color: var(--muted);
+               display: flex; align-items: center; justify-content: center; gap: .3rem; }
+  .wx-day .ticon { width: .95rem; height: .95rem; color: var(--muted); }
+  .wx-day .t { font-family: var(--mono); font-size: .8rem; }
+  .wx-day .t .lo { color: var(--faint); }
+  .wx-day .p { font-family: var(--mono); font-size: .7rem; color: var(--accent); }
+
+  /* --------------------------- daily sections --------------------------- */
+  .klabel { font-family: var(--mono); font-size: .66rem; letter-spacing: .09em;
+            text-transform: uppercase; color: var(--muted); }
+  /* Long extracts are folded to --lines lines, never cut: when one overflows,
+     fitClamps() adds a "show more" toggle after it so the whole text is
+     readable in place. Nothing is ellipsized. */
+  .clamp { max-height: calc(var(--lines, 5) * 1lh); overflow: hidden; }   /* a clean cut at a line, no ellipsis */
+  .clamp.open { max-height: none; overflow: visible; }
+  .more { display: inline-block; font-family: var(--mono); font-size: .66rem; letter-spacing: .09em;
+          text-transform: uppercase; color: var(--muted); background: none; border: none;
+          border-bottom: 1px solid transparent; border-radius: 0; padding: 0; margin-top: .3rem; }
+  .more:hover { background: none; color: var(--ink); border-bottom-color: var(--ink); }
+
+  /* Typeset TeX. KaTeX's default 1.21em is matched to Computer Modern body
+     text and runs large against these faces. Display math wider than its
+     column scrolls sideways rather than overflowing the page. */
+  .katex { font-size: 1.1em; }
+  .katex-display { margin: .35em 0; overflow-x: auto; overflow-y: hidden; }
+  /* In a folded extract, display math runs inline, so the fold still cuts
+     between lines; opened, it is set on its own line as the source wrote it. */
+  .clamp:not(.open) .katex-display { display: inline; margin: 0; overflow: visible; }
+  .clamp:not(.open) .katex-display > .katex,
+  .clamp:not(.open) .katex-display > .katex > .katex-html { display: inline; }
+
+  #albums-sec, #wiki-sec, #art-sec { display: none; }
+  #albums-sec.on, #wiki-sec.on, #art-sec.on { display: block; }
+
+  /* ------------------------------ artwork ------------------------------- */
+  /* The 34rem cap mirrors .art-img's: as a flex item the button's
+     fit-content width is computed before the image's percentage max-width
+     can resolve, so without its own cap a wide landscape would leave the
+     button (and the row's wrap math) hundreds of pixels too wide. */
+  .art-btn { display: block; width: fit-content; max-width: min(100%, 34rem);
+             padding: 0; margin: 0;
+             border: none; background: none; cursor: zoom-in; border-radius: .4rem; }
+  /* Bounded in both directions: a landscape stops at 34rem wide, a portrait
+     at 26rem tall, and either fits the rail on narrow screens. The full-size
+     view is one click away in the lightbox. */
+  .art-img { display: block; width: auto; height: auto;
+             max-width: min(100%, 34rem); max-height: 26rem; border-radius: .4rem;
+             border: 1px solid var(--line); background: var(--hover); }
+  @media (prefers-reduced-motion: no-preference) {
+    .art-img { transition: transform .15s ease, box-shadow .15s ease; }
+  }
+  .art-btn:hover { background: none; }
+  .art-btn:hover .art-img, .art-btn:focus-visible .art-img {
+    transform: scale(1.01); box-shadow: 0 .35rem 1rem rgba(20, 24, 28, .35); }
+  /* The figure is a wrapping flex row, so the text places itself: when the
+     image leaves at least 14rem of the rail free — a portrait or square
+     work, or any work on a wide screen — the caption sits beside it like a
+     gallery label; otherwise it wraps to sit below the image, as before.
+     The max-width keeps the measure readable when the rail is very wide. */
+  .art { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .65rem 1.9rem; }
+  .art-caption { flex: 1 1 14rem; min-width: 0; max-width: 34rem; }
+  .art-title { font-family: var(--display); font-size: 1.2rem; line-height: 1.3; }
+  .art-title a { color: var(--ink); text-decoration: none; }
+  .art-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .art-year { font-style: normal; font-size: .9rem; color: var(--muted); }
+  .art-byline { font-size: .84rem; color: var(--muted); margin-top: .15rem; }
+  .art-byline a { color: var(--muted); }
+  .art-byline a:hover { color: var(--ink); }
+  .art-extract { font-size: .88rem; line-height: 1.5; margin-top: .7rem; --lines: 6; }
+  .art-extract.artist { --lines: 4; margin-top: .55rem; }
+  /* The section runs headerless: a quiet control row sits above the plate —
+     interest label, the date when it isn't today's, and the reroll die. */
+  .art-top { display: flex; align-items: center; gap: .75rem; margin: 2.4rem 0 .55rem; }
+  .art-ctls { margin-left: auto; display: inline-flex; align-items: center; gap: .3rem; }
+  .art-date { font-family: var(--mono); font-size: .72rem; letter-spacing: .04em;
+              color: var(--muted); }
+
+  /* Each card sits on its category's colour; all type on it runs cream. */
+  .albums { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: stretch; }
+  .album { flex: 1 1 10rem; min-width: 10rem; max-width: 22rem;
+           background: var(--acc, var(--hover)); color: #F0EBE1;
+           border-radius: .5rem; padding: 1rem 1.1rem; }
+  .album .klabel { color: rgba(240, 235, 225, .8); }
+  .cover-btn { display: block; width: 100%; padding: 0; margin: 0 0 .7rem; border: none;
+               border-radius: .35rem; background: none; cursor: zoom-in; }
+  .album-cover { display: block; width: 100%; aspect-ratio: 1; object-fit: cover;
+                 border-radius: .35rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .album-cover { transition: transform .15s ease, box-shadow .15s ease; }
+  }
+  .cover-btn:hover { background: none; }
+  .cover-btn:hover .album-cover, .cover-btn:focus-visible .album-cover {
+    transform: scale(1.02); box-shadow: 0 .35rem 1rem rgba(20, 24, 28, .35); }
+  .album-head { margin: .35rem 0 .1rem; font-family: var(--display); font-size: 1.05rem; line-height: 1.3; }
+  .album-head a { color: #F0EBE1; text-decoration: none; }
+  .album-head a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .album-year { color: rgba(240, 235, 225, .75); font-size: .85rem; }
+  .album-genres { font-family: var(--mono); font-size: .68rem; color: rgba(240, 235, 225, .85); margin-bottom: .5rem; }
+  .album p { font-size: .84rem; line-height: 1.45; }
+  .album .reception { margin-top: .5rem; color: rgba(240, 235, 225, .82); }
+  .srch { font-family: var(--mono); font-size: .62rem; color: rgba(240, 235, 225, .6); margin-left: .3rem; }
+  .crate-link { display: inline-block; margin-top: .9rem; font-family: var(--mono);
+                font-size: .72rem; letter-spacing: .05em; text-transform: uppercase;
+                color: var(--muted); text-decoration: none; }
+  .crate-link:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+  /* ------------------------- cover lightbox ------------------------- */
+  #lightbox { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column;
+              align-items: center; justify-content: center; gap: 1rem;
+              background: rgba(32, 38, 43, .35);
+              -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  #lightbox[hidden] { display: none; }
+  #lightbox .lb-art { width: min(76vmin, 40rem); aspect-ratio: 1; border-radius: .5rem;
+                      object-fit: cover; box-shadow: 0 1.5rem 4rem rgba(20, 24, 28, .5); }
+  /* Paintings aren't square: the artwork view keeps the true aspect ratio. */
+  #lightbox .lb-art.contain { width: auto; max-width: min(92vw, 62rem); max-height: 80vh;
+                              aspect-ratio: auto; object-fit: contain; }
+  #lightbox figure, #lb-stage { display: contents; }
+  #lightbox figcaption { font-family: var(--display); font-size: 1.05rem; color: #F7F3EB;
+                         text-shadow: 0 1px 8px rgba(20, 24, 28, .6); text-align: center;
+                         padding: 0 1rem; }
+  #lb-close { position: fixed; top: 1.1rem; right: 1.25rem; width: 2.6rem; height: 2.6rem;
+              border: none; border-radius: 999px; background: rgba(32, 38, 43, .55);
+              color: #F0EBE1; font-size: 1.35rem; line-height: 1; cursor: pointer; }
+  #lb-close:hover { background: rgba(32, 38, 43, .8); }
+
+  .reroll { border: none; border-radius: .35rem; background: none; padding: .15rem;
+            color: var(--muted); line-height: 0; }
+  .reroll:hover { color: var(--ink); background: var(--hover); }
+  .reroll svg { width: 1.05rem; height: 1.05rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .reroll.spin svg { animation: dice-roll .7s linear infinite; }
+  }
+  @keyframes dice-roll { to { transform: rotate(360deg); } }
+
+  /* The wikis section is one section with a tab strip: each tab is a lead
+     entry (title, one-line description, folded extract) beside a short
+     column of further picks — the shape the Wikipedia section always had. */
+  .wtabs { display: flex; flex-wrap: wrap; gap: .1rem 1.2rem; margin: -.4rem 0 1rem;
+           font-family: var(--mono); font-size: .68rem; letter-spacing: .09em; text-transform: uppercase; }
+  .wtab { font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--muted);
+          border: none; border-bottom: 1px solid transparent; border-radius: 0;
+          background: none; padding: .25rem 0 .2rem; }
+  .wtab:hover { background: none; color: var(--ink); }
+  .wtab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  .wtab.off { color: var(--faint); }
+  .wtab.off[aria-selected="true"] { color: var(--muted); border-bottom-color: var(--muted); }
+  .wiki { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 2rem; }
+  .wiki-note { font-size: .85rem; color: var(--muted); margin: .25rem 0 0; }
+  .tfa-extract.mono { font-family: var(--mono); font-size: .8rem; line-height: 1.6;
+                      --lines: 3; word-break: break-word; }
+  .tfa-head { display: flex; align-items: center; gap: .45rem; margin: .3rem 0 .05rem; }
+  .tfa-title { font-family: var(--display); font-size: 1.35rem; color: var(--ink);
+               text-decoration: none; display: inline-block; }
+  .tfa-title:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .tfa-desc { font-size: .82rem; color: var(--muted); display: block; margin-bottom: .5rem; }
+  .tfa-extract { font-size: .88rem; line-height: 1.5; --lines: 5; }
+  .wpick { display: flex; gap: .6rem; padding: .45rem 0; border-top: 1px dotted var(--line);
+           align-items: baseline; }
+  .wpick:first-of-type { margin-top: .45rem; }
+  .wpick .ticon { position: relative; top: .15rem; flex: none; }
+  .wpick-main { min-width: 0; flex: 1 1 auto; }
+  .wpick .uf-heart { align-self: center; opacity: 0; }
+  .wpick:hover .uf-heart, .wpick:focus-within .uf-heart, .wpick .uf-heart[aria-pressed="true"] { opacity: 1; }
+  .wpick-title { font-family: var(--display); font-size: .98rem; color: var(--ink); text-decoration: none; }
+  .wpick-title:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .wpick-desc { display: block; font-size: .74rem; line-height: 1.4; color: var(--muted); }
+
+  /* ------------------------------ blogroll ------------------------------ */
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; }
+  .chip { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--line);
+          border-radius: 999px; background: none; padding: .35rem .9rem; font-size: .85rem; }
+  .chip .n { color: var(--muted); font-family: var(--mono); font-size: .7rem; }
+  .chip[aria-pressed="true"] { background: color-mix(in srgb, var(--ink) 10%, var(--bg));
+                               border-color: var(--muted); }
+  .chip[aria-pressed="true"] .n { color: var(--muted); }
+
+  .ticon { width: .95rem; height: .95rem; flex: none; color: var(--dot, var(--faint)); }
+
+  /* The ledger is the site footer: one line of section statuses, with the
+     per-feed detail expanding into columns below it. */
+  #ledger { margin-top: 4rem; border-top: 3px double var(--ink); padding-top: .85rem;
+            font-size: .82rem; }
+  .ledger-sections { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2.5rem; }
+  .lsec { display: inline-flex; align-items: baseline; gap: .6rem; color: var(--ink); }
+  button.lsec { font-family: var(--body); font-size: .82rem; border: none; border-radius: 0;
+                background: none; padding: 0; cursor: pointer; }
+  button.lsec:hover { background: none; text-decoration: underline; text-underline-offset: 3px; }
+  .ledger-status { font-family: var(--mono); font-size: .68rem; word-break: break-word; }
+  .ok { color: var(--ok); }
+  .fail { color: var(--fail); }
+  .dim { color: var(--faint); }
+  .lcaret { display: inline-block; font-size: .58rem; color: var(--faint);
+            margin-right: .4rem; transform: translateY(-.1em); transition: transform .12s ease; }
+  .lcaret.open { transform: rotate(90deg); }
+  .lfeeds { margin-top: .75rem; padding-top: .35rem; border-top: 1px dotted var(--line);
+            column-width: 17rem; column-gap: 2.5rem; }
+  .ledger-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .15rem .75rem;
+                padding: .3rem 0; border-bottom: 1px dotted var(--line); break-inside: avoid;
+                font-size: .78rem; }
+  .ledger-row a { color: var(--ink); }
+
+  .dateline { font-family: var(--mono); font-size: .75rem; letter-spacing: .04em;
+              color: var(--muted); margin: 2.25rem 0 .5rem; display: flex; align-items: center; gap: .75rem; }
+  .dateline::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+  .section-head { font-family: var(--display); font-weight: 400; font-size: 1.5rem;
+                  letter-spacing: .01em; color: var(--ink); margin: 2.25rem 0 .9rem;
+                  display: flex; align-items: baseline; gap: .85rem; }
+  .section-head::after { content: ""; flex: 1; border-top: 1px solid var(--line);
+                         order: 1; align-self: center; }
+  .section-head .sh-date { font-size: .95rem; font-style: italic; color: var(--muted); }
+  .section-head .dl-note { order: 2; font-family: var(--mono); font-size: .72rem;
+                           letter-spacing: .04em; color: var(--muted); }
+  .post { display: flex; gap: .75rem; padding: .55rem .5rem; border-radius: .4rem; align-items: baseline; }
+  .post:hover { background: var(--hover); }
+  .post .ticon { position: relative; top: .15rem; }
+  .post-main { min-width: 0; }
+  .post .copy { flex: none; margin-left: auto; font-size: .7rem; padding: .15rem .6rem;
+                color: var(--muted); opacity: 0; }
+  .post:hover .copy, .post:focus-within .copy { opacity: 1; }
+  .post .uf-heart { align-self: center; opacity: 0; }
+  .post:hover .uf-heart, .post:focus-within .uf-heart, .post .uf-heart[aria-pressed="true"] { opacity: 1; }
+  .post-title { font-family: var(--display); font-size: 1.05rem; color: var(--ink); text-decoration: none; }
+  .post-title:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .post-title:visited { color: var(--muted); }
+  .post-src { font-size: .78rem; color: var(--muted); margin-left: .6rem; white-space: nowrap; }
+
+  .more-wrap { margin-top: 1.25rem; }
+  #show-more { padding: .4rem 1.1rem; }
+
+  /* ---------------------------- theme picker ---------------------------- */
+  #theme-ui { position: relative; }
+  #theme-btn { border: none; background: none; padding: .3rem; border-radius: .4rem;
+               color: var(--muted); line-height: 0; }
+  #theme-btn:hover { color: var(--ink); background: var(--hover); }
+  #theme-btn svg { width: 1.35rem; height: 1.35rem; }
+  #theme-menu { position: absolute; right: 0; top: calc(100% + .55rem); z-index: 40;
+                width: 21rem; max-width: min(21rem, calc(100vw - 2.2rem));
+                max-height: min(75vh, 34rem); overflow: auto; overscroll-behavior: contain;
+                background: var(--bg); background-image: var(--texture);
+                border: 1px solid var(--line); border-radius: .7rem; padding: .55rem;
+                box-shadow: 0 .6rem 1.8rem rgba(20, 24, 28, .28); }
+  .mode-row { display: flex; gap: .35rem; padding: .1rem .1rem .55rem; margin-bottom: .5rem;
+              border-bottom: 1px dotted var(--line); }
+  .mode-btn { flex: 1; font-family: var(--body); font-size: .78rem; color: var(--muted);
+              background: none; border: 1px solid var(--line); border-radius: 999px;
+              padding: .32rem 0; }
+  .mode-btn[aria-pressed="true"] { color: var(--ink); border-color: var(--muted);
+              background: color-mix(in srgb, var(--ink) 10%, var(--bg)); }
+  .theme-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .25rem .35rem; }
+  .theme-opt { display: flex; align-items: center; gap: .6rem; border: none;
+               border-radius: .5rem; background: none; padding: .35rem .45rem;
+               font-size: .84rem; color: var(--ink); text-align: left; }
+  .theme-opt:hover, .theme-opt[aria-pressed="true"] { background: var(--hover); }
+  .theme-swatch { flex: none; position: relative; width: 2.15rem; height: 2.15rem;
+                  border-radius: .45rem; border: 1px solid var(--line); overflow: hidden;
+                  display: flex; align-items: center; justify-content: center;
+                  font-size: .95rem; line-height: 1; }
+  .theme-opt[aria-pressed="true"] .theme-swatch { outline: 2px solid var(--accent);
+                  outline-offset: 1px; }
+  .theme-dot { position: absolute; right: .2rem; bottom: .2rem; width: .5rem; height: .5rem;
+               border-radius: 999px; }
+  .theme-name { flex: 1; line-height: 1.2; }
+
+  /* ---------------------------- add-blog dialog --------------------------- */
+  #add-dialog { margin: auto;   /* the global reset kills the UA's centering */
+                background: var(--bg); color: var(--ink); border: 1px solid var(--line);
+                border-radius: .6rem; padding: 1.3rem 1.4rem 1.4rem; width: min(28rem, 92vw);
+                box-shadow: 0 .6rem 1.8rem rgba(20, 24, 28, .22); }
+  #add-dialog::backdrop { background: rgba(32, 38, 43, .35);
+                          -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  #add-dialog h2 { font-family: var(--display); font-weight: 400; font-size: 1.35rem;
+                   margin-bottom: .3rem; }
+  .af-hint { font-size: .78rem; color: var(--muted); line-height: 1.4; }
+  .af-row { margin-top: .8rem; }
+  .af-row > label { display: block; font-family: var(--mono); font-size: .66rem; letter-spacing: .09em;
+                    text-transform: uppercase; color: var(--muted); margin-bottom: .25rem; }
+  .af-row input { width: 100%; font-family: var(--body); font-size: .88rem; color: var(--ink);
+                  background: none; border: 1px solid var(--line); border-radius: .4rem;
+                  padding: .45rem .6rem; }
+  .af-row input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .af-url { display: flex; gap: .5rem; }
+  .af-url input { flex: 1; min-width: 0; }
+  .af-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+  .af-token-note { font-size: .74rem; color: var(--muted); margin-top: .3rem; line-height: 1.4; }
+  .af-token-note a { color: var(--accent); }
+  .af-status { margin-top: .9rem; font-family: var(--mono); font-size: .72rem;
+               min-height: 1.1em; word-break: break-word; }
+  .af-actions { display: flex; justify-content: flex-end; gap: .6rem; margin-top: 1rem; }
+
+  /* ---------------------------- blogroll menu ---------------------------- */
+  /* A centered modal (the same dialog shell as "Add a blog"): the roll on
+     one tab, the archive on the other. Only the list scrolls; the tabs and
+     the footer stay put. */
+  #roll-ui { display: inline-flex; align-items: center; }
+  #roll-btn[aria-expanded="true"] { color: var(--ink); background: var(--hover); }
+  #roll-menu { margin: auto; padding: 0; width: min(32rem, 92vw); max-height: min(82vh, 44rem);
+               background: var(--bg); background-image: var(--texture); color: var(--ink);
+               border: 1px solid var(--line); border-radius: .7rem;
+               box-shadow: 0 .6rem 1.8rem rgba(20, 24, 28, .28);
+               font-family: var(--body); font-size: .84rem; letter-spacing: 0; text-align: left; }
+  #roll-menu::backdrop { background: rgba(32, 38, 43, .35);
+                         -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  #roll-menu[open] { display: flex; }   /* the panel fills the dialog so a backdrop click is unambiguous */
+  .roll-panel { display: flex; flex-direction: column; min-height: 0; flex: 1 1 auto; width: 100%;
+                padding: 1rem 1.1rem 1rem; }
+  .roll-head { display: flex; align-items: center; gap: .6rem; margin-bottom: .6rem; }
+  .roll-head h2 { font-family: var(--display); font-weight: 400; font-size: 1.35rem; flex: 1 1 auto; }
+  .roll-close { border: none; background: none; padding: .25rem; border-radius: .35rem; color: var(--muted);
+                line-height: 0; }
+  .roll-close:hover { color: var(--ink); background: var(--hover); }
+  .roll-close svg { width: 1.1rem; height: 1.1rem; }
+  #roll-menu .mode-row { flex: none; }
+  #roll-menu .mode-btn .n { font-family: var(--mono); font-size: .68rem; opacity: .75; margin-left: .35rem; }
+  .roll-list { flex: 1 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain;
+               display: flex; flex-direction: column; gap: .12rem; margin: 0 -.35rem; padding: 0 .35rem; }
+  .roll-row { display: flex; align-items: center; gap: .6rem; padding: .4rem .45rem; border-radius: .5rem; }
+  .roll-row:hover { background: var(--hover); }
+  /* Pinned blogs sit at the top on a tinted ground instead of carrying a label. */
+  .roll-row.pinned { background: color-mix(in srgb, var(--accent) 13%, var(--bg)); }
+  .roll-row.pinned:hover { background: color-mix(in srgb, var(--accent) 20%, var(--bg)); }
+  .roll-row .ticon { flex: none; }
+  .roll-main { flex: 1 1 auto; min-width: 0; line-height: 1.25; }
+  .roll-name { color: var(--ink); text-decoration: none; font-family: var(--display); font-size: .95rem; }
+  .roll-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .roll-meta { display: block; font-family: var(--mono); font-size: .64rem; letter-spacing: .03em;
+               color: var(--muted); line-height: 1.5; }
+  .roll-meta .due { color: var(--fail); }
+  .roll-meta .liked { color: #E8788A; }
+  .roll-acts { display: inline-flex; gap: .15rem; flex: none; }
+  .roll-act { border: none; background: none; padding: .2rem; border-radius: .35rem; color: var(--faint);
+              line-height: 0; }
+  .roll-act:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 10%, var(--bg)); }
+  .roll-act svg { width: 1rem; height: 1rem; }
+  .roll-act[data-act="pin"][aria-pressed="true"] { color: var(--accent); }
+  .roll-act[data-act="pin"][aria-pressed="true"] svg { fill: currentColor; }
+  .roll-act.txt { font-family: var(--body); font-size: .76rem; line-height: 1; padding: .3rem .55rem; color: var(--muted); }
+  .roll-empty { padding: 1rem .45rem; color: var(--muted); font-size: .8rem; }
+  .roll-foot { flex: none; display: flex; align-items: center; justify-content: space-between; gap: .75rem;
+               margin-top: .5rem; padding: .55rem .45rem 0; border-top: 1px dotted var(--line); }
+  .roll-foot .roll-note { font-family: var(--mono); font-size: .66rem; letter-spacing: .04em; color: var(--muted); }
+  .roll-foot .roll-note.fail { color: var(--fail); }
+  #roll-add { font-size: .78rem; padding: .3rem .8rem; }
+
+  #status-line { margin-top: 2rem; color: var(--muted); font-size: .9rem; }
+
+  @media (prefers-reduced-motion: no-preference) { .post { transition: background .12s ease; } .post .copy, .post .uf-heart, .wpick .uf-heart { transition: opacity .12s ease; } }
+  @media (max-width: 64rem) {
+    .cols { flex-direction: column; gap: 0; }
+    /* In a column, horizontal flex-bases would become minimum HEIGHTS —
+       neutralize them so each block is only as tall as its content. */
+    .main { flex: none; max-width: none; width: 100%; }   /* .cols aligns to flex-start, so the width must be explicit */
+    .rail { flex: none; width: auto; align-self: stretch; order: -1; }
+    #weather { margin-left: 0; }
+    .wiki { grid-template-columns: 1fr; gap: 1rem; }
+    /* The tab strip scrolls sideways rather than wrapping into a block. */
+    .wtabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-bottom: .8rem; }
+    .wtabs::-webkit-scrollbar { display: none; }
+    .wtab { flex: none; }
+
+    /* Stacked layouts get compact landscape album cards: thumbnail and
+       title only, tapping the card unfolds the blurb. */
+    .albums { gap: .8rem; }
+    .album { flex-basis: 100%; max-width: none; position: relative; cursor: pointer;
+             display: grid; grid-template-columns: 5.2rem minmax(0, 1fr);
+             column-gap: .95rem; align-items: center; padding: .8rem 2rem .8rem .95rem; }
+    .cover-btn { grid-column: 1; grid-row: 1 / span 3; width: 5.2rem;
+                 margin: 0; align-self: center; }
+    .album .klabel, .album-head, .album-genres { grid-column: 2; }
+    .album-head { margin: .05rem 0; font-size: 1rem; }
+    .album-genres { margin-bottom: 0; }
+    .album p { grid-column: 1 / -1; display: none; margin-top: .55rem; }
+    .album.open p { display: block; }
+    .album.open .reception { margin-top: .45rem; }
+    .album .ll-ctl { grid-column: 1 / -1; display: none; }
+    .album.open .ll-ctl { display: flex; }
+    .album::after { content: "\25BE"; position: absolute; top: .85rem; right: .9rem;
+                    font-size: .72rem; color: rgba(240, 235, 225, .65);
+                    transition: transform .15s ease; }
+    .album.open::after { transform: rotate(180deg); }
+  }
+  @media (max-width: 40rem) {
+    body { padding: 1.75rem 1.1rem 4rem; }
+    h1 { font-size: 1.9rem; }
+    .mast-row { position: relative; }
+    #theme-ui { position: absolute; top: -.15rem; right: 0; }
+    #weather.on { gap: .4rem .9rem; }
+    .wx-days { gap: .65rem; flex-wrap: nowrap; }
+    .wx-day:nth-child(n+5) { display: none; }   /* four days is plenty on a phone */
+    .section-head { font-size: 1.3rem; }
+    /* Hanging icon, title wrapping beside it, source on its own line under
+       the title — the same shape as the Wikipedia picks. */
+    .post-main { flex: 1 1 0; }
+    .post-src { display: block; margin: .1rem 0 0; white-space: normal; }
+    .post .copy, .post .uf-heart, .wpick .uf-heart { opacity: 1; }
+    .af-grid { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="mast-row">
+      <h1 id="mast-date">&nbsp;</h1>
+      <div id="weather" aria-label="Weather"></div>
+      <div id="theme-ui">
+        <button id="theme-btn" aria-label="Change theme" aria-haspopup="true" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a9 9 0 1 0 .2 18h1.6a2.1 2.1 0 0 0 1.5-3.6c-.8-.9-.2-2.4 1-2.4h2.2A2.5 2.5 0 0 0 21 12.4 9.4 9.4 0 0 0 12 3z"/>
+            <circle cx="7.8" cy="12.4" r="1" fill="currentColor" stroke="none"/>
+            <circle cx="9.6" cy="8.2" r="1" fill="currentColor" stroke="none"/>
+            <circle cx="13.9" cy="7.2" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </button>
+        <div id="theme-menu" hidden></div>
+      </div>
+    </div>
+  </header>
+
+  <div id="lightbox" hidden>
+    <button id="lb-close" aria-label="Close">&#10005;</button>
+    <figure>
+      <div id="lb-stage"></div>
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+  </div>
+
+  <div class="cols">
+    <div class="main">
+      <section id="wiki-sec" aria-label="Wikis"></section>
+      <h2 class="section-head" id="blogroll-head">Blogroll<span class="dl-note" id="roll-ui"><button id="roll-btn" class="reroll"
+          title="The roll" aria-label="Manage the blogroll" aria-haspopup="dialog" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h10M4 18h7"/><path d="M17.5 14.5l2 2 3-4"/></svg>
+        </button></span><span class="dl-note" id="feeds-note"></span></h2>
+      <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
+      <main id="list" aria-live="polite"></main>
+      <p id="status-line">Loading posts&hellip;</p>
+    </div>
+    <aside class="rail">
+      <section id="art-sec" aria-label="Artwork"></section>
+      <section id="albums-sec" aria-label="Albums"></section>
+    </aside>
+  </div>
+
+  <dialog id="roll-menu" aria-labelledby="roll-title"></dialog>
+
+  <dialog id="add-dialog" aria-labelledby="af-title">
+    <h2 id="af-title">Add a blog</h2>
+    <p class="af-hint">Paste the blog's address and look it up — the feed, name, and site
+      fill themselves in. Adding commits the entry to <code>blogroll.json</code> on the
+      <code>data</code> branch; the blog's posts arrive with the next build.</p>
+    <form id="add-form" novalidate>
+      <div class="af-row">
+        <label for="af-url">Blog address</label>
+        <div class="af-url">
+          <input id="af-url" type="url" placeholder="https://example.org" autocomplete="off">
+          <button type="button" id="af-lookup">Look&nbsp;up</button>
+        </div>
+      </div>
+      <div class="af-grid">
+        <div class="af-row"><label for="af-name">Name</label><input id="af-name" type="text" autocomplete="off"></div>
+        <div class="af-row"><label for="af-author">Author</label><input id="af-author" type="text" autocomplete="off"></div>
+      </div>
+      <div class="af-row"><label for="af-site">Site</label><input id="af-site" type="url" autocomplete="off"></div>
+      <div class="af-row"><label for="af-feed">Feed URL</label><input id="af-feed" type="url" autocomplete="off"></div>
+      <div class="af-row"><label id="af-topics-label">Topics</label>
+        <div class="chips" id="af-topics" role="group" aria-labelledby="af-topics-label" style="margin:0"></div></div>
+      <div class="af-row" id="af-repo-row" hidden>
+        <label for="af-repo">Repository (owner/name)</label><input id="af-repo" type="text" autocomplete="off"></div>
+      <div class="af-row">
+        <label for="af-token">GitHub token</label>
+        <input id="af-token" type="password" autocomplete="off">
+        <p class="af-token-note">A <a href="https://github.com/settings/personal-access-tokens/new"
+          target="_blank" rel="noopener">fine-grained token</a> with read-and-write
+          <i>Contents</i> permission on this repository only. It never leaves this browser.</p>
+      </div>
+      <p id="af-status" class="af-status" aria-live="polite"></p>
+      <div class="af-actions">
+        <button type="button" id="af-cancel">Cancel</button>
+        <button type="submit" id="af-submit">Add to blogroll</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer id="ledger" aria-label="Ledger"></footer>
+
+</div>
+
+<script src="likes.js"></script>
+<script>
+const state = { blogroll: null, wikis: null, albums: null, artwork: null, weather: null, likes: null,
+                roll: null };   // the live blogroll.json, once fetched; the baked copy rides in blogroll.roll
+const sectionNotes = {};   // ledger rows for the non-blogroll sections
+let activeTopic = "all";
+let postsShown = 15;       // "Show more" lifts this to everything
+let feedsOpen = false;     // per-feed detail in the footer ledger
+let rollTab = "roll";      // the blogroll menu's open tab: "roll" or "archive"
+
+const $ = sel => document.querySelector(sel);
+
+function esc(s) {
+  const d = document.createElement("div");
+  d.textContent = s == null ? "" : s;
+  return d.innerHTML;
+}
+
+/* Folded text. Any element rendered with class "clamp" is cut to --lines
+   lines by CSS; once it is in the document this checks whether it actually
+   overflows and, if so, puts a "show more" toggle after it. A MutationObserver
+   runs it after every render, and a resize re-checks, so a fold that stops
+   overflowing at a wider viewport loses its toggle again. The fold is a
+   max-height in line units, so the cut lands between lines. */
+function fitClamps(root = document) {
+  for (const el of root.querySelectorAll(".clamp")) {
+    let btn = el.nextElementSibling?.classList.contains("more") ? el.nextElementSibling : null;
+    const over = el.classList.contains("open") || el.scrollHeight > el.clientHeight + 1;
+    if (over && !btn) {
+      btn = document.createElement("button");
+      btn.className = "more";
+      btn.type = "button";
+      btn.textContent = "show more";
+      btn.setAttribute("aria-expanded", "false");
+      btn.addEventListener("click", () => {
+        const open = el.classList.toggle("open");
+        btn.textContent = open ? "show less" : "show more";
+        btn.setAttribute("aria-expanded", String(open));
+      });
+      el.after(btn);
+    } else if (!over && btn) {
+      btn.remove();
+    }
+  }
+}
+new MutationObserver(muts => {
+  if (muts.some(m => m.addedNodes.length)) fitClamps();
+}).observe(document.documentElement, { childList: true, subtree: true });
+let clampTimer = 0;
+addEventListener("resize", () => { clearTimeout(clampTimer); clampTimer = setTimeout(() => fitClamps(), 120); });
+// Late-loading fonts (KaTeX's among them) change line heights after a render.
+document.fonts?.addEventListener?.("loadingdone", () => fitClamps());
+
+/* -------------------------------- themes -------------------------------- */
+
+const TEXTURES = "https://www.transparenttextures.com/patterns/";
+const THEMES = [
+  { id: "broadsheet",   name: "Broadsheet",   face: "'Iowan Old Style', Palatino, Georgia, serif",
+    light: { bg: "#F7F3EB", ink: "#20262B", accent: "#4756A8", tex: null },
+    dark:  { bg: "#231F19", ink: "#E9E2D3", accent: "#9AA9E2", tex: null } },
+  { id: "preprint",     name: "Preprint",     face: "Baskerville, Georgia, serif",
+    light: { bg: "#FEFEFC", ink: "#1B1B1F", accent: "#3A5BA0", tex: null },
+    dark:  { bg: "#1E1D1A", ink: "#E7E4DB", accent: "#90A6D8", tex: null } },
+  { id: "gallery",      name: "Gallery",      face: "Optima, Candara, 'Gill Sans', sans-serif",
+    light: { bg: "#FAFAF7", ink: "#26282B", accent: "#497A8A", tex: null },
+    dark:  { bg: "#212426", ink: "#E2E2DD", accent: "#88B0C0", tex: null } },
+  { id: "moss",         name: "Moss",         face: "'Iowan Old Style', Palatino, Georgia, serif",
+    light: { bg: "#EFF1E5", ink: "#2B3327", accent: "#5B7C45", tex: "natural-paper" },
+    dark:  { bg: "#1E231B", ink: "#DEE3D0", accent: "#A3C284", tex: "black-felt" } },
+  { id: "flax",         name: "Flax",         face: "'Palatino Linotype', Palatino, Georgia, serif",
+    light: { bg: "#F6F1E6", ink: "#3A342A", accent: "#7C6636", tex: "light-wool" },
+    dark:  { bg: "#221F19", ink: "#E6E0D1", accent: "#CCAA6C", tex: "black-linen" } },
+  { id: "clay",         name: "Clay",         face: "'Hoefler Text', Palatino, Georgia, serif",
+    light: { bg: "#F7EDE2", ink: "#3C2C23", accent: "#B3593B", tex: "arches" },
+    dark:  { bg: "#261C15", ink: "#EBDFD2", accent: "#DE9471", tex: "dark-leather" } },
+  { id: "tidepool",     name: "Tidepool",     face: "Optima, Candara, 'Gill Sans', sans-serif",
+    light: { bg: "#E9F0EC", ink: "#223732", accent: "#337568", tex: "wavecut" },
+    dark:  { bg: "#16211E", ink: "#D8E2DC", accent: "#7FB5A8", tex: "dark-fish-skin" } },
+  { id: "dune",         name: "Dune",         face: "'Iowan Old Style', Palatino, Georgia, serif",
+    light: { bg: "#F5ECDB", ink: "#453729", accent: "#9A7130", tex: "sandpaper" },
+    dark:  { bg: "#251E14", ink: "#EAE1CD", accent: "#DAB56B", tex: "black-paper" } },
+  { id: "cartographer", name: "Cartographer", face: "Baskerville, 'Hoefler Text', Georgia, serif",
+    light: { bg: "#F2E9D7", ink: "#3B3123", accent: "#9C4A38", tex: "cartographer" },
+    dark:  { bg: "#1F242A", ink: "#E2DECD", accent: "#CBA260", tex: "black-thread" } },
+  { id: "observatory",  name: "Observatory",  face: "'New York', ui-serif, Georgia, serif",
+    light: { bg: "#EDF1F7", ink: "#232837", accent: "#47539D", tex: null },
+    dark:  { bg: "#151826", ink: "#DCDEE8", accent: "#D9B75E", tex: "stardust" } },
+  { id: "slate",        name: "Slate",        face: "'New York', ui-serif, Georgia, serif",
+    light: { bg: "#EDF0F4", ink: "#232A33", accent: "#43619E", tex: null },
+    dark:  { bg: "#242B34", ink: "#E6E1D5", accent: "#98ABDC", tex: null } },
+  { id: "nocturne",     name: "Nocturne",     face: "'Hoefler Text', Palatino, Georgia, serif",
+    light: { bg: "#F5F0F4", ink: "#342C38", accent: "#8A5878", tex: null },
+    dark:  { bg: "#221E26", ink: "#E9E2D8", accent: "#C39FB4", tex: null } },
+  { id: "console",      name: "Console",      face: "'SF Mono', Menlo, monospace",
+    light: { bg: "#F2F1E8", ink: "#30372D", accent: "#4C7A3F", tex: null },
+    dark:  { bg: "#17191B", ink: "#D6D3C9", accent: "#93B383", tex: null } },
+  { id: "zine",         name: "Zine",         face: "Futura, 'Avenir Next', sans-serif",
+    light: { bg: "#FAF6EE", ink: "#232244", accent: "#2C50C8", tex: "noisy" },
+    dark:  { bg: "#191A26", ink: "#E6E4EC", accent: "#E87A9E", tex: "asfalt-dark" } },
+];
+
+// Family and mode, recovered from the attribute the pre-paint script set.
+let themeFamily = "broadsheet", themeMode = "light";
+{
+  const m = (document.documentElement.dataset.theme || "").match(/^([a-z]+)-(light|dark)$/);
+  if (m && THEMES.some(t => t.id === m[1])) { themeFamily = m[1]; themeMode = m[2]; }
+  else if (matchMedia("(prefers-color-scheme: dark)").matches) themeMode = "dark";
+  document.documentElement.dataset.theme = `${themeFamily}-${themeMode}`;
+}
+
+// The topic palette is tuned for light grounds; on dark variants, lift each
+// colour's lightness (and ease its saturation) so dots and chips stay legible.
+const isDarkTheme = () => themeMode === "dark";
+function themeDot(hex) {
+  if (!isDarkTheme() || !/^#[0-9a-f]{6}$/i.test(hex)) return hex;
+  const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255);
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+  let h = 0, l = (mx + mn) / 2, s = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
+  if (d) h = mx === r ? ((g - b) / d + 6) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  l = Math.max(l, .68); s = Math.min(s * .85, .5);
+  const c = (1 - Math.abs(2 * l - 1)) * s, x = c * (1 - Math.abs(h % 2 - 1)), m = l - c / 2;
+  const [R, G, B] = h < 1 ? [c, x, 0] : h < 2 ? [x, c, 0] : h < 3 ? [0, c, x]
+    : h < 4 ? [0, x, c] : h < 5 ? [x, 0, c] : [c, 0, x];
+  return "#" + [R, G, B].map(v => Math.round((v + m) * 255).toString(16).padStart(2, "0")).join("");
+}
+
+function setTheme(family, mode) {
+  themeFamily = THEMES.some(t => t.id === family) ? family : "broadsheet";
+  themeMode = mode === "dark" ? "dark" : "light";
+  document.documentElement.dataset.theme = `${themeFamily}-${themeMode}`;
+  try {
+    localStorage.setItem("ultrafilter:theme", themeFamily);
+    localStorage.setItem("ultrafilter:mode", themeMode);
+  } catch {}
+  renderWiki();        // re-tint topic dots for the new ground
+  renderBlogroll();
+}
+
+function renderThemeMenu() {
+  const opts = THEMES.map(t => {
+    const v = t[themeMode];
+    const tex = v.tex ? `background-image:url('${TEXTURES}${v.tex}.png');` : "";
+    return `<button class="theme-opt" data-theme="${t.id}" aria-pressed="${t.id === themeFamily}">
+      <span class="theme-swatch" style="background-color:${v.bg};${tex}color:${v.ink};font-family:${t.face}">Aa<span
+        class="theme-dot" style="background:${v.accent}"></span></span>
+      <span class="theme-name">${esc(t.name)}</span>
+    </button>`;
+  }).join("");
+  $("#theme-menu").innerHTML = `
+    <div class="mode-row" role="group" aria-label="Light or dark">
+      <button class="mode-btn" data-mode="light" aria-pressed="${themeMode === "light"}">Light</button>
+      <button class="mode-btn" data-mode="dark" aria-pressed="${themeMode === "dark"}">Dark</button>
+    </div>
+    <div class="theme-grid">${opts}</div>`;
+}
+
+function closeThemeMenu() {
+  $("#theme-menu").hidden = true;
+  $("#theme-btn").setAttribute("aria-expanded", "false");
+}
+
+function topicColor(id) {
+  const t = (state.blogroll?.topics || []).find(t => t.id === id);
+  return themeDot(t ? t.color : "#9AA1A6");
+}
+
+const ICONS = {
+  math:    '<path d="M18 5H8l6 7-6 7h10"/>',                                     // sigma
+  sci:     '<path d="M10 3h4M11 3v5L5.8 17.5A2 2 0 0 0 7.6 21h8.8a2 2 0 0 0 1.8-3.5L13 8V3"/>', // flask
+  arthist: '<path d="M12 3 3 9.5h18L12 3zM5 12v6M9.7 12v6M14.3 12v6M19 12v6M4 21h16"/>',        // temple
+  arts:    '<path d="M20 4l-9.5 9.5-3-3L17 1zM20 4l-3-3M8.5 12.5C6 13 4.5 14.5 4.5 17c0 1.5-1.5 2.5-1.5 2.5s4.5 1.5 6.5-.5c1.4-1.4 1.5-3.5 1.5-3.5z"/>', // brush
+  climate: '<path d="M5 21C5 12 11 6 21 5c-1 10-7 16-16 16zM5 21c1-6 4-10 9-13"/>',             // leaf
+  dot:     '<circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none"/>',                    // wikis picks
+};
+
+function icon(id) {
+  const path = ICONS[id] || '<circle cx="12" cy="12" r="5"/>';
+  return `<svg class="ticon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
+}
+
+/* -------------------------------- dates -------------------------------- */
+
+// Today, in the viewer's clock: "2026-07-28" and "Tuesday 28 July".
+const TODAY_KEY = new Intl.DateTimeFormat("en-CA",
+  { year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+
+function prettyDate(key) {
+  const d = new Date(`${key}T12:00:00`);
+  if (isNaN(d)) return "";
+  return d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+}
+
+// Section headers carry a date only when it isn't today's (stale or rolled over).
+function sectionHead(label, dataKey, note) {
+  const dated = dataKey && dataKey !== TODAY_KEY
+    ? `<span class="sh-date">&middot; ${esc(prettyDate(dataKey))}</span>` : "";
+  return `<h2 class="section-head">${esc(label)}${dated}${note ? `<span class="dl-note">${esc(note)}</span>` : ""}</h2>`;
+}
+
+/* ------------------------------- weather ------------------------------- */
+
+// WMO weather codes -> [description, icon key]
+function wmo(code) {
+  const c = Number(code);
+  if (c === 0) return ["Clear", "sun"];
+  if (c === 1) return ["Mainly clear", "sun"];
+  if (c === 2) return ["Partly cloudy", "cloudsun"];
+  if (c === 3) return ["Overcast", "cloud"];
+  if (c === 45 || c === 48) return ["Fog", "fog"];
+  if (c >= 51 && c <= 57) return ["Drizzle", "rain"];
+  if (c >= 61 && c <= 67) return ["Rain", "rain"];
+  if (c >= 71 && c <= 77) return ["Snow", "snow"];
+  if (c >= 80 && c <= 82) return ["Showers", "rain"];
+  if (c === 85 || c === 86) return ["Snow showers", "snow"];
+  if (c >= 95) return ["Thunderstorm", "storm"];
+  return ["", "cloud"];
+}
+
+const WX_ICONS = {
+  sun:      '<circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/>',
+  cloudsun: '<path d="M11 4v2M5.7 6.2l1.4 1.4M3 12h2M18.4 7.5a4 4 0 0 0-6.9-1.2"/><path d="M7.5 13.3A4.5 4.5 0 0 1 12 9a4.5 4.5 0 0 1 4.4 3.6A3.3 3.3 0 0 1 16 19H8a3.3 3.3 0 0 1-.5-5.7z"/>',
+  cloud:    '<path d="M6.5 11.3A5 5 0 0 1 11.5 6a5 5 0 0 1 4.9 4A3.7 3.7 0 0 1 16 17.5H7a3.7 3.7 0 0 1-.5-6.2z"/>',
+  fog:      '<path d="M6.5 8.3A5 5 0 0 1 11.5 3a5 5 0 0 1 4.9 4A3.7 3.7 0 0 1 16 14.5H7a3.7 3.7 0 0 1-.5-6.2z"/><path d="M5 18h14M7 21h10"/>',
+  rain:     '<path d="M6.5 9.3A5 5 0 0 1 11.5 4a5 5 0 0 1 4.9 4A3.7 3.7 0 0 1 16 15.5H7a3.7 3.7 0 0 1-.5-6.2z"/><path d="M8 18.5l-1 2.5M12.5 18.5l-1 2.5M17 18.5l-1 2.5"/>',
+  snow:     '<path d="M6.5 9.3A5 5 0 0 1 11.5 4a5 5 0 0 1 4.9 4A3.7 3.7 0 0 1 16 15.5H7a3.7 3.7 0 0 1-.5-6.2z"/><path d="M8 19h.01M12 21h.01M16 19h.01"/>',
+  storm:    '<path d="M6.5 9.3A5 5 0 0 1 11.5 4a5 5 0 0 1 4.9 4A3.7 3.7 0 0 1 16 15.5H7a3.7 3.7 0 0 1-.5-6.2z"/><path d="M12.5 15.5 10 19h3l-1.8 3.5"/>',
+};
+
+function wxIcon(key) {
+  return `<svg class="ticon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${WX_ICONS[key] || WX_ICONS.cloud}</svg>`;
+}
+
+async function loadWeather() {
+  const cfg = state.weather?.config;
+  if (!cfg) { sectionNotes.weather = { cls: "dim", text: "no config" }; renderLedger(); return; }
+  try {
+    const u = new URL("https://api.open-meteo.com/v1/forecast");
+    u.searchParams.set("latitude", cfg.latitude);
+    u.searchParams.set("longitude", cfg.longitude);
+    u.searchParams.set("current", "temperature_2m,apparent_temperature,weather_code,wind_speed_10m");
+    u.searchParams.set("daily", "weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max");
+    u.searchParams.set("temperature_unit", cfg.temperatureUnit || "celsius");
+    u.searchParams.set("wind_speed_unit", cfg.windSpeedUnit || "mph");
+    u.searchParams.set("timezone", cfg.timezone || "auto");
+    u.searchParams.set("forecast_days", cfg.days || 5);
+    const res = await fetch(u, { signal: AbortSignal.timeout(12000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    renderWeather(cfg, await res.json());
+    sectionNotes.weather = { cls: "ok", text: "live" };
+  } catch (err) {
+    sectionNotes.weather = { cls: "fail", text: `failed — ${err.message || err}` };
+  }
+  renderLedger();
+}
+
+function renderWeather(cfg, w) {
+  const cur = w.current || {};
+  const [desc, ic] = wmo(cur.weather_code);
+  const temp = Math.round(cur.temperature_2m);
+  const feels = Math.round(cur.apparent_temperature);
+  const bits = [desc, Math.abs(feels - temp) >= 3 ? `feels ${feels}°` : null,
+                cur.wind_speed_10m != null ? `wind ${Math.round(cur.wind_speed_10m)} ${cfg.windSpeedUnit || "mph"}` : null]
+    .filter(Boolean).join(" · ");
+
+  const d = w.daily || {};
+  const days = (d.time || []).map((t, i) => {
+    const [, dic] = wmo(d.weather_code?.[i]);
+    const label = i === 0 ? "Today"
+      : new Date(t + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short" });
+    const pop = d.precipitation_probability_max?.[i];
+    return `<div class="wx-day">
+      <div class="d">${esc(label)} ${wxIcon(dic)}</div>
+      <div class="t">${Math.round(d.temperature_2m_max?.[i])}° <span class="lo">${Math.round(d.temperature_2m_min?.[i])}°</span>${pop >= 15 ? ` <span class="p">${pop}%</span>` : ""}</div>
+    </div>`;
+  }).join("");
+
+  $("#weather").innerHTML = `
+    <div class="wx-now">
+      ${wxIcon(ic)}
+      <span class="wx-temp">${temp}°</span>
+      <span class="wx-desc">${esc(cfg.place)}<br>${esc(bits)}</span>
+    </div>
+    <div class="wx-days">${days}</div>`;
+  $("#weather").classList.add("on");
+}
+
+/* ---------------------------- daily sections ---------------------------- */
+
+// The album accent palette: one colour per category — the card's ground, and
+// the concentric-rings artwork drawn when an album has no cover. (The Enjoy
+// bronze is deepened from the ring palette's ochre so cream type stays
+// readable on it.)
+const ACCENTS = ["#3F5164", "#6E5024", "#603F6A"];
+
+function ringsSvg(acc, cls) {
+  const rings = [20, 46, 72, 98, 124]
+    .map(r => `<circle cx="150" cy="150" r="${r}" fill="none" stroke="#F0EBE1" stroke-width="3"/>`)
+    .join("");
+  return `<svg class="${cls}" viewBox="0 0 300 300" aria-hidden="true">
+    <rect width="300" height="300" fill="${acc}"/>${rings}</svg>`;
+}
+
+/* --------------------------- cover lightbox ---------------------------- */
+
+// Spotify oEmbed thumbnails are the 300px variant; the 640px variant lives at
+// the same URL with a different size segment. Try it, fall back on error.
+function hiRes(url) {
+  return url.includes("00001e02") ? url.replace("00001e02", "0000b273") : url;
+}
+
+function openLightbox(i) {
+  const al = state.albums?.albums?.[i];
+  if (!al) return;
+  const acc = ACCENTS[i % ACCENTS.length];
+  const stage = $("#lb-stage");
+  if (al.cover) {
+    const img = document.createElement("img");
+    img.className = "lb-art";
+    img.alt = `Cover of ${al.album}`;
+    img.onerror = () => { if (img.src !== al.cover) { img.onerror = null; img.src = al.cover; } };
+    img.src = hiRes(al.cover);
+    stage.replaceChildren(img);
+  } else {
+    stage.innerHTML = ringsSvg(acc, "lb-art");
+  }
+  $("#lb-cap").textContent = `${al.artist} — ${al.album}${al.year ? ` (${al.year})` : ""}`;
+  $("#lightbox").hidden = false;
+  document.body.style.overflow = "hidden";
+  $("#lb-close").focus();
+}
+
+function closeLightbox() {
+  $("#lightbox").hidden = true;
+  document.body.style.overflow = "";
+}
+
+/* ------------------------------- artwork ------------------------------- */
+
+function renderArt() {
+  const a = state.artwork;
+  if (!a?.artwork) {
+    sectionNotes.artwork = a?.status === "pending"
+      ? { cls: "dim", text: "pending" }
+      : { cls: "fail", text: `failed — ${a?.error || "no data"}` };
+    return;
+  }
+  sectionNotes.artwork = { cls: a.stale ? "dim" : "ok", text: `${a.stale ? "stale · " : ""}${a.date}` };
+
+  const w = a.artwork, artist = a.artist;
+  const year = w.year != null ? ` <span class="art-year">(${esc(w.year)})</span>` : "";
+  const byName = artist?.url
+    ? `<a href="${esc(artist.url)}" target="_blank" rel="noopener">${esc(artist.name)}</a>`
+    : esc(artist?.name || "Unknown artist");
+  const artistBit = artist?.extract
+    ? `<p class="art-extract artist clamp">${esc(artist.extract)}</p>` : "";
+  const dated = a.date && a.date !== TODAY_KEY
+    ? `<span class="art-date">${esc(prettyDate(a.date))}</span>` : "";
+  const die = a.interests?.length
+    ? `<button id="art-reroll" class="reroll" title="Another artwork"
+         aria-label="Show another artwork">${DICE}</button>` : "";
+  const heart = UF.heart("artwork", w.wikidata, {
+    title: w.title, url: w.url, artist: artist?.name || null, artistId: artist?.wikidata || null,
+    interest: a.interestId || null,
+  }, "lg");
+
+  $("#art-sec").innerHTML = `
+    <div class="art-top"><span class="klabel">${esc(a.interestLabel || "Artwork")}</span>${dated}<span class="art-ctls">${heart}${die}</span></div>
+    <figure class="art">
+      <button class="art-btn" aria-label="View ${esc(w.title)} larger">
+        <img class="art-img" src="${esc(w.image)}" alt="${esc(w.title)}">
+      </button>
+      <figcaption class="art-caption">
+        <div class="art-title"><a href="${esc(w.url)}" target="_blank" rel="noopener"><i>${esc(w.title)}</i></a>${year}</div>
+        <div class="art-byline">${byName}${w.location ? ` &middot; ${esc(w.location)}` : ""}</div>
+        <p class="art-extract clamp">${esc(w.extract)}</p>${artistBit}
+      </figcaption>
+    </figure>`;
+  $("#art-sec").classList.add("on");
+}
+
+function openArtLightbox() {
+  const a = state.artwork, w = a?.artwork;
+  if (!w) return;
+  const img = document.createElement("img");
+  img.className = "lb-art contain";
+  img.alt = w.title;
+  img.onerror = () => { if (img.src !== w.image) { img.onerror = null; img.src = w.image; } };
+  img.src = w.imageLarge || w.image;
+  $("#lb-stage").replaceChildren(img);
+  $("#lb-cap").textContent =
+    `${a.artist?.name ? `${a.artist.name} — ` : ""}${w.title}${w.year != null ? ` (${w.year})` : ""}`;
+  $("#lightbox").hidden = false;
+  document.body.style.overflow = "hidden";
+  $("#lb-close").focus();
+}
+
+/* The die: redo the day's draw client-side with a random seed and interest.
+   Both APIs answer anonymous CORS requests. This query MIRRORS sparqlFor()
+   in scripts/sections/artwork.mjs — a change there means a change here. */
+function artSparql(interest, seed) {
+  const ok = v => /^Q\d+$/.test(v || "");
+  const classes = (interest.classes?.length ? interest.classes : ["Q3305213"])
+    .filter(ok).map(q => `wd:${q}`).join(" ");
+  const movement = q => interest.viaCreator
+    ? `{ { ?item wdt:P135 wd:${q} . } UNION { ?item wdt:P170/wdt:P135 wd:${q} . } }`
+    : `{ ?item wdt:P135 wd:${q} . }`;
+  const facets = [
+    (interest.movements || []).filter(ok).map(movement),
+    (interest.genres || []).filter(ok).map(q => `{ ?item wdt:P136 wd:${q} . }`),
+    (interest.creators || []).filter(ok).map(q => `{ ?item wdt:P170 wd:${q} . }`),
+  ].filter(list => list.length)
+   .map(list => `{ ${list.join(" UNION ")} }`).join("\n  ");
+  const from = interest.from != null ? Number(interest.from) : null;
+  const to = interest.to != null ? Number(interest.to) : null;
+  const inception = from != null || to != null
+    ? `?item wdt:P571 ?inc . BIND(YEAR(?inc) AS ?year)
+  ${from != null ? `FILTER(?year >= ${from})` : ""}
+  ${to != null ? `FILTER(?year <= ${to})` : ""}`
+    : `OPTIONAL { ?item wdt:P571 ?inc . BIND(YEAR(?inc) AS ?year) }`;
+  return `SELECT ?item ?year ?image ?article ?creator ?creatorArticle ?creatorLabel ?locationLabel WHERE {
+  VALUES ?class { ${classes} }
+  ?item wdt:P31 ?class .
+  OPTIONAL { ?item wdt:P18 ?image . }
+  ${facets}
+  ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
+  ${inception}
+  OPTIONAL {
+    ?item wdt:P170 ?creator .
+    OPTIONAL { ?creatorArticle schema:about ?creator ;
+                               schema:isPartOf <https://en.wikipedia.org/> . }
+  }
+  OPTIONAL { ?item wdt:P276 ?location . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+ORDER BY MD5(CONCAT(STR(?item), "${seed}"))
+LIMIT 8`;
+}
+
+async function wikiSummary(articleUrl) {
+  const title = decodeURIComponent(new URL(articleUrl).pathname.replace("/wiki/", ""));
+  const s = await (await fetch(
+    `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`,
+    { signal: AbortSignal.timeout(10000) })).json();
+  return {
+    title: s?.titles?.normalized || title.replace(/_/g, " "),
+    description: s?.description || "",
+    extract: s?.extract || "",
+    url: s?.content_urls?.desktop?.page || articleUrl,
+    // Lead image — the fair-use reproduction when Commons has nothing free.
+    image: s?.originalimage?.source || s?.thumbnail?.source || null,
+  };
+}
+
+let artRerolling = false;
+
+// What the die draws from: each interest area weighted by its configured
+// weight plus the liked works recorded against it, and each artist among the
+// liked works as an area of their own (works by that artist, in any of the
+// usual work classes), weighted by how many of their works are liked — so
+// hearts steer the die. Mirrors interestForDay() in the artwork builder,
+// plus the per-artist areas, which only the die has.
+const WORK_CLASSES = ["Q3305213", "Q860861", "Q11060274", "Q93184", "Q18219090", "Q28913685", "Q19960510"];
+function artDrawSpec(a) {
+  const liked = UF.of("artwork");
+  const specs = a.interests.map(i => ({
+    spec: i,
+    weight: Math.max(1, i.weight ?? 1) + liked.filter(l => l.interest === i.id).length,
+  }));
+  const byArtist = new Map();
+  for (const l of liked) {
+    if (!/^Q\d+$/.test(l.artistId || "")) continue;
+    const e = byArtist.get(l.artistId) || { id: `creator:${l.artistId}`, label: l.artist || "",
+      creators: [l.artistId], classes: WORK_CLASSES, n: 0 };
+    e.n++;
+    byArtist.set(l.artistId, e);
+  }
+  for (const e of byArtist.values()) specs.push({ spec: e, weight: e.n });
+  const total = specs.reduce((s, x) => s + x.weight, 0);
+  let r = Math.random() * total;
+  for (const x of specs) { r -= x.weight; if (r < 0) return x.spec; }
+  return specs[0].spec;
+}
+
+async function rerollArt() {
+  const a = state.artwork;
+  if (!a?.interests?.length || artRerolling) return;
+  artRerolling = true;
+  $("#art-reroll")?.classList.add("spin");
+  try {
+    const interest = artDrawSpec(a);
+    const q = artSparql(interest, String(Math.random()));
+    const doc = await (await fetch(
+      `https://query.wikidata.org/sparql?query=${encodeURIComponent(q)}&format=json`,
+      { signal: AbortSignal.timeout(20000),
+        headers: { Accept: "application/sparql-results+json" } })).json();
+
+    const isQ = v => /^Q\d+$/.test(v || "");
+    const byItem = new Map();
+    for (const r of doc?.results?.bindings || []) {
+      const id = r.item?.value;
+      if (id && !byItem.has(id)) byItem.set(id, r);
+    }
+    const rows = [...byItem.values()];
+    // Prefer not repeating what's on screen, then walk the order until a
+    // work with a usable image — Commons (P18) or the article's own lead
+    // image (mirrors the build's fallback for in-copyright movements).
+    const fresh = rows.filter(r => r.item.value.split("/").pop() !== a.artwork?.wikidata);
+    let row = null, work = null;
+    for (const cand of (fresh.length ? fresh : rows)) {
+      try {
+        const s = await wikiSummary(cand.article.value);
+        if (cand.image?.value || s.image) { row = cand; work = s; break; }
+      } catch {}
+    }
+    if (!row) return;
+
+    const creatorName = isQ(row.creatorLabel?.value) ? "" : row.creatorLabel?.value || "";
+    const creatorId = row.creator?.value ? row.creator.value.split("/").pop() : null;
+    let artist = creatorName || creatorId ? { name: creatorName, wikidata: creatorId } : null;
+    if (row.creatorArticle?.value) {
+      try {
+        const s = await wikiSummary(row.creatorArticle.value);
+        artist = { name: creatorName || s.title, wikidata: creatorId, description: s.description,
+                   extract: s.extract, url: s.url };
+      } catch {}
+    }
+    let image, imageLarge;
+    if (row.image?.value) {
+      const base = row.image.value.replace(/^http:/, "https:");
+      image = `${base}?width=1100`;
+      imageLarge = `${base}?width=1800`;
+    } else {
+      image = work.image;
+      imageLarge = work.image;
+    }
+    state.artwork = { ...a,
+      interestId: interest.creators ? null : interest.id,     // a by-artist draw belongs to no area
+      interestLabel: interest.creators ? (interest.label || "Artwork") : interest.label,
+      picked: false,
+      artwork: {
+        wikidata: row.item.value.split("/").pop(),
+        title: work.title,
+        description: work.description,
+        extract: work.extract,
+        url: work.url,
+        year: row.year?.value != null ? Number(row.year.value) : null,
+        location: isQ(row.locationLabel?.value) ? "" : row.locationLabel?.value || "",
+        image,
+        imageLarge,
+      },
+      artist,
+    };
+    renderArt();
+  } catch {} finally {
+    artRerolling = false;
+    $("#art-reroll")?.classList.remove("spin");
+  }
+}
+
+function renderAlbums() {
+  const a = state.albums;
+  if (!a?.albums?.length) {
+    sectionNotes.albums = a?.status === "pending"
+      ? { cls: "dim", text: "pending" }
+      : { cls: "fail", text: `failed — ${a?.error || "no data"}` };
+    return;
+  }
+  sectionNotes.albums = { cls: a.stale ? "dim" : "ok", text: `${a.stale ? "stale · " : ""}${a.date}` };
+
+  UF.seedAlbums(a.albums);
+  const cards = a.albums.map((al, i) => {
+    const acc = ACCENTS[i % ACCENTS.length];
+    const name = `<i>${esc(al.album)}</i>`;
+    const link = al.spotify_url
+      ? `<a href="${esc(al.spotify_url)}" target="_blank" rel="noopener">${name}</a>${al.link_is_search ? '<span class="srch">search</span>' : ""}`
+      : name;
+    const art = al.cover
+      ? `<img class="album-cover" src="${esc(al.cover)}" alt="" loading="lazy">`
+      : ringsSvg(acc, "album-cover");
+    return `<article class="album" style="--acc:${acc}">
+      <button class="cover-btn" data-i="${i}" aria-label="View cover of ${esc(al.album)}">${art}</button>
+      <span class="klabel">${esc(al.header)}</span>
+      <div class="album-head">${esc(al.artist)}<br>${link}
+        ${al.year ? `<span class="album-year">(${esc(al.year)})</span>` : ""}</div>
+      ${al.genres?.length ? `<div class="album-genres">${esc(al.genres.join(" · "))}</div>` : ""}
+      <p>${esc(al.blurb)}</p>
+      ${al.reception ? `<p class="reception">${esc(al.reception)}</p>` : ""}
+      ${UF.control(al.artist, al.album, { genres: al.genres || [] })}
+    </article>`;
+  }).join("");
+
+  $("#albums-sec").innerHTML = sectionHead("Today's albums", a.date) +
+    `<div class="albums">${cards}</div>` +
+    `<a class="crate-link" href="albums.html">All albums &rarr;</a>`;
+  $("#albums-sec").classList.add("on");
+}
+
+const DICE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect x="3.5" y="3.5" width="17" height="17" rx="4"/>
+  <circle cx="8.3" cy="8.3" r="1" fill="currentColor" stroke="none"/>
+  <circle cx="15.7" cy="8.3" r="1" fill="currentColor" stroke="none"/>
+  <circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/>
+  <circle cx="8.3" cy="15.7" r="1" fill="currentColor" stroke="none"/>
+  <circle cx="15.7" cy="15.7" r="1" fill="currentColor" stroke="none"/>
+</svg>`;
+
+let rerolling = false;
+
+/* The wikis section: one payload (data/wikis.json) with a tab per source.
+   The active tab is remembered per browser. Wikipedia keeps its live
+   re-roll against Wikipedia's APIs; the other sources don't answer browser
+   requests, so their die pages through the pool the build fetched. */
+const WTAB_KEY = "ultrafilter:wikiTab";
+let wikiTab = null;
+try { wikiTab = localStorage.getItem(WTAB_KEY); } catch {}
+const wikiSides = {};     // per pool tab: which of the pool are the side picks on show
+
+function wikiTabs() {
+  const w = state.wikis;
+  return (w?.order || Object.keys(w?.tabs || {})).map(id => w.tabs[id]).filter(Boolean);
+}
+function activeWikiTab() {
+  const tabs = wikiTabs();
+  return tabs.find(t => t.id === wikiTab) || tabs.find(t => !t.status) || tabs[0] || null;
+}
+function selectWikiTab(id) {
+  wikiTab = id;
+  try { localStorage.setItem(WTAB_KEY, id); } catch {}
+  renderWiki();
+}
+
+// "Another three": redo the builder's random draw client-side — the three
+// side picks only; the featured article stays. The topic map ships in
+// wikis.json; both Wikipedia APIs answer anonymous CORS requests. Topics are
+// drawn without replacement, each weighted 1 plus the number of liked
+// Wikipedia entries recorded against it (mirroring topicsForDay() in the
+// builder), so hearts steer the die.
+function weightedTopics(topics, count) {
+  const liked = UF.of("wiki").filter(l => l.source === "wikipedia");
+  let pool = topics.map(t => ({ t, weight: 1 + liked.filter(l => l.topic === t.id).length }));
+  const out = [];
+  while (out.length < count && pool.length) {
+    const total = pool.reduce((s, x) => s + x.weight, 0);
+    let r = Math.random() * total, hit = pool[pool.length - 1];
+    for (const x of pool) { r -= x.weight; if (r < 0) { hit = x; break; } }
+    out.push(hit.t);
+    pool = pool.filter(x => x !== hit);
+  }
+  return out;
+}
+
+async function rerollPicks() {
+  const w = state.wikis?.tabs?.wikipedia;
+  if (!w?.topics?.length || rerolling) return;
+  rerolling = true;
+  $("#reroll")?.classList.add("spin");
+  try {
+    const pool = weightedTopics(w.topics, 3);
+    const exclude = new Set([w.tfa?.title, ...(w.picks || []).map(p => p.title)].filter(Boolean));
+    const fresh = [];
+    for (const t of pool) {
+      try {
+        const q = `incategory:"Good articles" articletopic:${t.articleTopics.join("|")}`;
+        const s = await (await fetch(
+          `https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&formatversion=2&origin=*` +
+          `&srsearch=${encodeURIComponent(q)}&srsort=random&srlimit=5&srprop=`,
+          { signal: AbortSignal.timeout(10000) })).json();
+        const hit = (s?.query?.search || []).find(r => !exclude.has(r.title));
+        if (!hit) continue;
+        const sum = await (await fetch(
+          `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(hit.title.replace(/ /g, "_"))}`,
+          { signal: AbortSignal.timeout(10000) })).json();
+        const title = sum?.titles?.normalized || hit.title;
+        exclude.add(title);
+        fresh.push({
+          topicId: t.id, topicLabel: t.label, title,
+          description: sum?.description || "",
+          extract: sum?.extract || "",
+          url: sum?.content_urls?.desktop?.page || `https://en.wikipedia.org/wiki/${hit.title.replace(/ /g, "_")}`,
+          thumbnail: sum?.thumbnail?.source || null,
+        });
+      } catch {}
+    }
+    if (fresh.length) {
+      state.wikis.tabs.wikipedia = { ...w, picks: fresh };
+      renderWiki();
+    }
+  } finally {
+    rerolling = false;
+    $("#reroll")?.classList.remove("spin");
+  }
+}
+
+// The pool die: the lead stays (the morning task's pick, or the day's first
+// draw); the side picks are redrawn at random from the rest of the pool the
+// build fetched, avoiding the ones on show when the pool allows.
+function poolSides(tab) {
+  const rest = (tab.items || []).slice(1);
+  const per = Math.min(tab.perPage || 3, rest.length);
+  let idx = wikiSides[tab.id];
+  if (!idx || idx.length !== per || idx.some(i => i >= rest.length)) {
+    idx = Array.from({ length: per }, (_, i) => i);   // the day's first slice
+    wikiSides[tab.id] = idx;
+  }
+  return { rest, per, idx };
+}
+function rerollSides(tab) {
+  const { rest, per, idx } = poolSides(tab);
+  if (rest.length <= per) return;
+  const cur = new Set(idx);
+  const order = rest.map((_, i) => i).sort(() => Math.random() - .5);
+  wikiSides[tab.id] = [...order.filter(i => !cur.has(i)), ...order.filter(i => cur.has(i))].slice(0, per);
+  $("#reroll")?.classList.add("spin");
+  setTimeout(() => { renderWiki(); }, 350);
+}
+
+function wikiLead(lead, tabId) {
+  if (!lead) return "<div></div>";
+  // Sources without a natural one-liner describe a pick by its first
+  // sentence; on the lead that would just repeat the extract's opening.
+  const desc = lead.description || "";
+  const dup = desc && (lead.extract || "").startsWith(desc.replace(/…$/, ""));
+  const heart = UF.heart("wiki", lead.url,
+    { source: tabId, title: lead.title, url: lead.url, topic: lead.topicId || null }, "lg");
+  return `<div class="tfa">
+      <span class="klabel">${esc(lead.kicker || "")}</span>
+      <span class="tfa-head"><a class="tfa-title" href="${esc(lead.url)}" target="_blank" rel="noopener">${esc(lead.title)}</a>${heart}</span>
+      ${dup ? "" : `<span class="tfa-desc">${esc(desc)}</span>`}
+      <p class="tfa-extract clamp${lead.mono ? " mono" : ""}">${esc(lead.extract)}</p>
+    </div>`;
+}
+function wikiPickRow(p, dot, glyph, tabId) {
+  const heart = UF.heart("wiki", p.url,
+    { source: tabId, title: p.title, url: p.url, topic: p.topicId || null }, "sm");
+  return `
+    <div class="wpick${p.picked ? " picked" : ""}" style="--dot:${dot}">
+      ${glyph}
+      <span class="wpick-main">
+        <a class="wpick-title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+        <span class="wpick-desc">${esc(p.description)}</span>
+      </span>
+      ${heart}
+    </div>`;
+}
+
+// One tab's body: the lead beside its picks, plus whether a die applies.
+function wikiTabBody(tab) {
+  if (!tab || tab.status === "failed" || (!tab.items?.length && !tab.tfa && !tab.picks?.length)) {
+    return { html: `<p class="wiki-note">failed — ${esc(tab?.error || "no data")}</p>`, die: "" };
+  }
+  if (tab.id === "wikipedia") {
+    const lead = tab.tfa ? { ...tab.tfa, kicker: "Featured article" } : null;
+    const picks = (tab.picks || []).map(p =>
+      wikiPickRow(p, p.topicId ? topicColor(p.topicId) : "var(--accent)", icon(p.topicId || "dot"), "wikipedia")).join("");
+    const die = tab.topics?.length
+      ? `<button id="reroll" class="reroll" title="Another three" aria-label="Show another three articles">${DICE}</button>` : "";
+    return { html: `<div class="wiki">${wikiLead(lead, "wikipedia")}<div class="wpicks">${picks}</div></div>`, die };
+  }
+  const { rest, per, idx } = poolSides(tab);
+  const first = tab.items[0];
+  const lead = { ...first, kicker: first.picked ? `${tab.label} · picked` : tab.label };
+  const picks = idx.map(i => rest[i]).map(p => wikiPickRow(p, "var(--accent)", icon("dot"), tab.id)).join("");
+  const die = rest.length > per
+    ? `<button id="reroll" class="reroll" title="Another ${per}" aria-label="Show another ${per} entries">${DICE}</button>` : "";
+  return { html: `<div class="wiki">${wikiLead(lead, tab.id)}<div class="wpicks">${picks}</div></div>`, die };
+}
+
+/* TeX in the tabs flagged `math` is typeset by KaTeX's auto-render, which
+   replaces the $…$, $$…$$, \(…\) and \[…\] spans in the rendered text.
+   Each entry is typeset on its own, with its own macro table, so a
+   \newcommand in one question applies to that question's title and extract
+   and not to its neighbours'. MathJax's \require{…} is dropped (KaTeX has
+   its extensions built in); TeX KaTeX still can't parse stays as source, in
+   the text colour. Before the deferred script has loaded this does nothing. */
+const MATH_DELIMITERS = [
+  { left: "$$", right: "$$", display: true },
+  { left: "\\[", right: "\\]", display: true },
+  { left: "$", right: "$", display: false },
+  { left: "\\(", right: "\\)", display: false },
+];
+function typeset(root) {
+  if (!root || typeof window.renderMathInElement !== "function") return;
+  for (const el of root.querySelectorAll(".tfa, .wpick")) {
+    window.renderMathInElement(el, {
+      delimiters: MATH_DELIMITERS, macros: {}, globalGroup: true,
+      throwOnError: false, errorColor: "inherit", strict: "ignore",
+      preProcess: tex => tex.replace(/\\require\{[^{}]*\}/g, ""),   // MathJax's extension loader
+      ignoredClasses: ["klabel", "uf-heart"],
+    });
+  }
+}
+window.ufMathReady = () => {
+  if ($("#wiki-sec").classList.contains("on") && activeWikiTab()?.math) renderWiki();
+};
+
+function renderWiki() {
+  const w = state.wikis;
+  const tabs = wikiTabs();
+  const ok = tabs.filter(t => t.status !== "failed" && (t.items?.length || t.tfa || t.picks?.length));
+  if (!w || !ok.length) {
+    sectionNotes.wikis = { cls: "fail", text: `failed — ${w?.error || "no data"}` };
+    return;
+  }
+  const off = tabs.filter(t => !ok.includes(t) || t.stale).map(t => t.id);
+  sectionNotes.wikis = {
+    cls: off.length ? "dim" : "ok",
+    text: `${w.date} · ${ok.filter(t => !t.stale).length}/${tabs.length} tabs${off.length ? ` (${off.join(", ")})` : ""}`,
+  };
+
+  const tab = activeWikiTab();
+  const strip = `<div class="wtabs" role="tablist" aria-label="Source">` + tabs.map(t =>
+    `<button class="wtab${ok.includes(t) ? "" : " off"}" role="tab" data-tab="${esc(t.id)}"
+       aria-selected="${t.id === tab.id}">${esc(t.label)}</button>`).join("") + `</div>`;
+
+  // Daily tabs carry their date in the heading when it isn't today's.
+  const dated = tab.date && tab.daily !== false && tab.date !== TODAY_KEY
+    ? `<span class="sh-date">&middot; ${esc(prettyDate(tab.date))}</span>` : "";
+  const stale = tab.stale ? `<span class="dl-note">stale</span>` : "";
+  const body = wikiTabBody(tab);
+  $("#wiki-sec").innerHTML =
+    `<h2 class="section-head">Wikis${dated}${stale}${body.die ? `<span class="dl-note">${body.die}</span>` : ""}</h2>` +
+    strip + body.html;
+  if (tab.math) typeset($("#wiki-sec .wiki"));
+  $("#wiki-sec").classList.add("on");
+}
+
+/* ------------------------------ blogroll ------------------------------- */
+
+/* The roll: which blogs are in the blogroll, pinned, or archived. The live
+   copy (blogroll.json on the data branch) wins once fetched; until then the
+   build's copy in data/blogroll.json stands. A blog removed here disappears
+   from the list at once — its posts are filtered out client-side — while a
+   blog added shows up with the next build. */
+function rollDoc() { return state.roll || state.blogroll?.roll || null; }
+function rollFeeds() { return rollDoc()?.feeds || []; }
+function archivedFeeds() {
+  return new Set(rollFeeds().filter(f => f.status === "archived").map(f => f.name));
+}
+/** The posts of blogs currently in the roll. */
+function livePosts() {
+  const gone = archivedFeeds();
+  return (state.blogroll?.posts || []).filter(p => !gone.has(p.feed));
+}
+
+function visibleCount(topicId) {
+  const posts = livePosts();
+  return topicId === "all" ? posts.length : posts.filter(p => p.topics.includes(topicId)).length;
+}
+
+function renderChips() {
+  const chips = state.blogroll?.topics || [];
+  $("#chips").innerHTML = chips.map(c => `
+    <button class="chip" data-topic="${esc(c.id)}" aria-pressed="${activeTopic === c.id}"
+      style="--dot:${topicColor(c.id)}">
+      ${icon(c.id)}
+      ${esc(c.label)} <span class="n">${visibleCount(c.id)}</span>
+    </button>`).join("");
+  // Clicking the active chip deselects it, returning to the unfiltered view.
+  document.querySelectorAll(".chip").forEach(btn =>
+    btn.addEventListener("click", () => {
+      activeTopic = activeTopic === btn.dataset.topic ? "all" : btn.dataset.topic;
+      renderBlogroll();
+    }));
+}
+
+function renderLedger() {
+  const b = state.blogroll;
+
+  const seg = (label, n) => n ? `<span class="lsec">${label}<span class="ledger-status ${n.cls}">${esc(n.text)}</span></span>` : "";
+
+  const feedRows = (b?.feeds || []).map(f => {
+    const ok = f.status === "ok";
+    const label = ok
+      ? `${f.count} post${f.count === 1 ? "" : "s"}${f.source && f.source !== "direct" ? ` · via ${esc(f.source)}` : ""}`
+      : `failed — ${esc(f.error || "unknown")}`;
+    return `<div class="ledger-row">
+      <a href="${esc(f.site)}" target="_blank" rel="noopener" title="${esc(f.author)}">${esc(f.name)}</a>
+      <span class="ledger-status ${ok ? "ok" : "fail"}">${label}</span>
+    </div>`;
+  }).join("");
+
+  const bNote = b?.posts
+    ? { cls: b.stale ? "dim" : "ok", text: `${b.stale ? "stale · " : ""}${b.feedsOk}/${b.feedsTotal} feeds` }
+    : { cls: "fail", text: `failed — ${b?.error || "no data"}` };
+  const blogrollSeg = feedRows
+    ? `<button class="lsec" id="lfeeds-toggle" aria-expanded="${feedsOpen}">
+        <span><span class="lcaret${feedsOpen ? " open" : ""}">&#9656;</span>Blogroll</span>
+        <span class="ledger-status ${bNote.cls}">${esc(bNote.text)}</span></button>`
+    : seg("Blogroll", bNote);
+
+  $("#ledger").innerHTML =
+    `<div class="ledger-sections"><span class="klabel">Ledger</span>` + blogrollSeg +
+    seg("Wikis", sectionNotes.wikis) +
+    seg("Albums", sectionNotes.albums) +
+    seg("Artwork", sectionNotes.artwork) +
+    seg("Weather", sectionNotes.weather) + `</div>` +
+    (feedsOpen && feedRows ? `<div class="lfeeds">${feedRows}</div>` : "");
+
+  $("#lfeeds-toggle")?.addEventListener("click", () => {
+    feedsOpen = !feedsOpen;
+    renderLedger();
+  });
+}
+
+function renderList() {
+  const all = livePosts()
+    .filter(p => activeTopic === "all" || p.topics.includes(activeTopic));
+
+  if (!all.length) { $("#list").innerHTML = ""; return; }
+  const posts = all.slice(0, postsShown);
+
+  let html = "", lastKey = null;
+  for (const p of posts) {
+    const d = p.date ? new Date(p.date) : null;
+    const key = d && !isNaN(d) ? dateKey(d) : "Undated";
+    if (key !== lastKey) { html += `<h2 class="dateline">${key}</h2>`; lastKey = key; }
+    html += `<div class="post" style="--dot:${topicColor(p.topics[0])}">
+      ${icon(p.topics[0])}
+      <span class="post-main">
+        <a class="post-title" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+        <span class="post-src">${esc(p.feed)}</span>
+      </span>
+      <button class="copy" data-link="${esc(p.link)}">Copy link</button>
+      ${UF.heart("post", p.link, { title: p.title, url: p.link, feed: p.feed, topics: p.topics }, "sm")}
+    </div>`;
+  }
+  if (all.length > posts.length) {
+    html += `<div class="more-wrap"><button id="show-more">Show ${all.length - posts.length} more</button></div>`;
+  }
+  $("#list").innerHTML = html;
+}
+
+// "Monday 27 July", with the year only when it isn't the current one.
+function dateKey(d) {
+  const weekday = d.toLocaleDateString("en-GB", { weekday: "long" });
+  const month = d.toLocaleDateString("en-GB", { month: "long" });
+  const year = d.getFullYear();
+  const suffix = year === new Date().getFullYear() ? "" : ` ${year}`;
+  return `${weekday} ${d.getDate()} ${month}${suffix}`;
+}
+
+function renderStatus() {
+  const b = state.blogroll;
+  if (!b?.posts) {
+    $("#feeds-note").textContent = "no data";
+    $("#status-line").textContent =
+      `Couldn't load data/blogroll.json${b?.error ? ` (${b.error})` : ""}. If this is a fresh checkout, the scheduled job hasn't run yet — trigger it from the Actions tab, or run "npm ci && node scripts/build.mjs" locally.`;
+    return;
+  }
+  const failed = (b.feeds || []).filter(f => f.status !== "ok").length;
+  $("#feeds-note").textContent = `${b.feedsOk} of ${b.feedsTotal} feeds` + (failed ? ` (${failed} failed)` : "");
+  const when = b.generated ? new Date(b.generated) : null;
+  $("#status-line").textContent =
+    `${livePosts().length} posts · updated ${when ? relativeTime(when) : "unknown"}.`;
+}
+
+function relativeTime(then) {
+  const mins = Math.round((Date.now() - then.getTime()) / 60000);
+  if (mins < 2) return "just now";
+  if (mins < 60) return `${mins} minutes ago`;
+  const hrs = Math.round(mins / 60);
+  if (hrs < 24) return `${hrs} hour${hrs === 1 ? "" : "s"} ago`;
+  const days = Math.round(hrs / 24);
+  return `${days} day${days === 1 ? "" : "s"} ago`;
+}
+
+function renderBlogroll() {
+  renderChips();
+  renderLedger();
+  renderList();
+  renderStatus();
+  if ($("#roll-menu").open) renderRollMenu();
+}
+
+async function loadJson(name) {
+  // Cache-buster so a refreshed build shows up without a hard reload.
+  const res = await fetch(`./data/${name}.json?t=${Date.now()}`, { cache: "no-store" });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+async function load() {
+  $("#mast-date").textContent = prettyDate(TODAY_KEY);
+
+  const [b, w, a, art, wx, lk] = await Promise.allSettled(
+    ["blogroll", "wikis", "albums", "artwork", "weather", "likes"].map(loadJson));
+  state.likes = lk.status === "fulfilled" ? lk.value : null;
+  UF.seed(state.likes?.items);   // baked marks, before anything renders a heart
+  state.blogroll = b.status === "fulfilled" ? b.value : { error: b.reason?.message };
+  state.wikis = w.status === "fulfilled" ? w.value : { error: w.reason?.message };
+  state.albums = a.status === "fulfilled" ? a.value : { error: a.reason?.message, status: "failed" };
+  state.artwork = art.status === "fulfilled" ? art.value : { error: art.reason?.message, status: "failed" };
+  state.weather = wx.status === "fulfilled" ? wx.value : null;
+
+  renderArt();
+  renderAlbums();
+  renderWiki();
+  renderBlogroll();
+  loadWeather();   // async; re-renders the ledger row when it settles
+  loadRoll();      // async; the live roll replaces the baked one when it lands
+
+  // Likes: clicks on every heart are delegated from the columns, and a fresh
+  // copy of likes.json quietly restyles the controls once it arrives.
+  UF.bind($(".cols"));
+  UF.onChange = () => UF.syncCtls();
+  UF.refresh();
+}
+
+/**
+ * On desktops, album links first try the Spotify app. A page cannot know
+ * whether the app is installed, so this is an attempt-and-fall-back: navigate
+ * to the spotify: URI, and if the browser hasn't lost focus a moment later
+ * (nothing answered the URI), open the web player instead. Phones are left
+ * alone — open.spotify.com already deep-links into the app there.
+ */
+function maybeOpenInApp(e, href) {
+  const m = href.match(/open\.spotify\.com\/album\/([A-Za-z0-9]+)/);
+  if (!m || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+  e.preventDefault();
+  let answered = false;
+  const settle = () => { answered = true; };
+  addEventListener("blur", settle, { once: true });
+  document.addEventListener("visibilitychange", settle, { once: true });
+  setTimeout(() => {
+    removeEventListener("blur", settle);
+    document.removeEventListener("visibilitychange", settle);
+    if (!answered && !document.hidden) window.open(href, "_blank", "noopener");
+  }, 1200);
+  location.href = `spotify:album:${m[1]}`;
+}
+
+$("#albums-sec").addEventListener("click", e => {
+  if (e.target.closest(".ll-ctl, .uf-heart")) return;   // likes.js handles its own clicks
+  const btn = e.target.closest(".cover-btn");
+  if (btn) return openLightbox(Number(btn.dataset.i));
+  const link = e.target.closest("a");
+  if (link) return maybeOpenInApp(e, link.href);   // search links pass through
+  // On stacked layouts the card itself is an accordion.
+  const card = e.target.closest(".album");
+  if (card && window.matchMedia("(max-width: 64rem)").matches) {
+    card.classList.toggle("open");
+    card.setAttribute("aria-expanded", card.classList.contains("open"));
+  }
+});
+$("#wiki-sec").addEventListener("click", e => {
+  const t = e.target.closest(".wtab");
+  if (t) return selectWikiTab(t.dataset.tab);
+  if (e.target.closest("#reroll")) {
+    const tab = activeWikiTab();
+    return tab?.id === "wikipedia" ? rerollPicks() : rerollSides(tab);
+  }
+});
+$("#art-sec").addEventListener("click", e => {
+  if (e.target.closest("#art-reroll")) return rerollArt();
+  if (e.target.closest(".art-btn")) openArtLightbox();
+});
+$("#lightbox").addEventListener("click", e => {
+  // The X, or anywhere that isn't the artwork itself, closes the view.
+  if (!e.target.closest(".lb-art")) closeLightbox();
+});
+document.addEventListener("keydown", e => {
+  if (e.key !== "Escape") return;
+  if (!$("#lightbox").hidden) closeLightbox();
+  else closeThemeMenu();
+});
+
+$("#theme-btn").addEventListener("click", e => {
+  e.stopPropagation();
+  const menu = $("#theme-menu");
+  if (menu.hidden) { renderThemeMenu(); menu.hidden = false; $("#theme-btn").setAttribute("aria-expanded", "true"); }
+  else closeThemeMenu();
+});
+$("#theme-menu").addEventListener("click", e => {
+  // Re-rendering the menu detaches the clicked node, which would make the
+  // outside-click closer below misread this as an outside click — so the
+  // menu stays open for browsing; Esc or a click elsewhere dismisses it.
+  e.stopPropagation();
+  const mode = e.target.closest(".mode-btn");
+  if (mode) { setTheme(themeFamily, mode.dataset.mode); renderThemeMenu(); return; }
+  const opt = e.target.closest(".theme-opt");
+  if (opt) { setTheme(opt.dataset.theme, themeMode); renderThemeMenu(); }
+});
+document.addEventListener("click", e => {
+  if (!e.target.closest("#theme-ui")) closeThemeMenu();
+});
+
+$("#list").addEventListener("click", async e => {
+  if (e.target.id === "show-more") {
+    postsShown = Infinity;
+    renderList();
+    return;
+  }
+  const btn = e.target.closest(".copy");
+  if (!btn) return;
+  try {
+    await navigator.clipboard.writeText(btn.dataset.link);
+    btn.textContent = "Copied";
+  } catch {
+    btn.textContent = "Couldn't copy";
+  }
+  setTimeout(() => { btn.textContent = "Copy link"; }, 1200);
+});
+
+/* ------------------------------ add a blog ------------------------------ */
+
+/* "Add a blog…" in the blogroll menu. Discovery and verification run in
+   the browser — through the same read-through proxies the build uses, since
+   most blogs don't send CORS headers — and the entry joins blogroll.json on
+   the data branch through commitRoll above. A push to data doesn't deploy,
+   so the dialog also asks Actions for a build (which needs a token with
+   Actions write); otherwise the posts arrive with the next scheduled one. */
+
+const LS_TOKEN = "ultrafilter:ghToken", LS_REPO = "ultrafilter:ghRepo";
+const lsGet = k => { try { return localStorage.getItem(k) || ""; } catch { return ""; } };
+const lsSet = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch {} };
+
+// On GitHub Pages the repository is readable off the URL; anywhere else
+// (localhost, a custom domain) the dialog shows a repository field instead.
+function repoFromUrl() {
+  const m = location.hostname.match(/^([^.]+)\.github\.io$/i);
+  const seg = location.pathname.split("/").filter(Boolean)[0];
+  return m && seg ? `${m[1]}/${seg}` : "";
+}
+const currentRepo = () => repoFromUrl() || lsGet(LS_REPO);
+
+let afVerified = null;   // { url, count, source } for the last feed that parsed
+let afBusy = false;
+
+// Same philosophy as the build: a source only counts if its response
+// actually parses as a feed, and failures fall through to the next source.
+async function fetchFeedText(url) {
+  const sources = [
+    { url, label: "direct" },
+    { url: "https://api.allorigins.win/raw?url=" + encodeURIComponent(url), label: "proxy" },
+    { url: "https://r.jina.ai/" + url, label: "proxy",
+      headers: { "X-Return-Format": "html", "X-Respond-With": "html" } },
+  ];
+  const problems = [];
+  for (const s of sources) {
+    try {
+      const res = await fetch(s.url, { headers: s.headers || {}, signal: AbortSignal.timeout(15000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return { text: await res.text(), source: s.label };
+    } catch (err) { problems.push(`${s.label}: ${err.message || err}`); }
+  }
+  throw new Error(problems.join(" | "));
+}
+
+// Feed XML -> { count, title, site, author }; throws if it isn't a feed.
+function parseFeed(txt) {
+  const doc = new DOMParser().parseFromString(txt, "text/xml");
+  if (doc.querySelector("parsererror")) throw new Error("not a feed");
+  const items = doc.querySelectorAll("item, entry");
+  if (!items.length) throw new Error("no <item> or <entry> elements");
+  const topLevel = sel =>
+    [...doc.querySelectorAll(sel)].find(el => !el.closest("item, entry")) || null;
+  let site = "";
+  for (const l of doc.querySelectorAll("link")) {
+    if (l.closest("item, entry")) continue;
+    const href = l.getAttribute("href");
+    if (href) {                                   // Atom <link rel href>
+      if ((l.getAttribute("rel") || "alternate") === "alternate") { site = href; break; }
+      if (!site) site = href;
+    } else if (!site && l.textContent.trim().startsWith("http")) {
+      site = l.textContent.trim();                // RSS <link>text</link>
+    }
+  }
+  let author = "";
+  const ed = topLevel("managingEditor");          // RSS: "mail@x.org (Name)"
+  if (ed) author = (ed.textContent.match(/\(([^)]+)\)/) || [])[1] || "";
+  if (!author) author = (topLevel("author")?.querySelector("name")?.textContent || "").trim();
+  return { count: items.length,
+           title: (topLevel("title")?.textContent || "").trim(),
+           site: site.trim(), author: author.trim() };
+}
+
+// The address may be the feed itself, or a page that links to one (or hides
+// one at a well-known path). Returns { feed, source, count, title, site, author }.
+async function discoverFeed(input) {
+  const first = await fetchFeedText(input).catch(err => {
+    throw new Error(`couldn't fetch that address — ${err.message || err}`);
+  });
+  try { return { feed: input, source: first.source, ...parseFeed(first.text) }; } catch {}
+
+  const page = new DOMParser().parseFromString(first.text, "text/html");
+  const cands = [];
+  for (const l of page.querySelectorAll('link[rel="alternate"]')) {
+    if (!/(rss|atom)\+xml/i.test(l.getAttribute("type") || "")) continue;
+    try { cands.push(new URL(l.getAttribute("href"), input).href); } catch {}
+  }
+  const root = input.endsWith("/") ? input : input + "/";
+  for (const g of ["feed/", "feed.xml", "rss", "rss.xml", "atom.xml", "index.xml"])
+    cands.push(root + g);
+
+  const seen = new Set();
+  for (const c of cands) {
+    if (seen.has(c)) continue;
+    seen.add(c);
+    try {
+      const { text, source } = await fetchFeedText(c);
+      const info = parseFeed(text);
+      return { feed: c, source,
+               ...info,
+               title: info.title || (page.querySelector("title")?.textContent || "").trim(),
+               site: info.site || input };
+    } catch {}
+  }
+  throw new Error("no feed found at that address — paste the feed URL directly if you know it");
+}
+
+function b64encode(s) {
+  let bin = "";
+  for (const b of new TextEncoder().encode(s)) bin += String.fromCharCode(b);
+  return btoa(bin);
+}
+function b64decode(s) {
+  return new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s+/g, "")), c => c.charCodeAt(0)));
+}
+const ghHeaders = t => ({ Authorization: `Bearer ${t}`, Accept: "application/vnd.github+json",
+                          "X-GitHub-Api-Version": "2022-11-28" });
+
+/* ------------------------------ the roll ------------------------------- */
+
+/* blogroll.json on the data branch, read and written through the contents
+   API with the same token as the likes. Every change is a read-modify-write
+   of the whole file (the task and other browsers write it too), serialized
+   here and retried when the file moves underneath us. */
+
+const ROLL_PATH = "blogroll.json", ROLL_BRANCH = "data";
+const WORKFLOW_FILE = "refresh-feeds.yml";
+const rollApi = () => `https://api.github.com/repos/${currentRepo()}/contents/${ROLL_PATH}`;
+const normUrl = u => String(u || "").trim().replace(/^https?:\/\//i, "").replace(/^www\./i, "").replace(/\/+$/, "").toLowerCase();
+
+let rollWrite = Promise.resolve();
+function commitRoll(mutate, message) {
+  const run = () => commitRollNow(mutate, message);
+  rollWrite = rollWrite.then(run, run);
+  return rollWrite;
+}
+
+async function commitRollNow(mutate, message, attempt = 1) {
+  const token = lsGet(LS_TOKEN);
+  if (!token) throw new Error("paste a GitHub token first");
+  if (!currentRepo()) throw new Error("can't tell which repository this is");
+
+  const got = await fetch(`${rollApi()}?ref=${ROLL_BRANCH}&t=${Date.now()}`, { headers: ghHeaders(token) });
+  let sha = null, doc;
+  if (got.ok) {
+    const file = await got.json();
+    sha = file.sha;
+    doc = JSON.parse(b64decode(file.content));
+  } else if (got.status === 401 || got.status === 403) {
+    throw new Error("GitHub rejected the token — paste a fresh one");
+  } else if (got.status === 404) {
+    // No roll in the store yet: start from what the build published.
+    doc = { version: 1, feeds: rollFeeds().map(f => ({ ...f })) };
+  } else {
+    throw new Error(`GitHub HTTP ${got.status}`);
+  }
+  if (!Array.isArray(doc.feeds)) doc.feeds = [];
+
+  mutate(doc);   // throws to refuse (a duplicate, a name that isn't there)
+  doc.version = 1;
+  doc.updated = new Date().toISOString();
+
+  const put = await fetch(rollApi(), {
+    method: "PUT",
+    headers: { ...ghHeaders(token), "Content-Type": "application/json" },
+    body: JSON.stringify({ message, content: b64encode(JSON.stringify(doc, null, 1) + "\n"),
+                           branch: ROLL_BRANCH, ...(sha ? { sha } : {}) }),
+  });
+  if (put.status === 409 || put.status === 422) {
+    if (attempt < 3) return commitRollNow(mutate, message, attempt + 1);   // raced another writer
+    throw new Error(`${ROLL_PATH} changed underneath us — try again`);
+  }
+  if (put.status === 401 || put.status === 403) throw new Error("GitHub rejected the token — paste a fresh one");
+  if (put.status === 404) throw new Error(`GitHub can't see ${currentRepo()}'s ${ROLL_BRANCH} branch — check the token's repository access`);
+  if (!put.ok) throw new Error(`commit failed — GitHub HTTP ${put.status}`);
+
+  state.roll = { feeds: doc.feeds, updated: doc.updated, source: "live" };
+  return doc;
+}
+
+/** The live roll, on load: through the API with a token, else raw. */
+async function loadRoll() {
+  const repo = currentRepo();
+  if (!repo) return;
+  const token = lsGet(LS_TOKEN);
+  try {
+    const res = token
+      ? await fetch(`${rollApi()}?ref=${ROLL_BRANCH}&t=${Date.now()}`,
+          { headers: { ...ghHeaders(token), Accept: "application/vnd.github.raw+json" } })
+      : await fetch(`https://raw.githubusercontent.com/${repo}/${ROLL_BRANCH}/${ROLL_PATH}?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) return;
+    const doc = await res.json();
+    if (!Array.isArray(doc.feeds)) return;
+    if (state.roll?.source === "live") return;   // a write landed meanwhile; it is fresher
+    state.roll = { feeds: doc.feeds, updated: doc.updated, source: "live" };
+    renderBlogroll();
+  } catch { /* offline is fine; the baked roll stands */ }
+}
+
+/** Kicks off a build so a new blog's posts don't wait for the schedule.
+ *  Needs Actions write on the token; without it this quietly does nothing. */
+async function triggerRebuild() {
+  try {
+    const res = await fetch(`https://api.github.com/repos/${currentRepo()}/actions/workflows/${WORKFLOW_FILE}/dispatches`, {
+      method: "POST",
+      headers: { ...ghHeaders(lsGet(LS_TOKEN)), "Content-Type": "application/json" },
+      body: JSON.stringify({ ref: "main" }),
+    });
+    return res.status === 204;
+  } catch { return false; }
+}
+
+/* The menu. */
+
+function shortDate(key) {
+  const d = new Date(`${key}T12:00:00`);
+  if (isNaN(d)) return key || "";
+  const s = d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+  return d.getFullYear() === new Date().getFullYear() ? s : `${s} ${d.getFullYear()}`;
+}
+const daysSince = key => Math.floor((Date.parse(`${TODAY_KEY}T00:00:00Z`) - Date.parse(`${key}T00:00:00Z`)) / 86400000);
+
+const PIN_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 3 3v2H7v-2l3-3-1-6z"/><path d="M12 14v7"/></svg>`;
+const X_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>`;
+
+function rollLikes() {
+  const counts = new Map();
+  for (const p of UF.of("post")) counts.set(p.feed, (counts.get(p.feed) || 0) + 1);
+  return counts;
+}
+
+function renderRollMenu() {
+  const menu = $("#roll-menu");
+  const feeds = rollFeeds();
+  const policy = state.blogroll?.policy || { targetSize: 40, trialDays: 42 };
+  const likes = rollLikes();
+  const byName = (a, b) => a.name.localeCompare(b.name);
+  const inRoll = [...feeds.filter(f => f.status === "pinned").sort(byName),
+                  ...feeds.filter(f => f.status !== "pinned" && f.status !== "archived").sort(byName)];
+  const archive = feeds.filter(f => f.status === "archived")
+    .sort((a, b) => String(b.archived || "").localeCompare(String(a.archived || "")) || byName(a, b));
+
+  const who = by => by === "task" ? " by the task" : "";
+  const row = f => {
+    const n = likes.get(f.name) || 0;
+    const bits = [];
+    if (f.author && f.author !== f.name) bits.push(esc(f.author));
+    else if (f.added) {
+      bits.push(`added ${esc(shortDate(f.added))}${who(f.addedBy)}`);
+      if (!n && f.status !== "pinned") {   // pinned blogs never rotate out
+        const left = policy.trialDays - daysSince(f.added);
+        bits.push(left > 0 ? `${left} day${left === 1 ? "" : "s"} left` : `<span class="due">due for rotation</span>`);
+      }
+    }
+    if (n) bits.push(`<span class="liked">${n} liked</span>`);
+    return `<div class="roll-row${f.status === "pinned" ? " pinned" : ""}" style="--dot:${topicColor(f.topics?.[0])}">
+      ${icon(f.topics?.[0])}
+      <span class="roll-main">
+        <a class="roll-name" href="${esc(f.site)}" target="_blank" rel="noopener"${f.note ? ` title="${esc(f.note)}"` : ""}>${esc(f.name)}</a>
+        <span class="roll-meta">${bits.join(" · ")}</span>
+      </span>
+      <span class="roll-acts">
+        <button class="roll-act" data-act="${f.status === "pinned" ? "unpin" : "pin"}" data-name="${esc(f.name)}"
+          aria-pressed="${f.status === "pinned"}" title="${f.status === "pinned" ? "Unpin" : "Pin"}"
+          aria-label="${f.status === "pinned" ? "Unpin" : "Pin"} ${esc(f.name)}">${PIN_ICON}</button>
+        <button class="roll-act" data-act="remove" data-name="${esc(f.name)}" title="Remove"
+          aria-label="Remove ${esc(f.name)}">${X_ICON}</button>
+      </span>
+    </div>`;
+  };
+  const arow = f => `<div class="roll-row" style="--dot:${topicColor(f.topics?.[0])}">
+      ${icon(f.topics?.[0])}
+      <span class="roll-main">
+        <a class="roll-name" href="${esc(f.site)}" target="_blank" rel="noopener">${esc(f.name)}</a>
+        <span class="roll-meta">${[f.archived ? `archived ${esc(shortDate(f.archived))}${who(f.archivedBy)}` : "archived",
+                                    f.reason ? esc(f.reason) : ""].filter(Boolean).join(" · ")}</span>
+      </span>
+      <span class="roll-acts">
+        <button class="roll-act txt" data-act="restore" data-name="${esc(f.name)}"
+          aria-label="Restore ${esc(f.name)}">Restore</button>
+      </span>
+    </div>`;
+
+  const list = rollTab === "archive" ? archive.map(arow) : inRoll.map(row);
+  const pinned = feeds.filter(f => f.status === "pinned").length;
+  const note = rollMsg.text
+    ? `<span class="roll-note ${rollMsg.cls}">${esc(rollMsg.text)}</span>`
+    : `<span class="roll-note">${inRoll.length} of ${policy.targetSize}${pinned ? ` · ${pinned} pinned` : ""}${
+        rollDoc()?.source === "live" ? "" : " · as built"}</span>`;
+  // Keep the list's scroll position across the re-render a click causes.
+  const scrolled = menu.querySelector(".roll-list")?.scrollTop || 0;
+  menu.innerHTML = `<div class="roll-panel">
+    <div class="roll-head"><h2 id="roll-title">Blogroll</h2>
+      <button class="roll-close" type="button" aria-label="Close">${X_ICON}</button></div>
+    <div class="mode-row" role="tablist" aria-label="Roll or archive">
+      <button class="mode-btn" role="tab" data-rtab="roll" aria-pressed="${rollTab === "roll"}">In the roll<span class="n">${inRoll.length}</span></button>
+      <button class="mode-btn" role="tab" data-rtab="archive" aria-pressed="${rollTab === "archive"}">Archive<span class="n">${archive.length}</span></button>
+    </div>
+    <div class="roll-list">${list.join("") || `<div class="roll-empty" hidden><!-- nothing on this tab --></div>`}</div>
+    <div class="roll-foot">${note}<button id="roll-add">Add a blog…</button></div>
+  </div>`;
+  menu.querySelector(".roll-list").scrollTop = scrolled;
+}
+
+let rollMsg = { text: "", cls: "" };   // the footer line while a change is saving, or its error
+function rollNote(text, cls) {
+  rollMsg = { text: text || "", cls: cls || "" };
+  if ($("#roll-menu").open) renderRollMenu();
+}
+
+function openRollMenu() {
+  renderRollMenu();
+  $("#roll-menu").showModal();
+  $("#roll-btn").setAttribute("aria-expanded", "true");
+}
+function closeRollMenu() {
+  if ($("#roll-menu").open) $("#roll-menu").close();
+}
+$("#roll-menu").addEventListener("close", () => $("#roll-btn").setAttribute("aria-expanded", "false"));
+
+function rollMutation(act, name) {
+  return doc => {
+    const f = doc.feeds.find(f => f.name === name);
+    if (!f) throw new Error(`“${name}” isn't in ${ROLL_PATH}`);
+    if (act === "pin") f.status = "pinned";
+    if (act === "unpin") f.status = "active";
+    if (act === "remove") { f.status = "archived"; f.archived = TODAY_KEY; f.archivedBy = "mark"; f.reason = "removed"; }
+    if (act === "restore") {
+      f.status = "active"; f.added = TODAY_KEY; f.addedBy = "mark";
+      delete f.archived; delete f.archivedBy; delete f.reason;
+    }
+  };
+}
+
+async function rollAction(act, name) {
+  if (!lsGet(LS_TOKEN)) return UF.openDialog();   // the shared token panel
+  // Locally first, so the list answers at once; the commit then confirms.
+  const local = rollDoc();
+  if (!local) return;
+  const copy = { ...local, feeds: local.feeds.map(f => ({ ...f })) };
+  try { rollMutation(act, name)(copy); } catch (err) { return rollNote(String(err.message || err), "fail"); }
+  state.roll = copy;
+  renderBlogroll();
+  rollNote("saving…");
+  try {
+    await commitRoll(rollMutation(act, name), `Blogroll: ${act} ${name}`);
+    rollNote("");
+  } catch (err) {
+    rollNote(String(err.message || err), "fail");
+    state.roll = null;
+    loadRoll();
+  }
+  renderBlogroll();
+}
+
+$("#roll-btn").addEventListener("click", () => openRollMenu());
+$("#roll-menu").addEventListener("click", e => {
+  // The dialog element itself is only hit through the backdrop (the panel
+  // fills it), so that click, like the X and Esc, closes the modal.
+  if (e.target === $("#roll-menu") || e.target.closest(".roll-close")) { closeRollMenu(); return; }
+  const tab = e.target.closest("[data-rtab]");
+  if (tab) { rollTab = tab.dataset.rtab; renderRollMenu(); return; }
+  if (e.target.closest("#roll-add")) { closeRollMenu(); openAddDialog(); return; }
+  const act = e.target.closest(".roll-act");
+  if (act) rollAction(act.dataset.act, act.dataset.name);
+});
+
+/* ------------------------------ add a blog ------------------------------ */
+
+async function commitFeed(entry) {
+  await commitRoll(doc => {
+    const dupe = doc.feeds.find(f => normUrl(f.feed) === normUrl(entry.feed) || (normUrl(f.site) && normUrl(f.site) === normUrl(entry.site)));
+    if (dupe) throw new Error(`already ${dupe.status === "archived" ? "in the archive" : "on the blogroll"} as “${dupe.name}”`);
+    doc.feeds.push({ name: entry.name, author: entry.author, site: entry.site, feed: entry.feed,
+                     topics: entry.topics, status: "active", added: TODAY_KEY, addedBy: "mark" });
+  }, `Blogroll: add ${entry.name}`);
+  renderBlogroll();
+}
+
+function afStatus(msg, cls) {
+  const el = $("#af-status");
+  el.textContent = msg;
+  el.className = "af-status" + (cls ? ` ${cls}` : "");
+}
+
+function openAddDialog() {
+  $("#af-topics").innerHTML = (state.blogroll?.topics || []).map(t => `
+    <button type="button" class="chip af-topic" data-id="${esc(t.id)}" aria-pressed="false"
+      style="--dot:${topicColor(t.id)}">${icon(t.id)}${esc(t.label)}</button>`).join("");
+  $("#add-form").reset();
+  afVerified = null;
+  afBusy = false;
+  $("#af-token").placeholder = lsGet(LS_TOKEN) ? "saved — leave blank to keep" : "github_pat_…";
+  $("#af-repo-row").hidden = !!repoFromUrl();
+  $("#af-repo").value = lsGet(LS_REPO);
+  $("#af-submit").disabled = false;
+  $("#af-cancel").textContent = "Cancel";
+  afStatus("");
+  $("#add-dialog").showModal();
+}
+
+async function afLookup() {
+  const raw = $("#af-url").value.trim();
+  if (!raw) return afStatus("enter the blog's address first", "fail");
+  const input = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
+  $("#af-lookup").disabled = true;
+  afStatus("looking for a feed…", "dim");
+  try {
+    const r = await discoverFeed(input);
+    $("#af-feed").value = r.feed;
+    if (!$("#af-name").value) $("#af-name").value = r.title;
+    if (!$("#af-author").value) $("#af-author").value = r.author;
+    if (!$("#af-site").value) $("#af-site").value = r.site || input;
+    afVerified = { url: r.feed, count: r.count, source: r.source };
+    afStatus(`feed verified — ${r.count} item${r.count === 1 ? "" : "s"}` +
+             (r.source === "direct" ? "" : " · via proxy"), "ok");
+  } catch (err) {
+    afStatus(String(err.message || err), "fail");
+  }
+  $("#af-lookup").disabled = false;
+}
+
+async function afSubmit(e) {
+  e.preventDefault();
+  if (afBusy) return;
+  const name = $("#af-name").value.trim();
+  const site = $("#af-site").value.trim();
+  const feed = $("#af-feed").value.trim();
+  const author = $("#af-author").value.trim() || name;
+  const topics = [...document.querySelectorAll('.af-topic[aria-pressed="true"]')].map(b => b.dataset.id);
+  const tokenIn = $("#af-token").value.trim();
+  if (tokenIn) { lsSet(LS_TOKEN, tokenIn); $("#af-token").value = ""; }
+  if (!$("#af-repo-row").hidden) lsSet(LS_REPO, $("#af-repo").value.trim());
+
+  if (!feed || !name) return afStatus("need at least a name and a feed URL — try Look up", "fail");
+  if (!topics.length) return afStatus("pick at least one topic", "fail");
+  if (!lsGet(LS_TOKEN)) return afStatus("paste a GitHub token first (note below)", "fail");
+  if (!currentRepo()) return afStatus("can't tell which repository this is — fill in the repository field", "fail");
+
+  afBusy = true;
+  $("#af-submit").disabled = true;
+  try {
+    if (afVerified?.url !== feed) {
+      afStatus("verifying the feed…", "dim");
+      const { text, source } = await fetchFeedText(feed);
+      afVerified = { url: feed, count: parseFeed(text).count, source };
+    }
+    afStatus(`committing to ${ROLL_PATH}…`, "dim");
+    await commitFeed({ name, author, site, feed, topics });
+    const kicked = await triggerRebuild();
+    afStatus(kicked
+      ? "committed — a build is running; the blog's posts appear in a few minutes"
+      : "committed — the blog's posts appear with the next scheduled build (within two hours)", "ok");
+    $("#af-cancel").textContent = "Close";
+  } catch (err) {
+    afStatus(String(err.message || err), "fail");
+    $("#af-submit").disabled = false;
+  }
+  afBusy = false;
+}
+
+$("#af-lookup").addEventListener("click", afLookup);
+$("#af-url").addEventListener("keydown", e => {
+  if (e.key === "Enter") { e.preventDefault(); afLookup(); }
+});
+$("#af-topics").addEventListener("click", e => {
+  const t = e.target.closest(".af-topic");
+  if (t) t.setAttribute("aria-pressed", t.getAttribute("aria-pressed") === "true" ? "false" : "true");
+});
+$("#add-form").addEventListener("submit", afSubmit);
+$("#af-cancel").addEventListener("click", () => $("#add-dialog").close());
+
+load();
+</script>
+</body>
+</html>

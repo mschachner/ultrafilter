@@ -1,0 +1,125 @@
+{
+ "generated": "2026-12-19T07:55:25.528Z",
+ "date": "2026-12-19",
+ "interests": [
+  {
+   "id": "modern",
+   "label": "Modern art",
+   "movements": [
+    "Q38166"
+   ],
+   "weight": 3,
+   "viaCreator": true
+  },
+  {
+   "id": "implandscape",
+   "label": "Impressionist landscapes",
+   "movements": [
+    "Q40415"
+   ],
+   "genres": [
+    "Q191163"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "abex",
+   "label": "Abstract Expressionism",
+   "movements": [
+    "Q177725"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "surrealism",
+   "label": "Surrealism",
+   "movements": [
+    "Q39427"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "ukiyoe",
+   "label": "Ukiyo-e",
+   "genres": [
+    "Q185905"
+   ],
+   "classes": [
+    "Q3305213",
+    "Q11060274",
+    "Q28913685",
+    "Q18219090",
+    "Q19960510"
+   ]
+  },
+  {
+   "id": "popart",
+   "label": "Pop Art",
+   "movements": [
+    "Q134147"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "contemporary",
+   "label": "Contemporary",
+   "movements": [
+    "Q186030"
+   ],
+   "from": 1960,
+   "viaCreator": true
+  },
+  {
+   "id": "sculpture",
+   "label": "Sculpture",
+   "classes": [
+    "Q860861"
+   ],
+   "from": 1900
+  }
+ ],
+ "interestId": "surrealism",
+ "interestLabel": "Surrealism",
+ "picked": false,
+ "pickKey": "",
+ "recent": [
+  "Q2663568",
+  "Q5412116",
+  "Q5412116",
+  "Q47485629",
+  "Q47485629",
+  "Q47485629",
+  "Q47485629",
+  "Q19912621",
+  "Q19912621",
+  "Q573949",
+  "Q573949",
+  "Q16487556",
+  "Q16487556",
+  "Q17492818",
+  "Q17492818",
+  "Q16993442",
+  "Q16993442",
+  "Q28554204",
+  "Q28554204",
+  "Q29784159"
+ ],
+ "artwork": {
+  "wikidata": "Q29784159",
+  "title": "Angel, Still Groping",
+  "description": "1939 painting by Paul Klee",
+  "extract": "Angel, Still Groping is a watercolor on paper painting by Swiss-German painter Paul Klee, from 1939. It is held at the Zentrum Paul Klee, in Bern.",
+  "url": "https://en.wikipedia.org/wiki/Angel%2C_Still_Groping",
+  "year": 1939,
+  "location": "Bern",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Klee%20~%20Engel%2C%20noch%20tastend%20~%201939.jpg?width=1100",
+  "imageLarge": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Klee%20~%20Engel%2C%20noch%20tastend%20~%201939.jpg?width=1800"
+ },
+ "artist": {
+  "name": "Paul Klee",
+  "wikidata": "Q44007",
+  "description": "Swiss-German painter (1879–1940)",
+  "extract": "Paul Klee was a Swiss-born German artist. His highly individual style was influenced by movements in art that included expressionism, cubism, and surrealism.",
+  "url": "https://en.wikipedia.org/wiki/Paul_Klee"
+ }
+}

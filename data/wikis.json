@@ -1,0 +1,512 @@
+{
+ "generated": "2026-12-19T18:29:54.355Z",
+ "date": "2026-12-19",
+ "order": [
+  "wikipedia",
+  "nlab",
+  "sep",
+  "attic",
+  "oeis",
+  "mathoverflow",
+  "arxiv"
+ ],
+ "tabs": {
+  "wikipedia": {
+   "generated": "2026-12-19T07:55:15.395Z",
+   "date": "2026-12-19",
+   "topics": [
+    {
+     "id": "math",
+     "label": "Mathematics",
+     "articleTopics": [
+      "mathematics"
+     ]
+    },
+    {
+     "id": "sci",
+     "label": "Sciences",
+     "articleTopics": [
+      "physics",
+      "chemistry",
+      "biology",
+      "space"
+     ]
+    },
+    {
+     "id": "arthist",
+     "label": "Art history",
+     "articleTopics": [
+      "visual-arts",
+      "architecture"
+     ]
+    },
+    {
+     "id": "arts",
+     "label": "Arts",
+     "articleTopics": [
+      "performing-arts",
+      "music"
+     ]
+    },
+    {
+     "id": "climate",
+     "label": "Climate",
+     "articleTopics": [
+      "earth-and-environment"
+     ]
+    }
+   ],
+   "pickKey": "",
+   "tfa": {
+    "title": "Martinique macaw",
+    "description": "Extinct species of bird",
+    "extract": "The Martinique macaw or orange-bellied macaw is a hypothetical extinct species of macaw which may have lived on the Lesser Antillean island of Martinique, in the eastern Caribbean Sea. It was scientifically described by Walter Rothschild in 1905, based on a 1630s description of blue and orange-yellow macaws by Jacques Bouton. No other evidence of its existence is known, but it may have been depicted in a 1626 painting. Some writers have suggested that the birds observed were actually blue-and-yellow macaws. The red-tailed blue-and-yellow macaw, another species named by Rothschild in 1907 based on a 1658 account, may be identical to the Martinique macaw, if either ever existed.",
+    "url": "https://en.wikipedia.org/wiki/Martinique_macaw",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ara_martinica.jpg/960px-Ara_martinica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   "picks": [
+    {
+     "topicId": "climate",
+     "topicLabel": "Climate",
+     "title": "Mount Bailey (Oregon)",
+     "description": "Inactive volcano in Oregon, United States",
+     "extract": "Mount Bailey is a relatively young tephra cone and shield volcano in the Cascade Range, located on the opposite side of Diamond Lake from Mount Thielsen in southern Oregon, United States. Bailey consists of a 2,000-foot (610 m)-high main cone on top of an old basaltic andesite shield volcano. With a volume of 8 to 9 km3, Mount Bailey is slightly smaller than neighboring Diamond Peak. Mount Bailey is a popular destination for recreational activities. Well known in the Pacific Northwest region as a haven for skiing in the winter months, the mountain's transportation, instead of a conventional chairlift, is provided by snowcats—treaded, tractor-like vehicles that can ascend Bailey's steep, snow-covered slopes and carry skiers to the higher reaches of the mountain. In the summer months, a 5-mile (8 km) hiking trail gives foot access to Bailey's summit. Mount Bailey is one of Oregon's Matterhorns.",
+     "url": "https://en.wikipedia.org/wiki/Mount_Bailey_(Oregon)",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mount_Bailey_-_Oregon.JPG/330px-Mount_Bailey_-_Oregon.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+     "topicId": "math",
+     "topicLabel": "Mathematics",
+     "title": "Znám's problem",
+     "description": "On divisibility among sets of integers",
+     "extract": "In number theory, Znám's problem asks which sets of integers have the property that each integer in the set is a proper divisor of the product of the other integers in the set, plus 1. Znám's problem is named after the Slovak mathematician Štefan Znám, who suggested it in 1972, although other mathematicians had considered similar problems around the same time.",
+     "url": "https://en.wikipedia.org/wiki/Zn%C3%A1m's_problem",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Znam-2-3-11-23-31.svg/330px-Znam-2-3-11-23-31.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+     "topicId": "sci",
+     "topicLabel": "Sciences",
+     "title": "Euophrys cochlea",
+     "description": "Species of jumping spider",
+     "extract": "Euophrys cochlea is a species of jumping spider in the genus Euophrys that is endemic to South Africa. The species was first described in 2014 by Wanda Wesołowska, Galina Azarkina and Anthony Russell-Smith. It is a medium-sized brown spider, with a body that consists of a cephalothorax that is between 1.7 and 2.4 mm long and an abdomen between 1.7 and 2.9 mm (0.11 in) long. The cephalothorax has a dark brown carapace, or topside. The spider's eye field is darker, with black rings around the eyes but marked with a white patch. The female has a yellowish-brown abdomen while the male is a darker brown. While the female has light brown to yellow legs, the male's legs whitish-yellow or yellowish-orange. The spider is most easily differentiated from others species in the genus by its screw-like embolus, part of the male's copulatory organs. This is recalled in the species name, the Latin word for 'screw'.",
+     "url": "https://en.wikipedia.org/wiki/Euophrys_cochlea",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Euophrys_cochlea_-_Rudolph_Steenkamp_-_238650784.jpeg/330px-Euophrys_cochlea_-_Rudolph_Steenkamp_-_238650784.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+   ],
+   "id": "wikipedia",
+   "label": "Wikipedia"
+  },
+  "nlab": {
+   "items": [
+    {
+     "title": "free cocompletion",
+     "description": "Passing from a category $C$ to its presheaf category $PSh(C) := [C^{op},Set]$ may be regarded as the operation of “freely adjoining colimits to $C$”.",
+     "extract": "Passing from a category $C$ to its presheaf category $PSh(C) := [C^{op},Set]$ may be regarded as the operation of “freely adjoining colimits to $C$”. A slightly more precise version of this statement is that the Yoneda embedding is the free cocompletion of $C$. The universal property of the Yoneda embedding is expressed in terms of the Yoneda extension of any functor $F : C \\to D$ to a category $D$ with colimits. There is also an alternative construction of the free cocomplete category, given by the free strict cocompletion.",
+     "url": "https://ncatlab.org/nlab/show/free+cocompletion"
+    },
+    {
+     "title": "free action",
+     "description": "of a group $G$ on a set $X$ is called free if for every $x \\in X$, the equation $g \\cdot x = x$ implies $g = \\mathrm{e}$ (the neutral element), hence if only the action of the neutral element has fixed points Equivalently, an action is free if and only if for any pair of elements $x,y \\in X$, there is at most one group element $g \\in G$ such that $g \\cdot x = y$.",
+     "extract": "of a group $G$ on a set $X$ is called free if for every $x \\in X$, the equation $g \\cdot x = x$ implies $g = \\mathrm{e}$ (the neutral element), hence if only the action of the neutral element has fixed points Equivalently, an action is free if and only if for any pair of elements $x,y \\in X$, there is at most one group element $g \\in G$ such that $g \\cdot x = y$. Remark Beware the similarity to and difference of free actions with effective action: a free action is effective, but an effective action need not be free.",
+     "url": "https://ncatlab.org/nlab/show/free+action"
+    },
+    {
+     "title": "Randall-Sundrum model",
+     "description": "The Randall-Sumdrum model (Randall-Sundrum 99a, 99b) is a class of string theory inspired models in combined cosmology and particle physics, which assume that the observable universe constitutes the asymptotic boundary of an ambient anti de Sitter spacetime: the force of gravity would pertain to the full anti de sitter “bulk” spacetime, but the gauge fields and fermion matter fields would be constrained to reside on that boundary, as would hence be all observations made via electromagnetic radiation by observers inside this cosmology.",
+     "extract": "The Randall-Sumdrum model (Randall-Sundrum 99a, 99b) is a class of string theory inspired models in combined cosmology and particle physics, which assume that the observable universe constitutes the asymptotic boundary of an ambient anti de Sitter spacetime: the force of gravity would pertain to the full anti de sitter “bulk” spacetime, but the gauge fields and fermion matter fields would be constrained to reside on that boundary, as would hence be all observations made via electromagnetic radiation by observers inside this cosmology.",
+     "url": "https://ncatlab.org/nlab/show/Randall-Sundrum+model"
+    },
+    {
+     "title": "LIGO-Virgo",
+     "description": "An experiment designed to directly detect gravitational waves.",
+     "extract": "An experiment designed to directly detect gravitational waves. Reported detections include: LIGO 16, LIGO-Virgo 17.",
+     "url": "https://ncatlab.org/nlab/show/LIGO-Virgo"
+    },
+    {
+     "title": "root of unity",
+     "description": "An $n$th root of unity in a ring $R$ is an element $x$ such that $x^n = 1$ in $R$, hence is a root of the equation $x^n-1 = 0$.",
+     "extract": "An $n$th root of unity in a ring $R$ is an element $x$ such that $x^n = 1$ in $R$, hence is a root of the equation $x^n-1 = 0$.",
+     "url": "https://ncatlab.org/nlab/show/root+of+unity"
+    },
+    {
+     "title": "abelian sheaf",
+     "description": "An abelian sheaf is a sheaf with values in an abelian category which usually is itself, or is taken to be embedded in, a category of complexes in an abelian category.",
+     "extract": "An abelian sheaf is a sheaf with values in an abelian category which usually is itself, or is taken to be embedded in, a category of complexes in an abelian category. In light of the Dold-Kan correspondence this means that abelian sheaves can usefully be regarded as special cases of simplicial presheaves and in particular the corresponding derived category of abelian sheaves, traditionally mainly investigated in terms of sheaf cohomology, is analogous to the homotopy category of abelian infinity-stacks. In this way, via Dold-Kan, plain abelian sheaves already go a long way towards (abelian) Higher Topos Theory, which is one way of understanding the relevance of the concept of abelian sheaves.",
+     "url": "https://ncatlab.org/nlab/show/abelian+sheaf"
+    },
+    {
+     "title": "motivic cohomology",
+     "description": "Motivic cohomology is a cohomology theory for schemes which in many ways plays the rôle of singular cohomology in algebraic geometry.",
+     "extract": "Motivic cohomology is a cohomology theory for schemes which in many ways plays the rôle of singular cohomology in algebraic geometry. It was first conjectured to exist by Alexander Beilinson and Stephen Lichtenbaum in the mid 1980s, and it was then defined by Vladimir Voevodsky in the mid 1990s. Motivic cohomology must not be confused with the hypothetical “universal” cohomology theory envisioned by Alexander Grothendieck in the 1960s as the underlying reason for the standard conjectures on algebraic cycles. The former is an absolute cohomology theory with values in abelian groups, while the latter is a geometric cohomology theory with values in the still conjectural abelian category of mixed motives. They are related in that motivic cohomology with rational coefficents should appear as particular Ext-groups in the category of motives, an idea which can now be made precise using the various existing constructions of the derived category of motives.",
+     "url": "https://ncatlab.org/nlab/show/motivic+cohomology"
+    },
+    {
+     "title": "observable universe",
+     "description": "On the very largest scales observable in astrophysical experiment, the cosmos is well described by an FRW model with cosmological constant $\\Lambda$ (but see at inhomogeneous cosmology), with plenty of dark matter and with primordial cosmic inflation (called the $\\Lambda$-CDM “concordance model of cosmology”).",
+     "extract": "On the very largest scales observable in astrophysical experiment, the cosmos is well described by an FRW model with cosmological constant $\\Lambda$ (but see at inhomogeneous cosmology), with plenty of dark matter and with primordial cosmic inflation (called the $\\Lambda$-CDM “concordance model of cosmology”). A horizon in there and everything on smaller scales is the observable universe. There has never been a reason to assume that beyond this cosmic horizon visible to us today, the cosmos would not extend further. In fact in the simple FRW models with positive cosmological constant, the spacetime manifold is not a closed manifold and extends indefinitely beyond our observable horizon. This is directly analogous to the ancient mariner who would stand on the deck of his ship and see a few miles of ocean around him. That was the world within his horizon, but there was no telling what lay beyond.",
+     "url": "https://ncatlab.org/nlab/show/observable+universe"
+    },
+    {
+     "title": "quasi-abelian category",
+     "description": "A quasi-abelian category is an additive category admitting the kernels and the cokernels which satisfies the following conditions: (i) the strict epimorphisms are stable by base changes, (ii) the strict monomorphisms are stable by co-base changes This is definition 2.1.1 in (Kashiwara).",
+     "extract": "A quasi-abelian category is an additive category admitting the kernels and the cokernels which satisfies the following conditions: (i) the strict epimorphisms are stable by base changes, (ii) the strict monomorphisms are stable by co-base changes This is definition 2.1.1 in (Kashiwara).",
+     "url": "https://ncatlab.org/nlab/show/quasi-abelian+category"
+    },
+    {
+     "title": "Euler class",
+     "description": "The Euler class $\\chi$ (or $e$) is a characteristic class of the special orthogonal group, hence of oriented real vector bundles.",
+     "extract": "The Euler class $\\chi$ (or $e$) is a characteristic class of the special orthogonal group, hence of oriented real vector bundles. The Euler class of the tangent bundle of a smooth manifold $X$, evaluated on its fundamental class, is its Euler characteristic $\\chi[X]$.",
+     "url": "https://ncatlab.org/nlab/show/Euler+class"
+    },
+    {
+     "title": "monad retromorphism",
+     "description": "A retromorphism of monads is a retrocell between the carriers of the monads, which preserves the unit and multiplication.",
+     "extract": "A retromorphism of monads is a retrocell between the carriers of the monads, which preserves the unit and multiplication.",
+     "url": "https://ncatlab.org/nlab/show/monad+retromorphism"
+    },
+    {
+     "title": "dual graviton",
+     "description": "By dual graviton one refers to the dual of the graviton under electric-magnetic duality (e.g.",
+     "extract": "By dual graviton one refers to the dual of the graviton under electric-magnetic duality (e.g. Curtright 85, Hull 01, Bekaert-Boulanger-Henneaux 02, Godazger-Godazger-Nicolai 13, section 2.2). Dual gravitons have been considered in particular for manifestly EM-duality-symmetric formulations of supergravity Lagrangians. See for instance (de Wit-Nicolai 13, section 6) and see at 3-d supergravity – possible gaugings. The spin-2 dual graviton is described by the Curtright field in five spacetime dimensions. Dual graviton can be coupled to topological BF-theory in D = 5 (Bizdadea 09), so it should be also coupled with gravity as a BF theory in extra dimensions D > 4.",
+     "url": "https://ncatlab.org/nlab/show/dual+graviton"
+    }
+   ],
+   "perPage": 3,
+   "pool": 20236,
+   "id": "nlab",
+   "label": "nLab",
+   "pickKey": "",
+   "date": "2026-12-19",
+   "generated": "2026-12-19T07:55:18.077Z",
+   "math": true
+  },
+  "sep": {
+   "items": [
+    {
+     "title": "Culture",
+     "description": "First published Dec 2, 2020",
+     "extract": "Democratic societies are often characterized by extensive pluralism of religions, cultures, ethnicities, and worldviews, on the basis of which citizens make claims against their state. Democratic states are additionally characterized by a commitment to treat all citizens equally, and so they require fair and just ways to wade through and respond to these claims. This entry considers cultural claims in particular. Cultural claims are ubiquitous in political and legal spaces. Not only do individuals and groups both make cultural claims against the state, often for legal or political accommodations, but the state often explains its choices in terms of protecting particular aspects of its culture. This entry will first examine the ways in which “culture” is defined by political and moral philosophers: culture-as-encompassing group, culture-as-social-formation, culture-as-narrative/dialogue, and culture-as-identity. Over the course of this discussion, the “essentialist” challenge will be introduced: an essentialist account of culture is one that treats certain key characteristics of that culture as defining it and correspondingly all of its members must share certain key traits in order to be treated as members (for more, see Phillips 2010). In particular, the entry goes on to note that early conceptions of culture-as-encompassing groups are criticized for being essentialist, and later conceptions are attempts to reformulate culture in ways that avoid the essentialist challenge.",
+     "url": "https://plato.stanford.edu/entries/culture/"
+    },
+    {
+     "title": "The Modern History of Computing",
+     "description": "First published Dec 18, 2000; revised Jun 9, 2006",
+     "extract": "Historically, computers were human clerks who calculated in accordance with effective methods. These human computers did the sorts of calculation nowadays carried out by electronic computers, and many thousands of them were employed in commerce, government, and research establishments. The term computing machine, used increasingly from the 1920s, refers to any machine that does the work of a human computer, i.e., any machine that calculates in accordance with effective methods. During the late 1940s and early 1950s, with the advent of electronic computing machines, the phrase ‘computing machine’ gradually gave way simply to ‘computer’, initially usually with the prefix ‘electronic’ or ‘digital’. This entry surveys the history of these machines.",
+     "url": "https://plato.stanford.edu/entries/computing-history/"
+    },
+    {
+     "title": "Eugen Rosenstock-Huessy",
+     "description": "First published Mar 20, 2008; revised Sep 10, 2020",
+     "extract": "Eugen Rosenstock-Huessy (1888–1973) was a sociologist and social philosopher who, along with his close friend Franz Rosenzweig, and Ferdinand Ebner and Martin Buber, was a major exponent of speech thinking or dialogicism. The central insight of speech thinking is that speech or language is not merely, or even primarily, a descriptive act, but a responsive and creative act which is the basis of our social existence.[1] The greater part of Rosenstock-Huessy’s work was devoted to demonstrating how speech/language, through its unpredictable fecundity, expands our powers and, through its inescapably historical forming character, also binds them. According to Rosenstock-Huessy, speech makes us collective masters of time and gives us the ability to overcome historical death by founding new, more expansive and fulfilling spaces of social-life.",
+     "url": "https://plato.stanford.edu/entries/rosenstock-huessy/"
+    },
+    {
+     "title": "History of the Ontology of Art",
+     "description": "First published Aug 29, 2011; revised Apr 11, 2024",
+     "extract": "Questions central to the ontology of art include the following: what sort of things are works of art? Do all works of art belong to a single category of entities? Do they have multiple instances? Do works have parts or constituents, and if so, what is their relation to the work as a whole? How are works of art individuated? Are they created or discovered? Can they be destroyed? Explicit and extensive treatments of these topics written prior to the 19th century have yet to be found. This does not mean, however, that there is nothing relevant to these ontological questions in early writings on beauty, the arts, and related matters. For example, Aristotle’s discussion of the functions and elements of tragedy (see Gerald Else 1957) can be mined for ideas about the nature of dramatic and literary works more generally. And what can be made of the hint, in Metaphysics Eta, 6, that the unity of The Iliad is a matter of a set of words made “one” by being connected together?",
+     "url": "https://plato.stanford.edu/entries/art-ontology-history/"
+    },
+    {
+     "title": "Dialetheism",
+     "description": "First published Dec 4, 1998; revised May 9, 2024",
+     "extract": "A dialetheia is a sentence, \\(A\\), such that both it and its negation, \\(\\neg A\\), are true. If falsity is assumed to be the truth of negation, a dialetheia is a sentence which is both true and false. Such a sentence is, or has, what is called a truth-value glut, in distinction to a gap, a sentence that is neither true nor false. (We shall talk of sentences throughout this entry; but one could run the definition in terms of propositions, statements, or whatever one takes as one’s favourite truth-bearer: this would make little difference in the context.)",
+     "url": "https://plato.stanford.edu/entries/dialetheism/"
+    },
+    {
+     "title": "Paradoxes and Contemporary Logic",
+     "description": "First published Oct 16, 2007; revised Apr 30, 2025",
+     "extract": "By “paradox” one usually means a statement claiming something which goes beyond (or even against) ‘common opinion’ (what is usually believed or held). Paradoxes form a natural object of philosophical investigation ever since the origins of rational thought; they have been invented as part of complex arguments and as tools for refuting philosophical theses (think of the celebrated paradoxes credited to Zeno of Elea, concerning motion, the continuum, the opposition between unity and plurality, or of the arguments entangling the notions of truth and vagueness, credited to the Megarian School, and Eubulides of Miletus). Paradoxes—termed as Insolubilia—form also a substantial part of logical and philosophical investigations during the Middle Ages.",
+     "url": "https://plato.stanford.edu/entries/paradoxes-contemporary-logic/"
+    },
+    {
+     "title": "Jacques Maritain",
+     "description": "First published Dec 5, 1997; revised Dec 15, 2026",
+     "extract": "Jacques Maritain (1882–1973), French philosopher and political thinker, was one of the principal exponents of Thomism in the twentieth century and an influential interpreter of the thought of St Thomas Aquinas.",
+     "url": "https://plato.stanford.edu/entries/maritain/"
+    },
+    {
+     "title": "Port Royal Logic",
+     "description": "First published Jul 22, 2014; revised May 12, 2022",
+     "extract": "La Logique ou l’art de penser (Logic, or the Art of Thinking) is better known as the Port-Royal Logic (hereinafter Logic). It was one of the most influential pieces of philosophy written in the early modern period. This influence took two main forms. It was in many ways the most widely read text in formal logic from Aristotle to the end of the nineteenth century. It emphasized general principles of careful thinking over the memorization of complicated formal rules found in traditional texts. The result is a relatively compact work written in vernacular instead of the imposing Latin tomes otherwise available. Its readability is enhanced by long digressions devoted to moralizing and to recent advances in scientific understanding. As a result serious readers, “can read and understand in seven or eight days”, or so the authors claim (Logic, 13). It also served as a kind of handbook of some basic aspects of Cartesian and post-Cartesian science and philosophy.",
+     "url": "https://plato.stanford.edu/entries/port-royal-logic/"
+    },
+    {
+     "title": "Mary Astell",
+     "description": "First published Jul 1, 2005; revised Jun 6, 2023",
+     "extract": "Mary Astell (1666–1731) was an English philosopher. She was born in Newcastle, and lived her adult life in London. Her patrons were Lady Ann Coventry, Lady Elizabeth Hastings, and Catherine Jones, and among those in her intellectual circle were Lady Mary Chudleigh, Judith Drake, Elizabeth Elstob, Lady Mary Wortley Montagu, and John Norris. In addition to a number of pamphlets, she wrote the following books: Today she is best known for her theories on the education of women and her critiques of Norris and John Locke.",
+     "url": "https://plato.stanford.edu/entries/astell/"
+    }
+   ],
+   "perPage": 3,
+   "pool": 1877,
+   "id": "sep",
+   "label": "SEP",
+   "pickKey": "",
+   "date": "2026-12-19",
+   "generated": "2026-12-19T07:55:18.959Z"
+  },
+  "attic": {
+   "items": [
+    {
+     "title": "Cardinal numbers",
+     "description": "Cardinality is a measure of the size of a set.",
+     "extract": "Cardinality is a measure of the size of a set. Two sets have the same cardinality---they are said to be equinumerous---when there is a one-to-one correspondence between their elements. The cardinality assignment problem is the problem of assigning to each equinumerosity class a cardinal number to represent it. In ZFC, this problem can be solved via the well-ordering principle, which asserts that every set can be well-ordered and therefore admits a bijection with a unique smallest ordinal, an initial ordinal. By this means, in ZFC we are able to assing to every set $X$ a canonical representative of its equinumerosity class, the smallest ordinal bijective with $X$.",
+     "url": "https://neugierde.github.io/cantors-attic/Cardinal"
+    },
+    {
+     "title": "The Kunen inconsistency",
+     "description": "The Kunen inconsistency, the theorem showing that there can be no nontrivial elementary embedding from the universe to itself, remains a focal point of large cardinal set theory, marking a hard upper bound at the summit of the main ascent of the large cardinal hierarchy, the first outright refutation of a large cardinal axiom.",
+     "extract": "The Kunen inconsistency, the theorem showing that there can be no nontrivial elementary embedding from the universe to itself, remains a focal point of large cardinal set theory, marking a hard upper bound at the summit of the main ascent of the large cardinal hierarchy, the first outright refutation of a large cardinal axiom. On this main ascent, large cardinal axioms assert the existence of elementary embeddings $j:V\\to M$ where $M$ exhibits increasing affinity with $V$ as one climbs the hierarchy. The $\\theta$-strong cardinals, for example, have $V\\_\\theta\\subset M$; the $\\lambda$-supercompact cardinals have $M^\\lambda\\subset M$; and the huge cardinals have $M^{j(\\kappa)}\\subset M$. The natural limit of this trend, first suggested by Reinhardt, is a nontrivial elementary embedding $j:V\\to V$, the critical point of which is accordingly known as a Reinhardt cardinal. Shortly after this idea was introduced, however, Kunen famously proved that there are no such embeddings, and hence no Reinhardt cardinals in $\\text{ZFC}$.",
+     "url": "https://neugierde.github.io/cantors-attic/Kunen_inconsistency"
+    },
+    {
+     "title": "Supercompact cardinal",
+     "description": "Supercompact cardinals are best motivated as a generalization of measurable cardinals, particularly the characterization of measurable cardinals in terms of elementary embeddings and strong closure properties.",
+     "extract": "Supercompact cardinals are best motivated as a generalization of measurable cardinals, particularly the characterization of measurable cardinals in terms of elementary embeddings and strong closure properties. The notion of supercompactness and its consequences was initially developed by Solovay and Reinhardt and further elaborated on by Magidor and Gitik, among many others. Assuming the existence of a supercompact is a very strong assumption and the large cardinal strength of supercompact cardinals is seen in a wide (and bewildering) array of set-theoretic contexts, especially the development of strong forcing axioms and establishing regularity properties of sets of reals. The inner model program has yet to reach the level of a supercompact cardinal and this is considered a prominent open problem in the program itself. Curiously, by results of Woodin, should the inner program reach the level of a supercompact, there is a sense in which it will have reached all greater large cardinals, a startling contrast to previous advances in the program.",
+     "url": "https://neugierde.github.io/cantors-attic/Supercompact"
+    },
+    {
+     "title": "Tall cardinal",
+     "description": "A cardinal $\\kappa$ is **$\\theta$-tall** iff there is an elementary embedding $j:V\\to M$ into a transitive class $M$ with critical point $\\kappa$ such that $j(\\kappa)>\\theta$ and $M^\\kappa\\subset M$.",
+     "extract": "A cardinal $\\kappa$ is **$\\theta$-tall** iff there is an elementary embedding $j:V\\to M$ into a transitive class $M$ with critical point $\\kappa$ such that $j(\\kappa)>\\theta$ and $M^\\kappa\\subset M$. $\\kappa$ is tall iff it is $\\theta$-tall for every $\\theta$; i.e. $j(\\kappa)$ can be made arbitrarily large. Every strong cardinal is tall and every strongly compact cardinal is tall, but measurable cardinals are not necessarily tall. It is relatively consistent, however, that the least measurable cardinal is tall. Nevertheless, the existence of a tall cardinal is equiconsistent with the existence of a strong cardinal. Any tall cardinal $\\kappa$ can be made indestructible by a variety of forcing notions, including forcing that pumps up the value of $2^\\kappa$ as high as desired. See {% cite Hamkins2009 %}",
+     "url": "https://neugierde.github.io/cantors-attic/Tall"
+    },
+    {
+     "title": "Reflecting cardinals",
+     "description": "Reflection is a fundamental motivating concern in set theory.",
+     "extract": "Reflection is a fundamental motivating concern in set theory. The theory of ZFC can be equivalently axiomatized over the very weak Kripke-Platek set theory by the addition of the reflection theorem scheme, below, since instances of the replacement axiom will follow from an instance of $\\Delta\\_0$-separation after reflection down to a $V\\_\\alpha$ containing the range of the defined function. Several philosophers have advanced philosophical justifications of large cardinals based on ideas arising from reflection.",
+     "url": "https://neugierde.github.io/cantors-attic/Reflecting"
+    },
+    {
+     "title": "Huge cardinal",
+     "description": "Huge cardinals (and their variants) were introduced by Kenneth Kunen in 1972 as a very large cardinal axiom.",
+     "extract": "Huge cardinals (and their variants) were introduced by Kenneth Kunen in 1972 as a very large cardinal axiom. Kenneth Kunen first used them to prove that the consistency of the existence of a huge cardinal implies the consistency of $\\text{ZFC}$+\"there is a $\\omega\\_2$-saturated $\\sigma$-ideal on $\\omega\\_1$\". It is now known that only a Woodin cardinal is needed for this result. However, the consistency of the existence of an $\\omega\\_2$-complete $\\omega\\_3$-saturated $\\sigma$-ideal on $\\omega\\_2$, as far as the set theory world is concerned, still requires an almost huge cardinal. {% cite Kanamori2009 %}",
+     "url": "https://neugierde.github.io/cantors-attic/Huge"
+    },
+    {
+     "title": "Bird's array notation",
+     "description": "Bird's array notation is a parallel notation to BEAF.",
+     "extract": "Bird's array notation is a parallel notation to BEAF.",
+     "url": "https://neugierde.github.io/cantors-attic/Bird's_array_notation"
+    },
+    {
+     "title": "The ordinals of infinite time Turing machines",
+     "description": "The theory of infinite time Turing machines extends the operation of ordinary Turing machines into transfinite ordinal time.",
+     "extract": "The theory of infinite time Turing machines extends the operation of ordinary Turing machines into transfinite ordinal time. At successor stages of computations, the machines compute as expected, according to the rigid instructions of their finite programs, writing on the tape, moving the head to the left or right and changing to a new state. At limit stages, the information the computation was producing is preserved in a sense: each cell of the tape assumes the limsup of its values going into that limit; the head is reset to the left-most cell and the state is placed in the limit state, a distinguished state like the start state and the halt state.",
+     "url": "https://neugierde.github.io/cantors-attic/Infinite_time_Turing_machines"
+    },
+    {
+     "title": "Positive set theory",
+     "description": "Positive set theory is the name of a certain group of axiomatic set theories originally created as an example of a (nonstandard) set theories in which the axiom of foundation fails (e.g.",
+     "extract": "Positive set theory is the name of a certain group of axiomatic set theories originally created as an example of a (nonstandard) set theories in which the axiom of foundation fails (e.g. there exists $x$ such that $x\\in x$). {% cite Forti1989 %} Those theories are based on a weakening of the (inconsistent) comprehension axiom of naive set theory (which asserts that every formula $\\phi(x)$ defines a set that contains all $x$ such that $\\phi(x)$) by restraining the formulas used to a smaller class of formulas called positive formulas.",
+     "url": "https://neugierde.github.io/cantors-attic/Positive_set_theory"
+    }
+   ],
+   "perPage": 3,
+   "pool": 125,
+   "id": "attic",
+   "label": "Cantor's Attic",
+   "pickKey": "",
+   "date": "2026-12-19",
+   "generated": "2026-12-19T07:55:21.178Z",
+   "math": true
+  },
+  "oeis": {
+   "items": [
+    {
+     "title": "Denominators of continued fraction convergents to sqrt(550).",
+     "description": "A042053 · N. J. A. Sloane · easy",
+     "extract": "1, 2, 9, 11, 31, 42, 73, 553, 2285, 16548, 18833, 35381, 89595, 124976, 589499, 1303974, 60572303, 122448580, 550366623, 672815203, 1895997029, 2568812232, 4464809261, 33822477059, 139754717497, 1012105499538, 1151860217035, 2163965716573, 5479791650181",
+     "mono": true,
+     "url": "https://oeis.org/A042053"
+    },
+    {
+     "title": "The number of non-unitary prime divisors of the biquadratefree numbers.",
+     "description": "A382425 · Amiram Eldar · easy",
+     "extract": "0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0",
+     "mono": true,
+     "url": "https://oeis.org/A382425"
+    },
+    {
+     "title": "Decimal expansion of e rounded to n places.",
+     "description": "A011544 · N. J. A. Sloane · easy",
+     "extract": "3, 27, 272, 2718, 27183, 271828, 2718282, 27182818, 271828183, 2718281828, 27182818285, 271828182846, 2718281828459, 27182818284590, 271828182845905, 2718281828459045, 27182818284590452, 271828182845904524, 2718281828459045235, 27182818284590452354, 271828182845904523536",
+     "mono": true,
+     "url": "https://oeis.org/A011544"
+    },
+    {
+     "title": "a(n) = n*(2*n+5)*(2*n+7).",
+     "description": "A035329 · N. J. A. Sloane · easy",
+     "extract": "0, 63, 198, 429, 780, 1275, 1938, 2793, 3864, 5175, 6750, 8613, 10788, 13299, 16170, 19425, 23088, 27183, 31734, 36765, 42300, 48363, 54978, 62169, 69960, 78375, 87438, 97173, 107604, 118755, 130650, 143313, 156768, 171039, 186150, 202125, 218988, 236763",
+     "mono": true,
+     "url": "https://oeis.org/A035329"
+    },
+    {
+     "title": "Coordination sequence T1 for Zeolite Code MFI.",
+     "description": "A008161 · Ralf W. Grosse-Kunstleve",
+     "extract": "1, 4, 12, 22, 41, 61, 88, 125, 159, 198, 250, 297, 363, 415, 486, 558, 626, 729, 800, 885, 1002, 1082, 1213, 1308, 1414, 1557, 1662, 1833, 1931, 2070, 2250, 2363, 2557, 2686, 2855, 3051, 3187, 3418, 3560, 3759, 3986, 4130, 4402, 4561, 4797, 5036, 5208, 5503",
+     "mono": true,
+     "url": "https://oeis.org/A008161"
+    },
+    {
+     "title": "Triangle read by rows: T(n,k) is the total number of humps with height k in all Motzkin paths of order n, n >= 2 and 1 <= k <= n/2.",
+     "description": "A379838 · Xiaomei Chen",
+     "extract": "1, 3, 8, 1, 20, 5, 50, 19, 1, 126, 63, 7, 322, 196, 34, 1, 834, 588, 138, 9, 2187, 1728, 507, 53, 1, 5797, 5016, 1749, 253, 11, 15510, 14454, 5786, 1067, 76, 1, 41834, 41470, 18590, 4147, 416, 13, 113633, 118690, 58487, 15223, 1976, 103, 1, 310571, 339274, 181181, 53599, 8528, 635, 15",
+     "mono": true,
+     "url": "https://oeis.org/A379838"
+    },
+    {
+     "title": "a(n) = (1/4) * Sum_{k>=0} (3/4)^k * Stirling2(n+k,k).",
+     "description": "A390892 · Seiichi Manyama",
+     "extract": "1, 12, 480, 31872, 2961408, 353722368, 51635159040, 8907631362048, 1773032473362432, 399965218010038272, 100838862518338191360, 28099340559309216940032, 8575717805047407704014848, 2844822675521564663001120768, 1019206701303290275069396254720",
+     "mono": true,
+     "url": "https://oeis.org/A390892"
+    },
+    {
+     "title": "Numbers that leave their digital root as the remainder when the product of their digits is divided by the sum of their digits.",
+     "description": "A346383 · Metin Sariyar",
+     "extract": "37, 38, 39, 73, 83, 93, 99, 146, 164, 247, 274, 299, 339, 348, 368, 384, 386, 393, 416, 427, 438, 449, 461, 472, 483, 494, 614, 638, 641, 679, 683, 697, 699, 724, 742, 769, 796, 834, 836, 843, 863, 929, 933, 944, 967, 969, 976, 992, 996, 1149, 1156, 1165, 1179",
+     "mono": true,
+     "url": "https://oeis.org/A346383"
+    }
+   ],
+   "perPage": 3,
+   "id": "oeis",
+   "label": "OEIS",
+   "pickKey": "",
+   "date": "2026-12-19",
+   "generated": "2026-12-19T07:55:22.881Z"
+  },
+  "mathoverflow": {
+   "items": [
+    {
+     "title": "Can there be Banach-Tarski in $\\mathbb{R}^4$ but not in $\\mathbb{R}^3$?",
+     "description": "▲ 16 · 0 answers · gr.group-theory, lo.logic, axiom-of-choice",
+     "extract": "Work in $\\mathsf{ZF+DC}$ for safety. Let $\\mathsf{BT}_n$ denote the Banach-Tarski paradox in $\\mathbb{R}^n$, i.e., the unit $n$-ball can be partitioned into finitely many pieces and reassembled into two copies of itself. Equivalently we can change unit ball to unit cube. Question: is there an $n\\geq 3$ for which $\\mathsf{BT}_{n+1}+\\neg\\mathsf{BT}_n$ is consistent? What about $n=3$? Some remarks: (1) Trivially $\\mathsf{BT}_m$ implies $\\mathsf{BT}_n$ if $m<n$. (2) $\\mathsf{BT}_1$ and $\\mathsf{BT}_2$ are outright false in $\\mathsf{ZF}$; the proof uses the amenability of the isometry group of $\\mathbb{R}^2$, see [3, section 15.2]. $\\mathsf{ZFC}$ proves $\\mathsf{BT}_n$ for $n\\geq 3$. (3) It is also consistent for $\\mathsf{BT}_n,\\ n\\geq 3$ to fail because Solovay proved the consistency of $\\mathsf{ZF+DC+}$\"all sets of reals are Lebesgue measurable\", relative to an inaccessible cardinal. (4) In fact inaccessible cardinal is not needed for the consistency of $\\neg\\mathsf{BT}_n, n\\geq 3$. Let $\\mathsf{GM}_n$ denote the statement that there is a countably additive, isometry-invariant extension of $n$-dimensional Lebesgue measure to all of $\\mathcal{P}(\\mathbb{R}^n)$. Clearly $\\mathsf{GM}_n$ implies $\\neg\\mathsf{BT}_n$; in fact the finitely additive version is enough. Solovay proved the consistency of $\\mathsf{ZF+DC}+\\forall n\\geq 1\\ \\mathsf{GM}_n$ relative to $\\mathsf{ZFC}$; it seems the result first appeared in a paper of Sacks [1]; Pincus-Solovay [2] contains some related results. Here is a proof sketch: add $\\omega_1$ random reals to $L$; in the extension $L[G]$ consider $N:=HOD_{\\mathrm{Ord}^\\omega}$. For each real $s$ let $Z_s$ be the union of all Borel null subsets of $\\mathbb{R}^n$ with codes in $L[s]$, and let $I$ be the ideal generated by $\\{Z_s:s\\in\\mathbb{R}\\}$. It can be shown that $I$ is an isometry-invariant $\\sigma$-ideal, and that every subset of $\\mathbb{R}^n$ in $N$ is Borel modulo $I$, which gives the desired extension. (5) Curiously, my GPT found that $\\mathsf{GM}_1\\Leftrightarrow\\mathsf{GM}_2$ and $\\mathsf{GM}_3\\Leftrightarrow\\mathsf{GM}_4$ in $\\mathsf{ZF+DC}$. Proof sketch: for a compact Lie group $K$ let $\\mathsf{H}(K)$ be the statement that the Haar measure on $K$ extends to a countably additive left-invariant measure on all of $\\mathcal{P}(K)$. It can be shown that $\\mathsf{GM}_n$ is equivalent to $\\mathsf{GM}_1+\\mathsf{H}(SO(n))$, and that if $G\\rightarrow K$ is a finite covering map then $\\mathsf{H}(G)\\Leftrightarrow\\mathsf{H}(K)$. The result then follows from the standard fact that $SU(2)$ is a double-cover of $SO(3)$ and $SU(2)\\times SU(2)$ is a double-cover of $SO(4)$. It's not clear whether $\\mathsf{GM}_{2n-1}\\Leftrightarrow\\mathsf{GM}_{2n}$ is true in general or whether $\\mathsf{GM}_n$ is equivalent to $\\neg\\mathsf{BT}_n$. [1] Measure theoretic uniformity in recursion theory and axiomatic set theory, Sacks [2] Definability of measures and ultrafilters, Pincus, Solovay [3] The Banach-Tarski Paradox, 2nd edition, Tomkowicz, Wagon",
+     "url": "https://mathoverflow.net/questions/519762/can-there-be-banach-tarski-in-mathbbr4-but-not-in-mathbbr3",
+     "when": "2026-12-16"
+    },
+    {
+     "title": "Does this vector space have a basis without the axiom of choice?",
+     "description": "▲ 7 · 0 answers · linear-algebra, axiom-of-choice",
+     "extract": "Let $V=\\bigotimes_\\mathbb{N} \\mathbb{F}_3$ be the infinite tensor product, i.e., it is spanned by infinite sequences of nonzero elements in $\\mathbb{F}_3$ modulo linearity relations in each variable. For a sequence $v_i\\in \\mathbb{F}_3\\setminus \\{0\\}$, we can write $v_1 \\otimes v_2 \\otimes \\ldots$ for the class of that sequence. Does V have a basis (without assuming that the axiom of choice holds)? I will now continue arguing that this vector space has a decomposition into one-dimensional subspaces - even without the axiom of choice. This is why I believe that this question is interesting. Let us call two such sequences equivalent if they differ in only finitely many entries. In this case the corresponding tensors are scalar multiples of each other. Obviously $V$ is spanned by these 1-dimensional vector spaces corresponding to such an equivalence class. EDIT: Here is an example showing that the span on an equivalence class is indeed one-dimensional. If $(v_i)_i$ is equivalent to $(1)_i$, which means that we have twos only in finitely many positions, we can use the linearity finitely often to show that $v_1\\otimes v_2 \\otimes ... = 2^n \\cdot 1\\otimes 1\\otimes ...$. Since $2^2=1$ in $\\mathbb{F}_3$, this means that they are equal if and only if $n$ is even. But anyway they only differ by a scalar, and thus they span the same one-dimensional subspace. (END OF EDIT) To see that this sum decomposition is a direct sum decomposition, we have to write down for one of these 1-dimensional spaces a map $V\\to \\mathbb{F}_3$ that vanishes on all of these 1-dimensional vector spaces except for the given one. For this, pick a sequence $(v_i)_i$ in this equivalence class and send $(w_1\\otimes w_2\\otimes... )$ to zero if $(v_i)_i$ and $(w_i)$ differ in infinitely many spots and to the product of the $w_i/v_i$ otherwise (which is a finite product). I think this construction does not involve the axiom of choice. We have to choose only one representative of the given equivalence class and we do not need a choice function choosing those simultaneously. So we now have found a huge vector space together with a direct-sum decomposition into one-dimensional subspaces and yet I do not see how to pick a basis without the axiom of choice.",
+     "url": "https://mathoverflow.net/questions/519805/does-this-vector-space-have-a-basis-without-the-axiom-of-choice",
+     "when": "2026-12-17"
+    },
+    {
+     "title": "Are there any unprovability results for inequality between Laver table periods?",
+     "description": "▲ 6 · 0 answers · lo.logic, large-cardinals, self-distributivity",
+     "extract": "Recently, an AI proof appeared claiming that the unboundedness of the first-row periods of Laver tables is equivalent to $\\Sigma^0_1$ uniform reflection for $ZFC$ + {there exists an $n$-huge cardinal | $n \\in \\omega$} and so it's not provable in this theory. Preprint: https://github.com/Rogerhu12/math-preprints/tree/main/laver-tables Lean formalization: https://github.com/Rogerhu12/laver-reflection Another known consequence of the statement \"$\\forall n \\in \\omega \\exists \\kappa,\\kappa$ is $n$-huge\" is the inequality $\\pi_1(k) \\leq \\pi_2(k)$ where $\\pi_1(k)$ and $\\pi_2(k)$ are periods of the first and the second rows of k-th Laver table respectively. Question: Are there any known unprovability results for this inequality?",
+     "url": "https://mathoverflow.net/questions/519793/are-there-any-unprovability-results-for-inequality-between-laver-table-periods",
+     "when": "2026-12-17"
+    },
+    {
+     "title": "On the consistency of the decidability of the monadic theory of $\\omega_3$",
+     "description": "▲ 6 · 0 answers · lo.logic, automata-theory",
+     "extract": "I encountered MSO in my research for a long time, and I found a survey written by Neeman. In this survey, he claims to have proved that the decidability of MSO on $\\omega_3$ is consistent with ZFC. However, I cannot find the proof. Can anyone show me a way to find it? Also, I wonder about the current research status of other conjectures on MSO by Shelah: the decidability of MSO when $V=L$, and the consistency strength of the decidability of MSO on all ordinals etc. These conjectures seem to require some really strong combinatorial techniques that I know nothing about.",
+     "url": "https://mathoverflow.net/questions/519698/on-the-consistency-of-the-decidability-of-the-monadic-theory-of-omega-3",
+     "when": "2026-12-14"
+    },
+    {
+     "title": "Ordinals embeddable into ${\\cal P}(\\omega)$",
+     "description": "▲ -2 · 1 answer ✓ · lo.logic, order-theory, posets",
+     "extract": "The starting point of this question is the counterintuitive observation that there is a chain in $({\\cal P}(\\omega),\\subseteq)$ of cardinality $2^{\\aleph_0}$. The reason is: consider the countable linearly ordered set $\\mathbb{Q}$, and for every $r\\in {\\mathbb R}$ consider $C_r = \\{q\\in \\mathbb{Q}: q < r\\}$. If $\\varphi: \\mathbb{Q}\\to \\mathbb{N}$ is a bijection, $\\{\\varphi({C_r}): r\\in \\mathbb{R}\\}$ is a chain in ${\\cal P}(\\omega)$ with the desired property. Question. What is the smallest ordinal $\\mu$ such that there is no order-embedding from $\\mu$ into $({\\cal P}(\\omega), \\subseteq)$?",
+     "url": "https://mathoverflow.net/questions/519696/ordinals-embeddable-into-cal-p-omega",
+     "when": "2026-12-14"
+    }
+   ],
+   "perPage": 5,
+   "window": 7,
+   "daily": false,
+   "id": "mathoverflow",
+   "label": "MathOverflow",
+   "pickKey": "",
+   "date": "2026-12-19",
+   "generated": "2026-12-19T18:29:54.245Z",
+   "math": true
+  },
+  "arxiv": {
+   "items": [
+    {
+     "title": "Every finite lattice is a substructure lattice of a model of $\\mathsf{PA}$",
+     "description": "Athar Abdul-Quader · 2026-12-18",
+     "extract": "The lattice problem for models of $\\mathsf{PA}$ asks whether every finite lattice $L$ can be represented as the lattice of elementary substructures of a model of $\\mathsf{PA}$. We solve this problem affirmatively, answering a long-standing open question, showing, moreover, that for every countable nonstandard $\\mathcal{M}$ and every finite lattice $L$, there is $\\mathcal{M} \\prec_\\text{cof} \\mathcal{N}$ such that $\\operatorname{Lt}(\\mathcal{N} / \\mathcal{M}) \\cong L$. The proof combines the Grätzer-Schmidt theorem, a compactness argument, and the canonical partition theorem of Prömel and Voigt.",
+     "url": "https://arxiv.org/abs/2612.27406",
+     "when": "2026-12-18"
+    },
+    {
+     "title": "Inverting $\\beta_n$-model reflection",
+     "description": "Koshiro Ichikawa · 2026-12-18",
+     "extract": "For a finitely axiomatized extension $T$ of $\\mathsf{ACA}_0$, the $\\beta_n$-model reflection principle $\\beta_n\\mathsf{RFN}(T)$ says that every set is contained in a countable coded $\\beta_n$-model of $T$. We ask which $\\Pi^1_{n+2}$-sentences are $\\mathsf{ACA}_0$-provably equivalent to $\\beta_n\\mathsf{RFN}(\\mathsf{ACA}_0+\\psi)$ for some sentence $\\psi$, extending previous work on $\\omega$-model reflection, the case $n=0$. We prove an analogue of the Friedman-Goldfarb-Harrington theorem: if a formal version of the second separation property for lightface $\\Sigma^1_{n+1}$-relations holds, then every $\\Pi^1_{n+2}$-sentence implying $\\beta_n$-model reflection for $\\mathsf{ACA}_0$ together with this property is of this form. Conversely, for $n\\ge1$, if a consistent $\\Pi^1_{n+2}$-sentence $\\chi$ implies a formal version of the uniformization property for lightface $\\Sigma^1_{n+1}$-relations over $\\beta_n$-model reflection for $\\mathsf{ACA}_0$, then not all $\\Pi^1_{n+2}$-sentences implying $\\chi$ are of this form. For $n=1$ it follows that no $\\Pi^1_3$-sentence $\\chi$ consistent with $\\mathsf{ACA}_0$ has the property that all $\\Pi^1_3$-sentences implying $\\chi$ are of this form. For $n\\ge2$, the existence of such a true $\\Pi^1_{n+2}$-sentence depends on the universe: it fails in $L$, holds in suitable generic extensions of $L$, and for even $n$ holds under projective determinacy, which can be weakened to a theory of second-order arithmetic.",
+     "url": "https://arxiv.org/abs/2612.27656",
+     "when": "2026-12-18"
+    },
+    {
+     "title": "On Fraïssé Limits and Models of Pseudofinite Theories Arising as Cohesive Products of Finite Structures",
+     "description": "Luke Mooney-Foley · 2026-12-18",
+     "extract": "We consider realisations of Fraïssé limits and models of pseudofinite theories as cohesive products of finite structures. A countably infinite locally finite Fraïssé limit $\\mathcal{F}$ in a finite language admits a uniformly computable sequence of members of its age whose every cohesive product is isomorphic to $\\mathcal{F}$ if and only if the age is computably representable and uniformly locally finite. Thus $(\\mathbb{Q};<)$ and the countable atomless Boolean algebra each admit such a sequence, while neither is elementarily equivalent to any ultraproduct of finite structures. For each finite language, we construct a single uniformly computable sequence of finite structures whose cohesive products realise every countably infinite uniformly locally finite Fraïssé limit in that language. If the complete theory of such a Fraïssé limit is $\\Delta_2$, there is a uniformly computable sequence of finite structures whose every cohesive product is isomorphic to that Fraïssé limit. In a finite relational language, we provide a countably infinite Fraïssé limit arising as a cohesive product of a uniformly computable sequence of finite structures, yet not of any such sequence from its age. A complete consistent theory $T$ in a finite language admits a uniformly decidable sequence of finite structures at least one of whose cohesive products is a model of $T$ if and only if $T$ is pseudofinite, whereas $T$ admits such a sequence whose every cohesive product is a model of $T$ if and only if $T$ is pseudofinite and $\\Delta_2$. For a prescribed isomorphism-closed class of finite factors, pseudofiniteness is replaced in both cases by the existence of one uniformly decidable sequence of members of the class such that every finite subset of $T$ is satisfied by some member of that sequence.",
+     "url": "https://arxiv.org/abs/2612.27939",
+     "when": "2026-12-18"
+    },
+    {
+     "title": "A counterexample to the Ramsey expansion conjecture",
+     "description": "Manuel Bodirsky, Jan Hubička, Matěj Konečný · 2026-12-18",
+     "extract": "We construct a relational finitely bounded strong amalgamation class with no precompact Ramsey expansion.",
+     "url": "https://arxiv.org/abs/2612.28215",
+     "when": "2026-12-18"
+    },
+    {
+     "title": "A proof of Miller's conjecture",
+     "description": "Philipp Hieronymi, Erik Walsberg · 2026-12-18",
+     "extract": "We prove the Miller conjecture on first-order expansions of the real field. Let $\\mathcal{R}$ be an expansion of the real field that does not define $\\mathbb{Z}$ (equivalently: does not define every projective subset of every $\\mathbb{R}^n$). We show that the open core of $\\mathcal{R}$ satisfies the maximal generalization of o-minimality: every definable set is the union of an open set and a nowhere dense set. The proof goes through an infinitary cell decomposition for definable sets in the open core. It follows that topological and Assouad dimensions coincide on such sets, answering a question of Hieronymi and Miller.",
+     "url": "https://arxiv.org/abs/2612.28259",
+     "when": "2026-12-18"
+    },
+    {
+     "title": "A recursion-theoretic proof of Woodin's relative truth-table jump theorem",
+     "description": "Liang Yu, Xuanheng Zhao · 2026-12-18",
+     "extract": "We give an elementary proof of Woodin's relative truth-table version of the Posner-Robinson theorem for the Turing jump. The same method yields one-sided analogues for the hyperjump and, under projective determinacy, for the Q_{2n+1}-jumps with n\\ge1.",
+     "url": "https://arxiv.org/abs/2612.28308",
+     "when": "2026-12-18"
+    },
+    {
+     "title": "Unification and Admissible Rules in Modal Logics $\\mathsf{K}+\\square^n\\bot$",
+     "description": "Nikita V. Lukashov · 2026-12-18",
+     "extract": "This paper adapts Ghilardi's (2000) method of projective formulas to study unification and admissibility in the modal logics $\\mathsf{K}_n:=\\mathsf{K}+\\square^n\\bot$ (the logics of irreflexive trees of height at most $n$). Central to our approach is a semantic characterization of $\\mathsf{K}_n$-projective formulas, which provides a uniform framework for studying unification and admissibility in these generally non-transitive logics. We give a simpler and conceptually more transparent proof that $\\mathsf{K}_n$ has finitary unification type for every $n\\geq 2$, a result previously established by Balbiani et al. (2023), and show that finite projective approximations can be effectively constructed. Building on these results, we adapt Jeřábek's (2005) approach to obtain explicit bases of generalized $\\mathsf{K}_n$-admissible rules and show that $\\mathsf{K}_n$ is the only quasi-normal modal logic admitting all such rules. We also determine the exact computational complexity of the problems under consideration. For every fixed $n\\geq 2$, satisfiability and unification in $\\mathsf{K}_n$ are $\\mathrm{NP}$-complete, while deciding $\\mathsf{K}_n$-projectivity is $\\Pi^p_2$-complete. Ordinary and generalized $\\mathsf{K}_n$-admissibility are both $\\mathrm{coNEXP}$-complete for $n\\geq 3$ and belong to $\\mathrm{coNE}$, whereas for $n=2$ both problems are $\\Pi^p_3$-complete by earlier results of Jeřábek (2007). Finally, we establish the $\\mathrm{NP}$-completeness of elementary unification for any consistent normal modal logic having only finitely many ground formulas up to provable equivalence, thereby answering a question of Balbiani et al. (2023) concerning the complexity of elementary unification in locally tabular modal logics.",
+     "url": "https://arxiv.org/abs/2612.29016",
+     "when": "2026-12-18"
+    },
+    {
+     "title": "The large cardinal strength of co-well-poweredness in accessible categories",
+     "description": "Gabriel Fernandes, Matheus Duzi · 2026-12-18",
+     "extract": "We prove that every accessible category is co-well-powered if and only if there is a proper class of almost strongly compact cardinals. The implication from the large-cardinal hypothesis was established in earlier work. For the converse, when the almost strongly compact cardinals are bounded, we use stationary partitions to construct an accessible category with an initial object admitting epimorphisms to structures of arbitrarily large cardinality.",
+     "url": "https://arxiv.org/abs/2612.29340",
+     "when": "2026-12-18"
+    },
+    {
+     "title": "Diophantine representations over global fields with three unknowns",
+     "description": "Zhi-Wei Sun · 2026-12-18 · cross-list from math.NT",
+     "extract": "We construct an explicit polynomial $H\\in\\mathbb Z[x,u,v,w]$ of total degree $20$ such that $x\\in\\mathbb Q$ is not an integer if and only if $H(x,u,v,w)=0$ for some $u,v,w\\in\\mathbb Q$. Combining this with a recent result of Sun and Xie, we obtain that there is no algorithm to decide for any polynomial $G(a,b,c,d,x,y,z)$ with integer coefficients whether $$\\forall a,b,c,d\\in\\mathbb Q\\,\\exists x,y,z\\in\\mathbb Q\\,[G(a,b,c,d,x,y,z)=0].$$ We also give a three-unknown definition of the complement of any ring of $S$-integers in every global function field. For every global field, we give unconditional three-unknown definitions for poles at places nonsplit in both of two quadratic extensions and, outside a finite set, for poles of odd order. For number fields, we deduce a four-unknown definition of the complement of any ring of $S$-integers, give a sufficient condition in terms of prime quadratic twists for a three-unknown definition, and obtain a sharp lower bound for the exceptions to a class of norm equations.",
+     "url": "https://arxiv.org/abs/2612.28072",
+     "when": "2026-12-18"
+    },
+    {
+     "title": "A simple and full proof of termination of Buchholz hydras",
+     "description": "Gabriel Nivasch, Lior Shiboli · 2026-12-18 · cross-list from math.CO",
+     "extract": "Buchholz introduced in 1987 a generalization of the Kirby-Paris hydra mathematical game. He proved that in his hydra game, the battle will always terminate if Hercules always chops off the rightmost head. In 1988, Okada gave a short alternative proof of termination, which relies on the well-ordering of Takeuti's ordinal diagrams. Okada's argument applies to any sequence of head choices by Hercules, but it assumes a more restrictive replication rule than the one given by Buchholz. In this paper we present a simple, self-contained, ordinal-free proof of termination of the Buchholz hydra battle, for Buchholz's original rule and with no rightmost-head restriction. We also show that termination under Okada's rule implies termination under the Buchholz rule, so Okada's ordinal-diagram-based proof can be easily completed.",
+     "url": "https://arxiv.org/abs/2612.29269",
+     "when": "2026-12-18"
+    }
+   ],
+   "perPage": 5,
+   "daily": false,
+   "listed": "2026-12-19T01:19:50.602Z",
+   "id": "arxiv",
+   "label": "arXiv",
+   "pickKey": "",
+   "date": "2026-12-19",
+   "generated": "2026-12-19T18:29:54.354Z",
+   "math": true
+  }
+ }
+}
