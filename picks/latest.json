@@ -1,43 +1,38 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-20",
   "artwork": {
-    "wikidata": "Q28554204",
-    "title": "No Woman No Cry (painting)",
-    "interest": "contemporary"
+    "wikidata": "Q537640",
+    "title": "Angelus Novus"
   },
   "wikis": {
     "wikipedia": [
       {
-        "url": "https://en.wikipedia.org/wiki/1",
-        "title": "1",
+        "url": "https://en.wikipedia.org/wiki/Quadrisecant",
+        "title": "Quadrisecant",
         "topic": "math"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Impact_events_on_Jupiter",
-        "title": "Impact events on Jupiter",
+        "url": "https://en.wikipedia.org/wiki/Peter_van_de_Kamp",
+        "title": "Peter van de Kamp",
         "topic": "sci"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Alcon%C3%A9tar_Bridge",
-        "title": "Alconétar Bridge",
+        "url": "https://en.wikipedia.org/wiki/Early_skyscrapers",
+        "title": "Early skyscrapers",
         "topic": "arthist"
       }
     ],
-    "nlab": {
-      "url": "https://ncatlab.org/nlab/show/biadjunction",
-      "title": "biadjunction"
-    },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/logic-nonmonotonic/",
-      "title": "Non-monotonic Logic"
+      "url": "https://plato.stanford.edu/entries/logical-consequence/",
+      "title": "Logical Consequence"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Hypercompact",
-      "title": "Hypercompact"
+      "url": "https://neugierde.github.io/cantors-attic/Uncountable",
+      "title": "Uncountable"
     },
     "oeis": {
-      "url": "https://oeis.org/A219037",
-      "title": "Numbers k such that k divides 2^k + 2 and (k-1) divides 2^k + 1."
+      "url": "https://oeis.org/A216370",
+      "title": "Number of ABC triples with quality q > 1 and c < 10^n."
     }
   }
 }

@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-18",
-  "title": "Three albums for 18 December",
+  "date": "2026-12-20",
+  "title": "Three albums for 20 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "John Scofield",
-      "album": "A Go Go",
-      "year": 1998,
+      "artist": "Joe Henderson",
+      "album": "Page One",
+      "year": 1963,
       "genres": [
-        "jazz-funk",
-        "soul jazz"
+        "hard bop",
+        "jazz"
       ],
-      "spotify_url": "https://open.spotify.com/album/3FC4qyLwPcRfnhq6nxyznE",
+      "spotify_url": "https://open.spotify.com/album/7mQGTuvmdp56DNz0AmMwWi",
       "link_is_search": false,
-      "blurb": "John Scofield came up in the 1970s alongside Billy Cobham and Charles Mingus and spent 1982–85 in Miles Davis's electric band before building a long solo career on Blue Note and Verve. A Go Go, recorded in New York for Verve with Medeski Martin & Wood — John Medeski on organ, Wurlitzer and clavinet, Chris Wood on bass, Billy Martin on drums — was his first collaboration with the trio. All ten tunes are Scofield originals, and the record opened the groove-centred, jam-band-friendly phase he continued on Bump and Überjam; he and the trio reunited for Out Louder in 2006.",
-      "reception": "All About Jazz gave it four and a half stars and AllMusic four, while The Penguin Guide to Jazz Recordings awarded three and a half."
+      "blurb": "Tenor saxophonist Joe Henderson's debut as a leader, recorded for Blue Note at Van Gelder Studio on 3 June 1963. Trumpeter Kenny Dorham arranged the session and fronts the quintet with him, alongside McCoy Tyner, Butch Warren and Pete La Roca. Dorham wrote \"Blue Bossa\" and \"La Mesha\" and Henderson wrote \"Recorda Me\"; both \"Blue Bossa\" and \"Recorda Me\" became jazz standards. It was the first of several Blue Note records Henderson made with Dorham.",
+      "reception": "It is usually counted among Henderson's best-reviewed records, though not universally: PopMatters preferred his later work and called Page One something with \"the careful feel of a leader's first session.\""
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Kishi Bashi",
-      "album": "151a",
-      "year": 2012,
+      "artist": "Bill Withers",
+      "album": "Just As I Am",
+      "year": 1971,
       "genres": [
-        "indie pop",
-        "chamber pop"
+        "soul",
+        "folk soul"
       ],
-      "spotify_url": "https://open.spotify.com/album/2dzjjarlfEuvS2EwklRNdb",
+      "spotify_url": "https://open.spotify.com/album/6N8uPmDqbgXD3ztkCCfxoo",
       "link_is_search": false,
-      "blurb": "Kishi Bashi is Kaoru Ishibashi, a Seattle-born, Virginia-raised violinist who studied film scoring at Berklee, fronted the New York electronic-rock band Jupiter One, and played violin for Regina Spektor and of Montreal before going solo. 151a, his debut, was partly funded through Kickstarter, self-produced mostly in Norfolk, Virginia, and released on Joyful Noise; its nine songs are built from the violin and voice he loops live in his solo shows. The title echoes the Japanese phrase ichi-go ichi-e, \"one time, one meeting\". It was followed by Lighght (2014), Sonderlust (2016), Omoiyari (2019) and Kantos (2024).",
-      "reception": "It holds a Metacritic score of 77 from seven reviews, and its song \"Bright Whites\" was named one of NPR Music's 100 Favorite Songs of 2012 before soundtracking a Windows 8 commercial."
+      "blurb": "Bill Withers' debut album, released by Sussex in May 1971, when he was in his early thirties and still working on aircraft parts. Booker T. Jones produced and arranged it and played keyboards and guitar, with Donald \"Duck\" Dunn and Al Jackson Jr. of the MG's and Stephen Stills in the band. The plain, acoustic sound set the pattern for the follow-up, Still Bill (1972).",
+      "reception": "The album reached No. 5 on Billboard's Black Albums chart and No. 39 on the pop albums chart, and \"Ain't No Sunshine\" reached No. 3 on the Hot 100 and won the Grammy for Best R&B Song in 1972."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Labi Siffre",
-      "album": "Remember My Song",
-      "year": 1975,
+      "artist": "Cassandra Jenkins",
+      "album": "An Overview on Phenomenal Nature",
+      "year": 2021,
       "genres": [
-        "soul",
-        "singer-songwriter"
+        "chamber folk",
+        "art pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/1wTqD7FSQ8XgKPy8xBUaEV",
+      "spotify_url": "https://open.spotify.com/album/1NzOdSkSNmBhhg72KlNcsE",
       "link_is_search": false,
-      "blurb": "Labi Siffre is a London-born singer-songwriter whose early-1970s hits included \"It Must Be Love\", later a bigger hit for Madness, and who returned in 1987 with the anti-apartheid anthem \"(Something Inside) So Strong\". Remember My Song, his fifth album and the first of two he released in 1975 (the other was Happy), came out on Pye International and was co-produced by session guitarist Big Jim Sullivan and Derek Lawrence. Siffre wrote or co-wrote everything except \"Old Time Song\", by Chas Hodges and Dave Peacock — the future Chas & Dave, who also played on the sessions.",
-      "reception": "It did not chart on release and stayed obscure until Eminem and Dr. Dre built 1999's \"My Name Is\" on the opening track \"I Got The...\" (Jay-Z had sampled it in 1997), which led to a 2006 reissue; AllMusic rates it three and a half stars."
+      "blurb": "Cassandra Jenkins is a New York singer-songwriter and guitarist who had been a sideman for other artists. This is her second album, released by Ba Da Bing in February 2021, and it runs seven tracks and just under 32 minutes, with saxophone and ambient textures over folk songs. She made it after the 2019 death of David Berman, whose Purple Mountains band she had joined for a tour. The spoken-word \"Hard Drive\" is built from conversations with people she met, including a museum security guard. A set of demos and sketches from the sessions came out that November.",
+      "reception": "Pitchfork gave it 8.3 and Best New Music and ranked it No. 17 of 2021; Paste also had it at No. 17 and The Guardian at No. 32, and its Metacritic score is 87."
     }
   ]
 }

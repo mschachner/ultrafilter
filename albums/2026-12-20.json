@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-20",
+  "title": "Three albums for 20 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Joe Henderson",
+      "album": "Page One",
+      "year": 1963,
+      "genres": [
+        "hard bop",
+        "jazz"
+      ],
+      "spotify_url": "https://open.spotify.com/album/7mQGTuvmdp56DNz0AmMwWi",
+      "link_is_search": false,
+      "blurb": "Tenor saxophonist Joe Henderson's debut as a leader, recorded for Blue Note at Van Gelder Studio on 3 June 1963. Trumpeter Kenny Dorham arranged the session and fronts the quintet with him, alongside McCoy Tyner, Butch Warren and Pete La Roca. Dorham wrote \"Blue Bossa\" and \"La Mesha\" and Henderson wrote \"Recorda Me\"; both \"Blue Bossa\" and \"Recorda Me\" became jazz standards. It was the first of several Blue Note records Henderson made with Dorham.",
+      "reception": "It is usually counted among Henderson's best-reviewed records, though not universally: PopMatters preferred his later work and called Page One something with \"the careful feel of a leader's first session.\""
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Bill Withers",
+      "album": "Just As I Am",
+      "year": 1971,
+      "genres": [
+        "soul",
+        "folk soul"
+      ],
+      "spotify_url": "https://open.spotify.com/album/6N8uPmDqbgXD3ztkCCfxoo",
+      "link_is_search": false,
+      "blurb": "Bill Withers' debut album, released by Sussex in May 1971, when he was in his early thirties and still working on aircraft parts. Booker T. Jones produced and arranged it and played keyboards and guitar, with Donald \"Duck\" Dunn and Al Jackson Jr. of the MG's and Stephen Stills in the band. The plain, acoustic sound set the pattern for the follow-up, Still Bill (1972).",
+      "reception": "The album reached No. 5 on Billboard's Black Albums chart and No. 39 on the pop albums chart, and \"Ain't No Sunshine\" reached No. 3 on the Hot 100 and won the Grammy for Best R&B Song in 1972."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Cassandra Jenkins",
+      "album": "An Overview on Phenomenal Nature",
+      "year": 2021,
+      "genres": [
+        "chamber folk",
+        "art pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/1NzOdSkSNmBhhg72KlNcsE",
+      "link_is_search": false,
+      "blurb": "Cassandra Jenkins is a New York singer-songwriter and guitarist who had been a sideman for other artists. This is her second album, released by Ba Da Bing in February 2021, and it runs seven tracks and just under 32 minutes, with saxophone and ambient textures over folk songs. She made it after the 2019 death of David Berman, whose Purple Mountains band she had joined for a tour. The spoken-word \"Hard Drive\" is built from conversations with people she met, including a museum security guard. A set of demos and sketches from the sessions came out that November.",
+      "reception": "Pitchfork gave it 8.3 and Best New Music and ranked it No. 17 of 2021; Paste also had it at No. 17 and The Guardian at No. 32, and its Metacritic score is 87."
+    }
+  ]
+}
