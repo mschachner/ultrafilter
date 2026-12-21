@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-20",
-  "title": "Three albums for 20 December",
+  "date": "2026-12-21",
+  "title": "Three albums for 21 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Joe Henderson",
-      "album": "Page One",
-      "year": 1963,
+      "artist": "Rachel's",
+      "album": "Music for Egon Schiele",
+      "year": 1996,
       "genres": [
-        "hard bop",
-        "jazz"
+        "chamber music",
+        "post-rock"
       ],
-      "spotify_url": "https://open.spotify.com/album/7mQGTuvmdp56DNz0AmMwWi",
+      "spotify_url": "https://open.spotify.com/album/1OESmNomcvdiiPrVE7Lwfc",
       "link_is_search": false,
-      "blurb": "Tenor saxophonist Joe Henderson's debut as a leader, recorded for Blue Note at Van Gelder Studio on 3 June 1963. Trumpeter Kenny Dorham arranged the session and fronts the quintet with him, alongside McCoy Tyner, Butch Warren and Pete La Roca. Dorham wrote \"Blue Bossa\" and \"La Mesha\" and Henderson wrote \"Recorda Me\"; both \"Blue Bossa\" and \"Recorda Me\" became jazz standards. It was the first of several Blue Note records Henderson made with Dorham.",
-      "reception": "It is usually counted among Henderson's best-reviewed records, though not universally: PopMatters preferred his later work and called Page One something with \"the careful feel of a leader's first session.\""
+      "blurb": "Rachel's were a Louisville ensemble built around pianist-composer Rachel Grimes, working in the space between chamber music and indie post-rock (Spotify files this album under Grimes's name). Their second album is the most pared-down record in their catalog: piano, viola and cello only, written by Grimes as the score for the Itinerant Theater Guild's 1995 stage production about the Austrian painter Egon Schiele. Released on Quarterstick in February 1996, it sits between the debut Handwriting (1995) and The Sea and the Bells (1996).",
+      "reception": "AllMusic gave it four of five stars, praising the drama and vivid imagery of Grimes's pieces, and Alternative Press also rated it four out of five."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Bill Withers",
-      "album": "Just As I Am",
-      "year": 1971,
+      "artist": "The Doobie Brothers",
+      "album": "Minute by Minute",
+      "year": 1978,
       "genres": [
-        "soul",
-        "folk soul"
+        "soft rock",
+        "blue-eyed soul"
       ],
-      "spotify_url": "https://open.spotify.com/album/6N8uPmDqbgXD3ztkCCfxoo",
+      "spotify_url": "https://open.spotify.com/album/7je2uv9QBH65HhADDZitbB",
       "link_is_search": false,
-      "blurb": "Bill Withers' debut album, released by Sussex in May 1971, when he was in his early thirties and still working on aircraft parts. Booker T. Jones produced and arranged it and played keyboards and guitar, with Donald \"Duck\" Dunn and Al Jackson Jr. of the MG's and Stephen Stills in the band. The plain, acoustic sound set the pattern for the follow-up, Still Bill (1972).",
-      "reception": "The album reached No. 5 on Billboard's Black Albums chart and No. 39 on the pop albums chart, and \"Ain't No Sunshine\" reached No. 3 on the Hot 100 and won the Grammy for Best R&B Song in 1972."
+      "blurb": "The Doobie Brothers' eighth studio album, released by Warner Bros. on 1 December 1978 and produced by Ted Templeman, is the peak of the band's Michael McDonald era, when his keyboards and soul-inflected songwriting displaced the boogie rock of their early-'70s hits. It was the last Doobies album with guitarist Jeff \"Skunk\" Baxter, and the last with drummer John Hartman until his return on Cycles (1989). It includes \"What a Fool Believes,\" which McDonald co-wrote with Kenny Loggins.",
+      "reception": "It spent five weeks at No. 1 on the Billboard 200 in 1979, the band's only chart-topping album, went triple platinum, and won the Grammy for Best Pop Vocal Performance by a Duo or Group while being nominated for Album of the Year."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Cassandra Jenkins",
-      "album": "An Overview on Phenomenal Nature",
-      "year": 2021,
+      "artist": "Cornelius",
+      "album": "Fantasma",
+      "year": 1997,
       "genres": [
-        "chamber folk",
-        "art pop"
+        "Shibuya-kei",
+        "experimental pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/1NzOdSkSNmBhhg72KlNcsE",
+      "spotify_url": "https://open.spotify.com/album/3Wml3n8kxQ1S14zXynLduY",
       "link_is_search": false,
-      "blurb": "Cassandra Jenkins is a New York singer-songwriter and guitarist who had been a sideman for other artists. This is her second album, released by Ba Da Bing in February 2021, and it runs seven tracks and just under 32 minutes, with saxophone and ambient textures over folk songs. She made it after the 2019 death of David Berman, whose Purple Mountains band she had joined for a tour. The spoken-word \"Hard Drive\" is built from conversations with people she met, including a museum security guard. A set of demos and sketches from the sessions came out that November.",
-      "reception": "Pitchfork gave it 8.3 and Best New Music and ranked it No. 17 of 2021; Paste also had it at No. 17 and The Guardian at No. 32, and its Metacritic score is 87."
+      "blurb": "Cornelius is the alias of Tokyo musician Keigo Oyamada, formerly half of the duo Flipper's Guitar. Fantasma, his third studio album, came out on his own Trattoria label in August 1997, its limited first edition packaged with stereo earphones, and Matador released it in North America and Europe in March 1998, which brought him an international audience. Oyamada performed, arranged, produced and mixed the record himself, building its collage of samples, guitar pop and stereo trickery track by track in running order; Robert Schneider and Hilarie Sidney of the Apples in Stereo guest on \"Chapter 8\". Spotify carries the remastered edition.",
+      "reception": "It reached No. 6 on Japan's Oricon albums chart, drew 8.8/10 from Pitchfork and five stars from Uncut, and Rolling Stone Japan placed it at No. 10 on its 2007 list of the 100 greatest Japanese rock albums."
     }
   ]
 }

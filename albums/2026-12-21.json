@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-21",
+  "title": "Three albums for 21 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Rachel's",
+      "album": "Music for Egon Schiele",
+      "year": 1996,
+      "genres": [
+        "chamber music",
+        "post-rock"
+      ],
+      "spotify_url": "https://open.spotify.com/album/1OESmNomcvdiiPrVE7Lwfc",
+      "link_is_search": false,
+      "blurb": "Rachel's were a Louisville ensemble built around pianist-composer Rachel Grimes, working in the space between chamber music and indie post-rock (Spotify files this album under Grimes's name). Their second album is the most pared-down record in their catalog: piano, viola and cello only, written by Grimes as the score for the Itinerant Theater Guild's 1995 stage production about the Austrian painter Egon Schiele. Released on Quarterstick in February 1996, it sits between the debut Handwriting (1995) and The Sea and the Bells (1996).",
+      "reception": "AllMusic gave it four of five stars, praising the drama and vivid imagery of Grimes's pieces, and Alternative Press also rated it four out of five."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "The Doobie Brothers",
+      "album": "Minute by Minute",
+      "year": 1978,
+      "genres": [
+        "soft rock",
+        "blue-eyed soul"
+      ],
+      "spotify_url": "https://open.spotify.com/album/7je2uv9QBH65HhADDZitbB",
+      "link_is_search": false,
+      "blurb": "The Doobie Brothers' eighth studio album, released by Warner Bros. on 1 December 1978 and produced by Ted Templeman, is the peak of the band's Michael McDonald era, when his keyboards and soul-inflected songwriting displaced the boogie rock of their early-'70s hits. It was the last Doobies album with guitarist Jeff \"Skunk\" Baxter, and the last with drummer John Hartman until his return on Cycles (1989). It includes \"What a Fool Believes,\" which McDonald co-wrote with Kenny Loggins.",
+      "reception": "It spent five weeks at No. 1 on the Billboard 200 in 1979, the band's only chart-topping album, went triple platinum, and won the Grammy for Best Pop Vocal Performance by a Duo or Group while being nominated for Album of the Year."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Cornelius",
+      "album": "Fantasma",
+      "year": 1997,
+      "genres": [
+        "Shibuya-kei",
+        "experimental pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/3Wml3n8kxQ1S14zXynLduY",
+      "link_is_search": false,
+      "blurb": "Cornelius is the alias of Tokyo musician Keigo Oyamada, formerly half of the duo Flipper's Guitar. Fantasma, his third studio album, came out on his own Trattoria label in August 1997, its limited first edition packaged with stereo earphones, and Matador released it in North America and Europe in March 1998, which brought him an international audience. Oyamada performed, arranged, produced and mixed the record himself, building its collage of samples, guitar pop and stereo trickery track by track in running order; Robert Schneider and Hilarie Sidney of the Apples in Stereo guest on \"Chapter 8\". Spotify carries the remastered edition.",
+      "reception": "It reached No. 6 on Japan's Oricon albums chart, drew 8.8/10 from Pitchfork and five stars from Uncut, and Rolling Stone Japan placed it at No. 10 on its 2007 list of the 100 greatest Japanese rock albums."
+    }
+  ]
+}

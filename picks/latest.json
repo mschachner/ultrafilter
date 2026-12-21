@@ -1,38 +1,26 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "artwork": {
-    "wikidata": "Q537640",
-    "title": "Angelus Novus"
+    "wikidata": "Q17227585",
+    "title": "Kajikazawa in Kai Province",
+    "interest": "ukiyoe"
   },
   "wikis": {
-    "wikipedia": [
-      {
-        "url": "https://en.wikipedia.org/wiki/Quadrisecant",
-        "title": "Quadrisecant",
-        "topic": "math"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Peter_van_de_Kamp",
-        "title": "Peter van de Kamp",
-        "topic": "sci"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Early_skyscrapers",
-        "title": "Early skyscrapers",
-        "topic": "arthist"
-      }
-    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/model+structure+for+complete+Segal+spaces",
+      "title": "model structure for complete Segal spaces"
+    },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/logical-consequence/",
-      "title": "Logical Consequence"
+      "url": "https://plato.stanford.edu/entries/logic-games/",
+      "title": "logic: and games"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Uncountable",
-      "title": "Uncountable"
+      "url": "https://neugierde.github.io/cantors-attic/Ramsey",
+      "title": "Ramsey"
     },
     "oeis": {
-      "url": "https://oeis.org/A216370",
-      "title": "Number of ABC triples with quality q > 1 and c < 10^n."
+      "url": "https://oeis.org/A222494",
+      "title": "Decimal expansion of the length of the dipole curve."
     }
   }
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T10:11:15.830Z",
+ "updated": "2026-12-21T10:09:53.534Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -729,10 +729,13 @@
    "topics": [
     "math"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-09",
    "addedBy": "task",
-   "note": "Mark Dominus's long-running math-and-everything blog - combinatorics, number curiosities and etymology, matching the OEIS and puzzle likes"
+   "note": "Mark Dominus's long-running math-and-everything blog - combinatorics, number curiosities and etymology, matching the OEIS and puzzle likes",
+   "archived": "2026-12-21",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "Scientist Sees Squirrel",
@@ -1141,6 +1144,19 @@
    "added": "2026-12-17",
    "addedBy": "task",
    "note": "Melbourne artist Marcus Bunyan's long-running blog of exhibition write-ups, strong on photography and art history"
+  },
+  {
+   "name": "Xena Project",
+   "author": "Kevin Buzzard",
+   "site": "https://xenaproject.wordpress.com",
+   "feed": "https://xenaproject.wordpress.com/feed/",
+   "topics": [
+    "math"
+   ],
+   "status": "active",
+   "added": "2026-12-21",
+   "addedBy": "task",
+   "note": "Kevin Buzzard's blog on formalising mainstream mathematics in Lean, posting several times a month; it replaces the rotated-out Universe of Discourse in the math lane"
   }
  ]
 }
