@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T10:09:53.534Z",
+ "updated": "2026-12-22T10:10:45.356Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -745,10 +745,13 @@
    "topics": [
     "sci"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-10",
    "addedBy": "task",
-   "note": "Stephen Heard, an evolutionary ecologist, writing weekly on ecology, insects and the practice of science - fits the natural-history likes alongside Small Things Considered"
+   "note": "Stephen Heard, an evolutionary ecologist, writing weekly on ecology, insects and the practice of science - fits the natural-history likes alongside Small Things Considered",
+   "archived": "2026-12-22",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "A Closer Listen",
@@ -1157,6 +1160,19 @@
    "added": "2026-12-21",
    "addedBy": "task",
    "note": "Kevin Buzzard's blog on formalising mainstream mathematics in Lean, posting several times a month; it replaces the rotated-out Universe of Discourse in the math lane"
+  },
+  {
+   "name": "Sauropod Vertebra Picture of the Week",
+   "author": "Mike Taylor & Matt Wedel",
+   "site": "https://svpow.com/",
+   "feed": "https://svpow.com/feed/",
+   "topics": [
+    "sci"
+   ],
+   "status": "active",
+   "added": "2026-12-22",
+   "addedBy": "task",
+   "note": "Two sauropod palaeontologists' long-running blog on dinosaur anatomy and open science, still posting most weeks - fills the natural-history lane Scientist Sees Squirrel leaves"
   }
  ]
 }

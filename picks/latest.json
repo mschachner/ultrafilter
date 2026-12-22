@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "artwork": {
-    "wikidata": "Q17227585",
-    "title": "Kajikazawa in Kai Province",
-    "interest": "ukiyoe"
+    "wikidata": "Q19696302",
+    "title": "The Shoots of Autumn Crops",
+    "interest": "implandscape"
   },
   "wikis": {
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/model+structure+for+complete+Segal+spaces",
-      "title": "model structure for complete Segal spaces"
+      "url": "https://ncatlab.org/nlab/show/full+functor",
+      "title": "full functor"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/logic-games/",
-      "title": "logic: and games"
+      "url": "https://plato.stanford.edu/entries/epistemology-geometry/",
+      "title": "Epistemology of Geometry"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Ramsey",
-      "title": "Ramsey"
+      "url": "https://neugierde.github.io/cantors-attic/Reflecting",
+      "title": "Reflecting"
     },
     "oeis": {
-      "url": "https://oeis.org/A222494",
-      "title": "Decimal expansion of the length of the dipole curve."
+      "url": "https://oeis.org/A051384",
+      "title": "Sum of two (possibly negative) cubes in at least 4 ways."
     }
   }
 }

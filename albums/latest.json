@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-21",
-  "title": "Three albums for 21 December",
+  "date": "2026-12-22",
+  "title": "Three albums for 22 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Rachel's",
-      "album": "Music for Egon Schiele",
-      "year": 1996,
+      "artist": "Klaus Schulze",
+      "album": "Timewind",
+      "year": 1975,
       "genres": [
-        "chamber music",
-        "post-rock"
+        "Berlin School",
+        "electronic"
       ],
-      "spotify_url": "https://open.spotify.com/album/1OESmNomcvdiiPrVE7Lwfc",
+      "spotify_url": "https://open.spotify.com/album/0QG1Ty8ld4wVl8YcPFOgUT",
       "link_is_search": false,
-      "blurb": "Rachel's were a Louisville ensemble built around pianist-composer Rachel Grimes, working in the space between chamber music and indie post-rock (Spotify files this album under Grimes's name). Their second album is the most pared-down record in their catalog: piano, viola and cello only, written by Grimes as the score for the Itinerant Theater Guild's 1995 stage production about the Austrian painter Egon Schiele. Released on Quarterstick in February 1996, it sits between the debut Handwriting (1995) and The Sea and the Bells (1996).",
-      "reception": "AllMusic gave it four of five stars, praising the drama and vivid imagery of Grimes's pieces, and Alternative Press also rated it four out of five."
+      "blurb": "Klaus Schulze, who drummed on Tangerine Dream's debut and co-founded Ash Ra Tempel before going solo, became one of the defining figures of the Berlin School of long-form synthesizer music. Timewind, his fifth album, released in August 1975 on Brain and Virgin, is the first of his solo records built on a sequencer, and it consists of two side-long pieces, \"Bayreuth Return\" and \"Wahnfried 1883\", both named for Richard Wagner (Wahnfried was Wagner's Bayreuth home, and 1883 the year of his death). Schulze later borrowed the name for his alias Richard Wahnfried.",
+      "reception": "Timewind won the Grand Prix International du Disque from France's Académie Charles Cros in 1976."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "The Doobie Brothers",
-      "album": "Minute by Minute",
-      "year": 1978,
+      "artist": "Andrew Bird",
+      "album": "Armchair Apocrypha",
+      "year": 2007,
       "genres": [
-        "soft rock",
-        "blue-eyed soul"
+        "indie rock",
+        "baroque pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/7je2uv9QBH65HhADDZitbB",
+      "spotify_url": "https://open.spotify.com/album/5GgfTAukD5GudG9CzqWNmC",
       "link_is_search": false,
-      "blurb": "The Doobie Brothers' eighth studio album, released by Warner Bros. on 1 December 1978 and produced by Ted Templeman, is the peak of the band's Michael McDonald era, when his keyboards and soul-inflected songwriting displaced the boogie rock of their early-'70s hits. It was the last Doobies album with guitarist Jeff \"Skunk\" Baxter, and the last with drummer John Hartman until his return on Cycles (1989). It includes \"What a Fool Believes,\" which McDonald co-wrote with Kenny Loggins.",
-      "reception": "It spent five weeks at No. 1 on the Billboard 200 in 1979, the band's only chart-topping album, went triple platinum, and won the Grammy for Best Pop Vocal Performance by a Duo or Group while being nominated for Album of the Year."
+      "blurb": "Armchair Apocrypha is Andrew Bird's fourth solo studio album, released on 20 March 2007 through Fat Possum as the follow-up to The Mysterious Production of Eggs. It keeps his looped violin, whistling and dense wordplay but sets them in a fuller band arrangement with a harder rock edge and more electric guitar than its predecessor, and its release brought Bird his first network television appearance, on Late Show with David Letterman.",
+      "reception": "It debuted at No. 76 on the Billboard 200 with about 11,000 copies sold in its first week, and had passed 100,000 copies by November 2008."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Cornelius",
-      "album": "Fantasma",
-      "year": 1997,
+      "artist": "The Style Council",
+      "album": "Café Bleu",
+      "year": 1984,
       "genres": [
-        "Shibuya-kei",
-        "experimental pop"
+        "sophisti-pop",
+        "jazz pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/3Wml3n8kxQ1S14zXynLduY",
+      "spotify_url": "https://open.spotify.com/album/22OXpzLJTAeZus7DVZmIds",
       "link_is_search": false,
-      "blurb": "Cornelius is the alias of Tokyo musician Keigo Oyamada, formerly half of the duo Flipper's Guitar. Fantasma, his third studio album, came out on his own Trattoria label in August 1997, its limited first edition packaged with stereo earphones, and Matador released it in North America and Europe in March 1998, which brought him an international audience. Oyamada performed, arranged, produced and mixed the record himself, building its collage of samples, guitar pop and stereo trickery track by track in running order; Robert Schneider and Hilarie Sidney of the Apples in Stereo guest on \"Chapter 8\". Spotify carries the remastered edition.",
-      "reception": "It reached No. 6 on Japan's Oricon albums chart, drew 8.8/10 from Pitchfork and five stars from Uncut, and Rolling Stone Japan placed it at No. 10 on its 2007 list of the 100 greatest Japanese rock albums."
+      "blurb": "The Style Council was formed in 1983 by Paul Weller, straight after he broke up the Jam, with keyboardist Mick Talbot, and swapped the Jam's mod-punk for soul, cool jazz and continental café pop. Café Bleu, released on 16 March 1984 by Polydor, is the band's debut studio album: a deliberately eclectic sequence that moves between short jazz instrumentals, ballads, uptempo soul-pop such as \"My Ever Changing Moods\" and a rap track, \"A Gospel\".",
+      "reception": "It peaked at No. 2 on the UK Albums Chart and spent 38 weeks there, the band's longest run on that chart, despite mixed reviews on release."
     }
   ]
 }
