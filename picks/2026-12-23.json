@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-23",
+  "artwork": {
+    "wikidata": "Q2583260",
+    "title": "Crucifixion (Corpus Hypercubus)",
+    "interest": "surrealism"
+  },
+  "wikis": {
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/paraconsistent+logic",
+      "title": "paraconsistent logic"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/determinism-causal/",
+      "title": "Causal Determinism"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Uplifting",
+      "title": "Uplifting"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A254414",
+      "title": "Number A(n,k) of tilings of a k X n rectangle using polyominoes of shape I; square array A(n,k), n>=0, k>=0, read by antidiagonals."
+    }
+  }
+}

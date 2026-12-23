@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-22",
-  "title": "Three albums for 22 December",
+  "date": "2026-12-23",
+  "title": "Three albums for 23 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Klaus Schulze",
-      "album": "Timewind",
-      "year": 1975,
+      "artist": "Bill Frisell",
+      "album": "Good Dog, Happy Man",
+      "year": 1999,
       "genres": [
-        "Berlin School",
-        "electronic"
+        "Americana",
+        "jazz guitar"
       ],
-      "spotify_url": "https://open.spotify.com/album/0QG1Ty8ld4wVl8YcPFOgUT",
+      "spotify_url": "https://open.spotify.com/album/4ICZxA4JmNgkrjT9d30TJX",
       "link_is_search": false,
-      "blurb": "Klaus Schulze, who drummed on Tangerine Dream's debut and co-founded Ash Ra Tempel before going solo, became one of the defining figures of the Berlin School of long-form synthesizer music. Timewind, his fifth album, released in August 1975 on Brain and Virgin, is the first of his solo records built on a sequencer, and it consists of two side-long pieces, \"Bayreuth Return\" and \"Wahnfried 1883\", both named for Richard Wagner (Wahnfried was Wagner's Bayreuth home, and 1883 the year of his death). Schulze later borrowed the name for his alias Richard Wahnfried.",
-      "reception": "Timewind won the Grand Prix International du Disque from France's Académie Charles Cros in 1976."
+      "blurb": "Guitarist Bill Frisell came up through ECM and New York's downtown scene in the 1980s before turning, in the late 1990s, toward American roots music. Good Dog, Happy Man, his 1999 Nonesuch album produced by Lee Townsend, extends the direction of Nashville (1997) and Gone, Just Like a Train (1998): twelve instrumentals, mostly Frisell originals plus the traditional \"Shenandoah,\" played with pedal-steel guitarist Greg Leisz, keyboardist Wayne Horvitz, bassist Viktor Krauss and drummer Jim Keltner, with Ry Cooder guesting on \"Shenandoah.\"",
+      "reception": "AllMusic rated it four out of five stars and The Penguin Guide to Jazz Recordings three and a half."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Andrew Bird",
-      "album": "Armchair Apocrypha",
-      "year": 2007,
+      "artist": "Mocky",
+      "album": "Saskamodie",
+      "year": 2009,
       "genres": [
-        "indie rock",
-        "baroque pop"
+        "jazz-pop",
+        "soul"
       ],
-      "spotify_url": "https://open.spotify.com/album/5GgfTAukD5GudG9CzqWNmC",
+      "spotify_url": "https://open.spotify.com/album/1UkuMlp05cBSaikRdGdG9T",
       "link_is_search": false,
-      "blurb": "Armchair Apocrypha is Andrew Bird's fourth solo studio album, released on 20 March 2007 through Fat Possum as the follow-up to The Mysterious Production of Eggs. It keeps his looped violin, whistling and dense wordplay but sets them in a fuller band arrangement with a harder rock edge and more electric guitar than its predecessor, and its release brought Bird his first network television appearance, on Late Show with David Letterman.",
-      "reception": "It debuted at No. 76 on the Billboard 200 with about 11,000 copies sold in its first week, and had passed 100,000 copies by November 2008."
+      "blurb": "Mocky is Dominic Salole, a Saskatchewan-born multi-instrumentalist and producer best known as a behind-the-scenes collaborator: he co-wrote and co-produced Jamie Lidell's Multiply and Jim and later co-produced Feist's Metals. Saskamodie, his fourth album, released on Crammed Discs, is mostly instrumental, built from small-combo jazz, soul and orchestral-pop arrangements with Mocky playing much of it himself; a 16-track deluxe edition followed in 2012, and Key Change (2015) came next.",
+      "reception": "Exclaim!'s Kerry Doole called it the fourth and best of Mocky's albums in an October 2009 review."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "The Style Council",
-      "album": "Café Bleu",
-      "year": 1984,
+      "artist": "The Free Design",
+      "album": "Kites Are Fun",
+      "year": 1967,
       "genres": [
-        "sophisti-pop",
-        "jazz pop"
+        "sunshine pop",
+        "baroque pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/22OXpzLJTAeZus7DVZmIds",
+      "spotify_url": "https://open.spotify.com/album/48fGWaigrcztwtvaKYpvbR",
       "link_is_search": false,
-      "blurb": "The Style Council was formed in 1983 by Paul Weller, straight after he broke up the Jam, with keyboardist Mick Talbot, and swapped the Jam's mod-punk for soul, cool jazz and continental café pop. Café Bleu, released on 16 March 1984 by Polydor, is the band's debut studio album: a deliberately eclectic sequence that moves between short jazz instrumentals, ballads, uptempo soul-pop such as \"My Ever Changing Moods\" and a rap track, \"A Gospel\".",
-      "reception": "It peaked at No. 2 on the UK Albums Chart and spent 38 weeks there, the band's longest run on that chart, despite mixed reviews on release."
+      "blurb": "The Free Design were siblings Chris, Sandra and Bruce Dedrick, signed to Enoch Light's easy-listening label Project 3 after a demo made with their father's help. Their debut pairs Chris Dedrick's songs (he wrote or co-wrote seven of the twelve, including the childlike title track) with precise arrangements played by session musicians and intricate close vocal harmonies. The group recorded for Project 3 into the early 1970s, and the catalogue was later reissued for a new audience, including a 50th-anniversary edition of this album from Light in the Attic.",
+      "reception": "The title track was the group's only charting single, reaching No. 33 on Billboard's Easy Listening chart, and AllMusic rates the album four out of five stars."
     }
   ]
 }

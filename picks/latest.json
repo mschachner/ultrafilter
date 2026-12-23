@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "artwork": {
-    "wikidata": "Q19696302",
-    "title": "The Shoots of Autumn Crops",
-    "interest": "implandscape"
+    "wikidata": "Q2583260",
+    "title": "Crucifixion (Corpus Hypercubus)",
+    "interest": "surrealism"
   },
   "wikis": {
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/full+functor",
-      "title": "full functor"
+      "url": "https://ncatlab.org/nlab/show/paraconsistent+logic",
+      "title": "paraconsistent logic"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/epistemology-geometry/",
-      "title": "Epistemology of Geometry"
+      "url": "https://plato.stanford.edu/entries/determinism-causal/",
+      "title": "Causal Determinism"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Reflecting",
-      "title": "Reflecting"
+      "url": "https://neugierde.github.io/cantors-attic/Uplifting",
+      "title": "Uplifting"
     },
     "oeis": {
-      "url": "https://oeis.org/A051384",
-      "title": "Sum of two (possibly negative) cubes in at least 4 ways."
+      "url": "https://oeis.org/A254414",
+      "title": "Number A(n,k) of tilings of a k X n rectangle using polyominoes of shape I; square array A(n,k), n>=0, k>=0, read by antidiagonals."
     }
   }
 }

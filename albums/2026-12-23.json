@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "title": "Three albums for 23 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Bill Frisell",
+      "album": "Good Dog, Happy Man",
+      "year": 1999,
+      "genres": [
+        "Americana",
+        "jazz guitar"
+      ],
+      "spotify_url": "https://open.spotify.com/album/4ICZxA4JmNgkrjT9d30TJX",
+      "link_is_search": false,
+      "blurb": "Guitarist Bill Frisell came up through ECM and New York's downtown scene in the 1980s before turning, in the late 1990s, toward American roots music. Good Dog, Happy Man, his 1999 Nonesuch album produced by Lee Townsend, extends the direction of Nashville (1997) and Gone, Just Like a Train (1998): twelve instrumentals, mostly Frisell originals plus the traditional \"Shenandoah,\" played with pedal-steel guitarist Greg Leisz, keyboardist Wayne Horvitz, bassist Viktor Krauss and drummer Jim Keltner, with Ry Cooder guesting on \"Shenandoah.\"",
+      "reception": "AllMusic rated it four out of five stars and The Penguin Guide to Jazz Recordings three and a half."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Mocky",
+      "album": "Saskamodie",
+      "year": 2009,
+      "genres": [
+        "jazz-pop",
+        "soul"
+      ],
+      "spotify_url": "https://open.spotify.com/album/1UkuMlp05cBSaikRdGdG9T",
+      "link_is_search": false,
+      "blurb": "Mocky is Dominic Salole, a Saskatchewan-born multi-instrumentalist and producer best known as a behind-the-scenes collaborator: he co-wrote and co-produced Jamie Lidell's Multiply and Jim and later co-produced Feist's Metals. Saskamodie, his fourth album, released on Crammed Discs, is mostly instrumental, built from small-combo jazz, soul and orchestral-pop arrangements with Mocky playing much of it himself; a 16-track deluxe edition followed in 2012, and Key Change (2015) came next.",
+      "reception": "Exclaim!'s Kerry Doole called it the fourth and best of Mocky's albums in an October 2009 review."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "The Free Design",
+      "album": "Kites Are Fun",
+      "year": 1967,
+      "genres": [
+        "sunshine pop",
+        "baroque pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/48fGWaigrcztwtvaKYpvbR",
+      "link_is_search": false,
+      "blurb": "The Free Design were siblings Chris, Sandra and Bruce Dedrick, signed to Enoch Light's easy-listening label Project 3 after a demo made with their father's help. Their debut pairs Chris Dedrick's songs (he wrote or co-wrote seven of the twelve, including the childlike title track) with precise arrangements played by session musicians and intricate close vocal harmonies. The group recorded for Project 3 into the early 1970s, and the catalogue was later reissued for a new audience, including a 50th-anniversary edition of this album from Light in the Attic.",
+      "reception": "The title track was the group's only charting single, reaching No. 33 on Billboard's Easy Listening chart, and AllMusic rates the album four out of five stars."
+    }
+  ]
+}
