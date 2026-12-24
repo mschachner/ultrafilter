@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T10:15:28.472Z",
+ "updated": "2026-12-24T10:09:56.760Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -778,10 +778,13 @@
     "arts",
     "arthist"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-12",
    "addedBy": "task",
-   "note": "Katherine Tyrrell's long-running blog on drawing, painting and the art world - practical and review-driven, next to the liked Lines and Colors posts"
+   "note": "Katherine Tyrrell's long-running blog on drawing, painting and the art world - practical and review-driven, next to the liked Lines and Colors posts",
+   "archived": "2026-12-24",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "The Eyewall",

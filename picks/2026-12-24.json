@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-24",
+  "artwork": {
+    "wikidata": "Q1232073",
+    "title": "Headington Shark",
+    "interest": "sculpture"
+  },
+  "wikis": {
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/separation+axioms+in+terms+of+lifting+properties",
+      "title": "separation axioms in terms of lifting properties"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/simplicity/",
+      "title": "simplicity"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Strongly_tall",
+      "title": "Strongly tall"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A385736",
+      "title": "a(n) is the number of distinct nondegenerate triangles with perimeter n whose side lengths are triangular numbers."
+    }
+  }
+}

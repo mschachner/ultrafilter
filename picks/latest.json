@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "artwork": {
-    "wikidata": "Q2583260",
-    "title": "Crucifixion (Corpus Hypercubus)",
-    "interest": "surrealism"
+    "wikidata": "Q1232073",
+    "title": "Headington Shark",
+    "interest": "sculpture"
   },
   "wikis": {
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/paraconsistent+logic",
-      "title": "paraconsistent logic"
+      "url": "https://ncatlab.org/nlab/show/separation+axioms+in+terms+of+lifting+properties",
+      "title": "separation axioms in terms of lifting properties"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/determinism-causal/",
-      "title": "Causal Determinism"
+      "url": "https://plato.stanford.edu/entries/simplicity/",
+      "title": "simplicity"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Uplifting",
-      "title": "Uplifting"
+      "url": "https://neugierde.github.io/cantors-attic/Strongly_tall",
+      "title": "Strongly tall"
     },
     "oeis": {
-      "url": "https://oeis.org/A254414",
-      "title": "Number A(n,k) of tilings of a k X n rectangle using polyominoes of shape I; square array A(n,k), n>=0, k>=0, read by antidiagonals."
+      "url": "https://oeis.org/A385736",
+      "title": "a(n) is the number of distinct nondegenerate triangles with perimeter n whose side lengths are triangular numbers."
     }
   }
 }
