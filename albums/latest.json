@@ -1,51 +1,50 @@
 {
-  "date": "2026-12-24",
-  "title": "Three albums for 24 December",
+  "date": "2026-12-25",
+  "title": "Three albums for 25 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Oscar Peterson Trio",
-      "album": "Night Train",
-      "year": 1963,
+      "artist": "Jean-Luc Ponty",
+      "album": "Enigmatic Ocean",
+      "year": 1977,
       "genres": [
-        "jazz",
-        "piano trio"
+        "jazz fusion",
+        "progressive jazz-rock"
       ],
-      "spotify_url": "https://open.spotify.com/album/4gPYH4cFOgaukEpzcAr7vw",
+      "spotify_url": "https://open.spotify.com/album/7Der8eY3aiNi3cieeMBRFB",
       "link_is_search": false,
-      "blurb": "Recorded in Los Angeles on 15–16 December 1962 and released by Verve in 1963 with Norman Granz producing, Night Train features the Canadian pianist's classic trio with bassist Ray Brown and drummer Ed Thigpen. The trio works through compact readings of jazz, blues and R&B standards by Duke Ellington, Milt Jackson, Bennie Moten and others, closing with \"Hymn to Freedom\" — Peterson's only original on the record, written in the studio and named in honour of Martin Luther King Jr.",
-      "reception": "The Penguin Guide to Jazz includes it in its core collection as \"one of the best-constructed long-players of the period,\" and it won the Polaris Heritage Prize jury award in 2019."
+      "blurb": "The French violinist moved from bebop on acoustic violin to electric fusion via stints with Frank Zappa and the Mahavishnu Orchestra, then signed to Atlantic as a bandleader. Enigmatic Ocean, recorded in Burbank in mid-1977, followed Imaginary Voyage and preceded Cosmic Messenger; it is built around two multi-part suites (the four-part title piece and \"The Struggle of the Turtle to the Sea\"), with Ponty on electric violin and violectra, Allan Holdsworth and Daryl Stuermer on guitars, Allan Zavod on keyboards, Ralphe Armstrong on bass and Steve Smith on drums. All eleven tracks are Ponty compositions and wholly instrumental.",
+      "reception": "It reached No. 1 on Billboard's Jazz Albums chart and No. 35 on the Billboard pop albums chart in 1977."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Leif Vollebekk",
-      "album": "Twin Solitude",
-      "year": 2017,
+      "artist": "Tricky",
+      "album": "Maxinquaye",
+      "year": 1995,
       "genres": [
-        "singer-songwriter",
-        "folk"
+        "trip hop"
       ],
-      "spotify_url": "https://open.spotify.com/album/64Yh7XkMmHan0qMmmYTcZj",
+      "spotify_url": "https://open.spotify.com/album/7qlZpMib7D0riFPQ5JHDT8",
       "link_is_search": false,
-      "blurb": "The Ottawa-born, Montreal-based singer-songwriter's third album followed Inland (2010) and North Americana (2013) and came out on Secret City Records in February 2017; its title nods to Hugh MacLennan's phrase \"two solitudes.\" Vollebekk produced it himself, recording with engineer Dave Smith at Breakglass Studios, and its ten songs — among them \"Vancouver Time,\" \"Elegy\" and the eight-and-a-half-minute closer \"Rest\" — are built around his voice, piano and guitar. New Ways (2019) and Revelation (2024) followed.",
-      "reception": "It was shortlisted for the 2017 Polaris Music Prize and nominated for Adult Alternative Album of the Year at the 2018 Juno Awards."
+      "blurb": "Adrian Thaws came up through Bristol's Wild Bunch collective and rapped on Massive Attack's early records before going solo. Maxinquaye, his debut, released in February 1995 on Island's 4th & B'way imprint and named for his late mother Maxine Quaye, was recorded largely in a home studio; much of it is sung by Martina Topley-Bird, then a teenager, with Tricky's murmured rapping set against slow, claustrophobic, sample-heavy beats, including a reworked cover of Public Enemy's \"Black Steel in the Hour of Chaos.\" It established the darker, more fractured strand of what the press was calling trip hop.",
+      "reception": "It peaked at No. 3 on the UK Albums Chart, was shortlisted for the 1995 Mercury Prize, and was named NME's album of the year ahead of Oasis and Radiohead."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Milton Nascimento & Lô Borges",
-      "album": "Clube da Esquina",
-      "year": 1972,
+      "artist": "Jessie Ware",
+      "album": "What's Your Pleasure?",
+      "year": 2020,
       "genres": [
-        "MPB",
-        "Brazilian pop"
+        "disco",
+        "dance-pop"
       ],
-      "spotify_url": "https://open.spotify.com/album/5risYG7klZCSLMNxB9dZhf",
+      "spotify_url": "https://open.spotify.com/album/1CTm3ARqDETSm7GfvNYNJp",
       "link_is_search": false,
-      "blurb": "Named for the loose circle of Minas Gerais musicians around Milton Nascimento, Clube da Esquina is a double album released by EMI-Odeon in March 1972 and credited jointly to Nascimento and the younger Lô Borges, whom he had first met when Borges was ten. It is Nascimento's fifth studio album, following Milton (1970), and its 21 tracks blend the regional music of Minas Gerais with Beatles-influenced pop, rock and jazz; Nascimento revisited the name with Clube da Esquina 2 in 1978.",
-      "reception": "A 2022 Discoteca Básica poll of 162 experts named it the greatest Brazilian album of all time, and Paste ranked it ninth on its 2024 list of the 300 greatest albums ever."
+      "blurb": "The London singer first appeared as a featured vocalist with SBTRKT and Joker before her 2012 debut Devotion set her up as a cool, melancholy electronic soul artist. After the weak sales of 2017's Glasshouse she considered quitting, and her fourth album pivoted to disco, post-disco and house, made over two years with co-producer James Ford alongside contributors including Joseph Mount of Metronomy, Kindness and Morgan Geist. Released in June 2020 on PMR and Virgin EMI, it was later expanded as The Platinum Pleasure Edition (2021).",
+      "reception": "It debuted at No. 3 on the UK Albums Chart, her highest peak, earned a Brit Award nomination for Album of the Year, and placed ninth on both Pitchfork's and Rolling Stone's 2020 year-end lists."
     }
   ]
 }

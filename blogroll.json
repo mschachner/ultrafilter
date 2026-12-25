@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T10:09:56.760Z",
+ "updated": "2026-12-25T10:13:53.622Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -1192,6 +1192,19 @@
    "added": "2026-12-23",
    "addedBy": "task",
    "note": "Marc Myers's near-daily jazz blog of album deep dives, artist interviews and reissue notes - fills the music lane A Closer Listen leaves, beside the daily album habit"
+  },
+  {
+   "name": "Art and Architecture, mainly",
+   "author": "Hels",
+   "site": "https://melbourneblogger.blogspot.com/",
+   "feed": "https://melbourneblogger.blogspot.com/feeds/posts/default",
+   "topics": [
+    "arthist"
+   ],
+   "status": "active",
+   "added": "2026-12-25",
+   "addedBy": "task",
+   "note": "Melbourne art historian's long-running blog on art, architecture and design history, posting every few days - beside the liked Lines and Colors art reading"
   }
  ]
 }

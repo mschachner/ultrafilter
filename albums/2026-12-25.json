@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-25",
+  "title": "Three albums for 25 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Jean-Luc Ponty",
+      "album": "Enigmatic Ocean",
+      "year": 1977,
+      "genres": [
+        "jazz fusion",
+        "progressive jazz-rock"
+      ],
+      "spotify_url": "https://open.spotify.com/album/7Der8eY3aiNi3cieeMBRFB",
+      "link_is_search": false,
+      "blurb": "The French violinist moved from bebop on acoustic violin to electric fusion via stints with Frank Zappa and the Mahavishnu Orchestra, then signed to Atlantic as a bandleader. Enigmatic Ocean, recorded in Burbank in mid-1977, followed Imaginary Voyage and preceded Cosmic Messenger; it is built around two multi-part suites (the four-part title piece and \"The Struggle of the Turtle to the Sea\"), with Ponty on electric violin and violectra, Allan Holdsworth and Daryl Stuermer on guitars, Allan Zavod on keyboards, Ralphe Armstrong on bass and Steve Smith on drums. All eleven tracks are Ponty compositions and wholly instrumental.",
+      "reception": "It reached No. 1 on Billboard's Jazz Albums chart and No. 35 on the Billboard pop albums chart in 1977."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Tricky",
+      "album": "Maxinquaye",
+      "year": 1995,
+      "genres": [
+        "trip hop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/7qlZpMib7D0riFPQ5JHDT8",
+      "link_is_search": false,
+      "blurb": "Adrian Thaws came up through Bristol's Wild Bunch collective and rapped on Massive Attack's early records before going solo. Maxinquaye, his debut, released in February 1995 on Island's 4th & B'way imprint and named for his late mother Maxine Quaye, was recorded largely in a home studio; much of it is sung by Martina Topley-Bird, then a teenager, with Tricky's murmured rapping set against slow, claustrophobic, sample-heavy beats, including a reworked cover of Public Enemy's \"Black Steel in the Hour of Chaos.\" It established the darker, more fractured strand of what the press was calling trip hop.",
+      "reception": "It peaked at No. 3 on the UK Albums Chart, was shortlisted for the 1995 Mercury Prize, and was named NME's album of the year ahead of Oasis and Radiohead."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Jessie Ware",
+      "album": "What's Your Pleasure?",
+      "year": 2020,
+      "genres": [
+        "disco",
+        "dance-pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/1CTm3ARqDETSm7GfvNYNJp",
+      "link_is_search": false,
+      "blurb": "The London singer first appeared as a featured vocalist with SBTRKT and Joker before her 2012 debut Devotion set her up as a cool, melancholy electronic soul artist. After the weak sales of 2017's Glasshouse she considered quitting, and her fourth album pivoted to disco, post-disco and house, made over two years with co-producer James Ford alongside contributors including Joseph Mount of Metronomy, Kindness and Morgan Geist. Released in June 2020 on PMR and Virgin EMI, it was later expanded as The Platinum Pleasure Edition (2021).",
+      "reception": "It debuted at No. 3 on the UK Albums Chart, her highest peak, earned a Brit Award nomination for Album of the Year, and placed ninth on both Pitchfork's and Rolling Stone's 2020 year-end lists."
+    }
+  ]
+}
