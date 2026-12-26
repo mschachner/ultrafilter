@@ -1,0 +1,125 @@
+{
+ "generated": "2026-12-26T13:01:19.667Z",
+ "date": "2026-12-26",
+ "interests": [
+  {
+   "id": "modern",
+   "label": "Modern art",
+   "movements": [
+    "Q38166"
+   ],
+   "weight": 3,
+   "viaCreator": true
+  },
+  {
+   "id": "implandscape",
+   "label": "Impressionist landscapes",
+   "movements": [
+    "Q40415"
+   ],
+   "genres": [
+    "Q191163"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "abex",
+   "label": "Abstract Expressionism",
+   "movements": [
+    "Q177725"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "surrealism",
+   "label": "Surrealism",
+   "movements": [
+    "Q39427"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "ukiyoe",
+   "label": "Ukiyo-e",
+   "genres": [
+    "Q185905"
+   ],
+   "classes": [
+    "Q3305213",
+    "Q11060274",
+    "Q28913685",
+    "Q18219090",
+    "Q19960510"
+   ]
+  },
+  {
+   "id": "popart",
+   "label": "Pop Art",
+   "movements": [
+    "Q134147"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "contemporary",
+   "label": "Contemporary",
+   "movements": [
+    "Q186030"
+   ],
+   "from": 1960,
+   "viaCreator": true
+  },
+  {
+   "id": "sculpture",
+   "label": "Sculpture",
+   "classes": [
+    "Q860861"
+   ],
+   "from": 1900
+  }
+ ],
+ "interestId": "surrealism",
+ "interestLabel": "Surrealism",
+ "picked": false,
+ "pickKey": "",
+ "recent": [
+  "Q2974978",
+  "Q17227585",
+  "Q17227585",
+  "Q2758680",
+  "Q2758680",
+  "Q19696302",
+  "Q19696302",
+  "Q6937272",
+  "Q6937272",
+  "Q2583260",
+  "Q2583260",
+  "Q28733258",
+  "Q28733258",
+  "Q1232073",
+  "Q1232073",
+  "Q19912578",
+  "Q19912578",
+  "Q3937647",
+  "Q3937647",
+  "Q3744872"
+ ],
+ "artwork": {
+  "wikidata": "Q3744872",
+  "title": "Figure in a Landscape",
+  "description": "1945 painting by Francis Bacon",
+  "extract": "Figure in a Landscape is an oil on canvas painting by the British artist Francis Bacon, from 1945. It is held at the Tate Modern, in London.",
+  "url": "https://en.wikipedia.org/wiki/Figure_in_a_Landscape",
+  "year": 1945,
+  "location": "Tate Modern",
+  "image": "https://upload.wikimedia.org/wikipedia/en/2/2c/Figure_in_a_Landscape_%281945%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "imageLarge": "https://upload.wikimedia.org/wikipedia/en/2/2c/Figure_in_a_Landscape_%281945%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "artist": {
+  "name": "Francis Bacon",
+  "wikidata": "Q154340",
+  "description": "Irish-born British figurative painter (1909–1992)",
+  "extract": "Francis Bacon was an Irish-born British figurative painter known for his raw, unsettling imagery. Focusing on the human form, his subjects included crucifixions, portraits of popes, self-portraits, and portraits of close friends, with abstracted figures sometimes isolated in geometrical structures.",
+  "url": "https://en.wikipedia.org/wiki/Francis_Bacon_(artist)"
+ }
+}

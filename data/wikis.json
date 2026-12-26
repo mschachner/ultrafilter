@@ -1,0 +1,533 @@
+{
+ "generated": "2026-12-26T13:01:17.717Z",
+ "date": "2026-12-26",
+ "order": [
+  "wikipedia",
+  "nlab",
+  "sep",
+  "attic",
+  "oeis",
+  "mathoverflow",
+  "arxiv"
+ ],
+ "tabs": {
+  "wikipedia": {
+   "generated": "2026-12-26T13:00:59.845Z",
+   "date": "2026-12-26",
+   "topics": [
+    {
+     "id": "math",
+     "label": "Mathematics",
+     "articleTopics": [
+      "mathematics"
+     ]
+    },
+    {
+     "id": "sci",
+     "label": "Sciences",
+     "articleTopics": [
+      "physics",
+      "chemistry",
+      "biology",
+      "space"
+     ]
+    },
+    {
+     "id": "arthist",
+     "label": "Art history",
+     "articleTopics": [
+      "visual-arts",
+      "architecture"
+     ]
+    },
+    {
+     "id": "arts",
+     "label": "Arts",
+     "articleTopics": [
+      "performing-arts",
+      "music"
+     ]
+    },
+    {
+     "id": "climate",
+     "label": "Climate",
+     "articleTopics": [
+      "earth-and-environment"
+     ]
+    }
+   ],
+   "pickKey": "",
+   "tfa": {
+    "title": "Downtown Line",
+    "description": "Mass Rapid Transit line in Singapore",
+    "extract": "The Downtown Line (DTL) is a rail line on the Singapore Mass Rapid Transit (MRT) system. Operated by SBS Transit, the line runs from Bukit Panjang station in the north-west of the country towards Sungei Bedok station in the east, while also making a loop around the city centre. Coloured blue on the rail map, the DTL is the fifth MRT line on the network.",
+    "url": "https://en.wikipedia.org/wiki/Downtown_Line",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%28SGP-Singapore%29_Stevens_MRT_Station_Platform_B_2025-02-28.jpg/960px-%28SGP-Singapore%29_Stevens_MRT_Station_Platform_B_2025-02-28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   "picks": [
+    {
+     "topicId": "math",
+     "topicLabel": "Mathematics",
+     "title": "Lonely runner conjecture",
+     "description": "Unsolved problem in mathematics",
+     "extract": "In number theory, specifically the study of Diophantine approximation, the lonely runner conjecture is a conjecture about the long-term behavior of runners on a circular track. It states that runners on a track of unit length, with constant speeds all distinct from one another, will each be lonely at some time—at least units away from all others.",
+     "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture",
+     "thumbnail": null
+    },
+    {
+     "topicId": "climate",
+     "topicLabel": "Climate",
+     "title": "Acrophyseter",
+     "description": "Extinct genus of sperm whales",
+     "extract": "Acrophyseter is a genus of extinct sperm whale that lived in the Late Miocene off the coast of what is now Peru. The genus comprises two species: A. deinodon and A. robustus. It is part of a group of macroraptorial sperm whales that all share several features for hunting large prey, such as deeply rooted and thick teeth. Acrophyseter measured about 4–4.5 metres (13–15 ft) in length, making it the smallest macroraptorial sperm whale currently known. Because of its short pointed snout and strongly curved front teeth, it probably fed on the marine vertebrates of its time, such as seals and other whales.",
+     "url": "https://en.wikipedia.org/wiki/Acrophyseter",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Acrophyseter_deinodon_skull.jpg/330px-Acrophyseter_deinodon_skull.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+     "topicId": "sci",
+     "topicLabel": "Sciences",
+     "title": "White-winged tapaculo",
+     "description": "Species of bird",
+     "extract": "The white-winged tapaculo is a species of bird in the tapaculo family, Rhinocryptidae. It was described in 2020 by the American ornithologist Tom Schulenberg and his colleagues. It is known only from north-central Peru, where it inhabits wet shrub forest and montane forest. White-winged tapaculos are small and drab birds, being mostly gray in color with brownish, barred upperparts and tails, and a distinctive patch of white on the wing. Adults are 10–11 cm (3.9–4.3 in) long; males weigh 18.0–20.8 g (0.63–0.73 oz) and females weigh 16.5–18.0 g (0.58–0.63 oz). Despite their relatively distinctive appearance, their cryptic nature means that they are typically best identified by their vocalizations.",
+     "url": "https://en.wikipedia.org/wiki/White-winged_tapaculo",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scytalopus_krabbei_map.svg/330px-Scytalopus_krabbei_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+   ],
+   "id": "wikipedia",
+   "label": "Wikipedia"
+  },
+  "nlab": {
+   "items": [
+    {
+     "title": "σ-meson",
+     "description": "The sigma-meson, now also called the $f_0(500)$-resonance, is the lightest Lorentz-scalar and isospin-scalar meson.",
+     "extract": "The sigma-meson, now also called the $f_0(500)$-resonance, is the lightest Lorentz-scalar and isospin-scalar meson. Together with the omega-meson the sigma is responsible for most of the long-range interaction between baryons, exhibiting the residual strong nuclear force between them, at least as modeled by the Walecka model and quantum hadrodynamics. Other models of quantum hadrodynamics do not contain the sigma at all. See Pelaez 16 for review of the controversial and inconclusive understanding of the sigma-meson.",
+     "url": "https://ncatlab.org/nlab/show/%CF%83-meson"
+    },
+    {
+     "title": "wave polarization",
+     "description": "A plane wave with more than one component, i.e.",
+     "extract": "A plane wave with more than one component, i.e. being a section of a trivial vector bundle, is characterized not just by its wave vector $k$, but also by that component vector $e$. Broadly speaking this $e$ is the polarization of the wave. Specifically a plane wave with coefficients in the cotangent bundle of a Minkowski spacetime $\\Sigma$, such as an electromagnetic field history “vector potential” $A \\in \\Gamma_\\Sigma(T^\\ast \\Sigma)$ is given by In the case of free electromagnetic waves the wave vector $k$ is light-like, $k_\\mu k^\\mu = 0$, and in Gaussian-averaged Lorenz gauge the polarization vector $e$ has to satisfy $e^\\mu k_\\mu = 0$ and polarization vectors proportional to the wave vector $e_\\mu \\propto k_\\mu$ are gauge equivalent to zero. Therefore in this case the space of physically distinguishable polarizations for given wave vector $k$ is the quotient space",
+     "url": "https://ncatlab.org/nlab/show/wave+polarization"
+    },
+    {
+     "title": "quaternionic quantum mechanics",
+     "description": "Quaternionic quantum mechanics is the proposal to consider the principles of quantum mechanics but with the ground field of complex numbers systematically replaced by the ring of quaternions instead.",
+     "extract": "Quaternionic quantum mechanics is the proposal to consider the principles of quantum mechanics but with the ground field of complex numbers systematically replaced by the ring of quaternions instead.",
+     "url": "https://ncatlab.org/nlab/show/quaternionic+quantum+mechanics"
+    },
+    {
+     "title": "model structure for Cartesian fibrations",
+     "description": "The model category structure on the category $SSet^+/S$ of marked simplicial sets over a given simplicial set $S$ is a presentation for the (∞,1)-category of Cartesian fibrations over $S$.",
+     "extract": "The model category structure on the category $SSet^+/S$ of marked simplicial sets over a given simplicial set $S$ is a presentation for the (∞,1)-category of Cartesian fibrations over $S$. Every object is cofibrant and the fibrant objects of $SSet^+/S$ are precisely the Cartesian fibrations over $S$. Notably for $S = {*}$ this is a presentation of the (∞,1)-category of (∞,1)-categories: as a plain model category this is Quillen equivalent to the model structure for quasi-categories, but it is indeed an $sSet_{Quillen}$-enriched model category (i.e. enriched over the ordinary model structure on simplicial sets that models ∞-groupoids).",
+     "url": "https://ncatlab.org/nlab/show/model+structure+for+Cartesian+fibrations"
+    },
+    {
+     "title": "infinity-local site",
+     "description": "A site is $\\infty$-local if it satisfies sufficient conditions for the (∞,1)-sheaf (∞,1)-topos over it to be a local (∞,1)-topos.",
+     "extract": "A site is $\\infty$-local if it satisfies sufficient conditions for the (∞,1)-sheaf (∞,1)-topos over it to be a local (∞,1)-topos.",
+     "url": "https://ncatlab.org/nlab/show/infinity-local+site"
+    },
+    {
+     "title": "projective object",
+     "description": "An object $P$ of a category $C$ is projective (with respect to epimorphisms) if it has the left lifting property against epimorphisms.",
+     "extract": "An object $P$ of a category $C$ is projective (with respect to epimorphisms) if it has the left lifting property against epimorphisms. This means that $P$ is projective if for any epimorphism$\\;q \\colon A \\twoheadrightarrow B$, Yet another way to say this is that: An object $P$ is projective precisely if the hom-functor $Hom(P,-)$ preserves epimorphisms. This generalizes the notion of projective modules over a ring. There are variations of the definition where “epimorphism” is replaced by some other type of morphism, such as a regular epimorphism or strong epimorphism or the left class in some orthogonal factorization system. In this case one may speak of regular projectives and so on. In a regular category “projective” almost always means “regular projective.”",
+     "url": "https://ncatlab.org/nlab/show/projective+object"
+    },
+    {
+     "title": "Berezin integral",
+     "description": "A Berezinian integral is an integral over a supermanifold that is a superpoint $\\mathbb{R}^{0|q}$.",
+     "extract": "A Berezinian integral is an integral over a supermanifold that is a superpoint $\\mathbb{R}^{0|q}$. For the infinite-dimensional version see fermionic path integral.",
+     "url": "https://ncatlab.org/nlab/show/Berezin+integral"
+    },
+    {
+     "title": "Lebesgue number lemma",
+     "description": "The Lebesgue number lemma makes a statement about properties of open covers of sequentially compact metric spaces.",
+     "extract": "The Lebesgue number lemma makes a statement about properties of open covers of sequentially compact metric spaces. It serves as ingredient of the proof that sequentially compact metric spaces are equivalently compact metric spaces.",
+     "url": "https://ncatlab.org/nlab/show/Lebesgue+number+lemma"
+    },
+    {
+     "title": "almost Hermitian structure",
+     "description": "An almost Hermitian structure a reduction of the structure group along the inclusion $U(n) \\hookrightarrow GL(n,\\mathbb{C})$ of the unitary group into the complex general linear group.",
+     "extract": "An almost Hermitian structure a reduction of the structure group along the inclusion $U(n) \\hookrightarrow GL(n,\\mathbb{C})$ of the unitary group into the complex general linear group. Under further embedding $U(n) \\hookrightarrow GL(n,\\mathbb{C}) \\hookrightarrow GL(2n,\\mathbb{R})$ an almost hermitian structure on the frame bundle of a smooth manifold, hence a G-structure for $G = U(n)$, is first of all the choice of an almost complex structure and then an almost Hermitian manifold structure. An first-order intgrable $U(n)$-structure (almost Hermitian manifold) structure is Kähler manifold structure.",
+     "url": "https://ncatlab.org/nlab/show/almost+Hermitian+structure"
+    },
+    {
+     "title": "model structure on modules in a monoidal model category",
+     "description": "For $\\mathcal{C}$ a monoidal model category and $A \\in Mon(\\mathcal{C})$ a monoid in $\\mathcal{C}$, there is under mild conditions a natural model category structure on its category of modules over $A$.",
+     "extract": "For $\\mathcal{C}$ a monoidal model category and $A \\in Mon(\\mathcal{C})$ a monoid in $\\mathcal{C}$, there is under mild conditions a natural model category structure on its category of modules over $A$. (Schwede & Shipley 2000, Thm. 4.1 (3.1 in the preprint)).",
+     "url": "https://ncatlab.org/nlab/show/model+structure+on+modules+in+a+monoidal+model+category"
+    },
+    {
+     "title": "spectral gap",
+     "description": "Generally, given a (complex) linear operator on a separable Hilbert space with real operator spectrum, then a spectral gap is any interval $I \\subset \\mathbb{R}$ not intersecting the spectrum.",
+     "extract": "Generally, given a (complex) linear operator on a separable Hilbert space with real operator spectrum, then a spectral gap is any interval $I \\subset \\mathbb{R}$ not intersecting the spectrum. In quantum physics this is often considered for the Hamiltonian operator of a quantum system, whence one also speaks of an “energy gap”. Moreover, often the term is by default understood as referring to a gap above the ground state, hence such that the only energy eigenvalue smaller than all $E \\in I$ is that of the ground state (typically taken to be zero).",
+     "url": "https://ncatlab.org/nlab/show/spectral+gap"
+    },
+    {
+     "title": "codomain fibration",
+     "description": "For $C$ any category, there is a functor from the arrow category $[I,C] = Arr(C)$ that sends each morphism $(c_1 \\stackrel{f}{\\to} c_2) \\in [I,C]$ to its codomain $c_2$.",
+     "extract": "For $C$ any category, there is a functor from the arrow category $[I,C] = Arr(C)$ that sends each morphism $(c_1 \\stackrel{f}{\\to} c_2) \\in [I,C]$ to its codomain $c_2$. This functor is always an Grothendieck opfibration. Under the Grothendieck construction it corresponds to the pseudofunctor that sends each object $c \\in C$ to the overcategory $C_{/c}$. If $C$ has all pullbacks, then the functor is in addition a Grothendieck fibration, hence a bifibration. Traditionally it is this fibered aspect is emphasised (and it even motivates the notion of Cartesian fibrations). A right adjoint $u_*$ of $u^*$ exists for every morphism $u$ in $C$ iff C is a locally cartesian closed category.",
+     "url": "https://ncatlab.org/nlab/show/codomain+fibration"
+    }
+   ],
+   "perPage": 3,
+   "pool": 20237,
+   "id": "nlab",
+   "label": "nLab",
+   "pickKey": "",
+   "date": "2026-12-26",
+   "generated": "2026-12-26T13:01:11.278Z",
+   "math": true
+  },
+  "sep": {
+   "items": [
+    {
+     "title": "William Crathorn",
+     "description": "First published Aug 12, 2005; revised Feb 24, 2022",
+     "extract": "William Crathorn (fl. 1330s), like Adam Wodeham (d. 1358) and Robert Holkot (c. 1290–1349), belonged to the first generation of Oxford philosophers after William of Ockham (c. 1285–1347), who sought to criticize and develop Ockham’s philosophy. Crathorn is remembered for his theories of language and cognition, and for some anti-skeptical arguments strikingly similar to those found in Descartes’ Meditations. The radical ontology of his works is also noteworthy, though it has not yet been closely studied.",
+     "url": "https://plato.stanford.edu/entries/crathorn/"
+    },
+    {
+     "title": "Sakya Paṇḍita [sa skya paṇ ḍi ta]",
+     "description": "First published Dec 1, 2017",
+     "extract": "Sakya Paṇḍita (Sa-skya Paṇḍita Kun-dga’ Rgyal-mtshan, 1182–1251, abbreviated Sapaṇ) is one of Tibet’s greatest and most influential philosophers. He is the intellectual giant of the Sakya school of Tibetan Buddhism, famous among Tibetans for his learning—signified in his honorific title meaning “Paṇḍit from Sakya”. His knowledge was broad, but his expertise is most noted in the areas of epistemology (pramāṇa), which included significant contributions in the philosophy of language and the study of debate, and the study of language itself through lexicography, grammar and poetics. He is often counted as one of the “great translators” of Tibet’s later transmission period, and he is credited with initiating sustained study of Dharmakīrti’s Pramāṇavārttika and Daṇḍin’s Kāvyādarśa, texts with tremendous intellectual historical importance in Tibet. This entry will provide a summary of his life and works, and then focus on a few key points and arguments in his major philosophical works.",
+     "url": "https://plato.stanford.edu/entries/sakya-pandita/"
+    },
+    {
+     "title": "Pragmatist Feminism",
+     "description": "First published Aug 22, 2004; revised Mar 21, 2025",
+     "extract": "Pragmatist feminism is a field of philosophy that emerged in the 1990s as a new approach to feminist philosophy. It utilizes and integrates core concepts of pragmatism, including its emphasis on pluralism, lived experience and public philosophy, with feminist theory and practice and a focus on social change. Pragmatist feminist philosophers have been addressing several different projects over the past decades, including a) the recovery of women who were influential in the development of American pragmatism but whose work subsequently all but disappeared in the history of philosophy, b) a rereading and expanding of “canonical” pragmatist texts, including analyzing traditional pragmatist texts from feminist perspectives, and c) the utilization of pragmatist philosophies as a resource for contemporary feminist philosophy and activism. The late 20th century saw a resurgence of interest in American pragmatist philosophy, and part of the energy of that resurgence was due to feminist interest in pragmatism. Twenty-first-century feminist philosophers are incorporating a wider vision of American and global activism into the pragmatist-feminist dialogue.",
+     "url": "https://plato.stanford.edu/entries/femapproach-pragmatism/"
+    },
+    {
+     "title": "Sortals",
+     "description": "First published Feb 9, 2006; revised Jul 7, 2025",
+     "extract": "Sortals have played an instrumental role in resolving various theoretical challenges. They have helped tackle significant problems in multiple areas of philosophy, including metaphysics, philosophy of language, and philosophy of mind. Beyond philosophy, sortal concepts have proven relevant in psychological fields, especially in theories related to infant cognitive development and human perception. Moreover, they have been applied in computer science, notably in artificial intelligence and knowledge representation.",
+     "url": "https://plato.stanford.edu/entries/sortals/"
+    },
+    {
+     "title": "Molecular Biology",
+     "description": "First published Feb 19, 2005; revised Feb 20, 2024",
+     "extract": "The field of molecular biology studies macromolecules and the macromolecular mechanisms found in living things, such as the molecular nature of the gene and its mechanisms of gene replication, mutation, and expression. Given the fundamental importance of a mechanistic and macromolecular mode of explanation in many biological disciplines, the widespread reliance on molecular techniques such as gel electrophoresis, sequencing, and PCR, as well as the involvement of molecular biology in recent technological breakthroughs such as CRISPR, mRNA vaccines and optogenetics, the history and concepts of molecular biology constitute a focal point of contemporary philosophy of science and biology.",
+     "url": "https://plato.stanford.edu/entries/molecular-biology/"
+    },
+    {
+     "title": "Arabic and Islamic Natural Philosophy and Natural Science",
+     "description": "First published Dec 19, 2006; revised Feb 3, 2022",
+     "extract": "Natural philosophy, or physics, in the strict sense is the study of natures; however, since by ‘nature’ most medieval natural philosophers meant an internal principle of change or motion that belongs to something essentially, natural philosophy came to be identified more specifically with the study of bodies insofar as they are subject of motion and consequently also with the conditions purportedly necessary for motion, such as the infinite, place, void and time. Within the medieval Arabic-speaking world there were two primary intellectual traditions in which natural philosophy was done: kalam and falsafa. Kalām, or Islamic speculative theology, in general approached issues in physics from an atomistic framework, which for some of these theologians extended not only to the composition of bodies, but also to motion and time as well, culminating among later Islamic theologians in an occasionalist worldview that reserved causal agency for God alone. Falsafa, or simply ‘philosophy,’ had its roots in the Greek intellectual world and more specifically in the philosophical thought of Aristotle as he was interpreted by later Peripatetic and Neoplatonic commentators with the additional supplementation by Galen in biology and anatomy and Ptolemy in astronomy. The following account begins with the atomistic theories found among the Islamic speculative theologians followed by the developments in Aristotelian natural philosophy by Arabic-speaking philosophers and their unique contributions to that field.",
+     "url": "https://plato.stanford.edu/entries/arabic-islamic-natural/"
+    },
+    {
+     "title": "Elias",
+     "description": "First published Feb 11, 2003; revised Jun 27, 2022",
+     "extract": "“Elias” is the name of an author which, in the course of a complicated history of textual transmission, has become associated with some manuscripts of late-antique commentaries on Aristotle and Porphyry. On the basis of a certain similarity in style and content, it is generally supposed that the works transmitted under the name of “Elias,” just like the works attributed to “David,” emerged from the school of Olympiodorus at Alexandria and that the author lived and worked there in the second half of the 6th century CE. However, good evidence that a Neoplatonic philosopher bearing the Christian monastic name “Elias” ever existed is in fact scant. In this article “Elias” is used to refer to the assumed author of the commentaries nowadays attributed to him. (See further below, section 3.)",
+     "url": "https://plato.stanford.edu/entries/elias/"
+    },
+    {
+     "title": "Johann Sturm",
+     "description": "First published Mar 5, 2020; revised Jan 31, 2024",
+     "extract": "Johann Christoph Sturm (1635–1703) was an eclectic German philosopher, professor at the University of Altdorf, one of the first experimental physicists, a mathematician, astronomer, calendariographer, and Lutheran priest. He was a correspondent of Robert Boyle (1627–1691) and Gottfried Leibniz (1646–1716), among others. Sturm’s thought mirrors the complex interplay between debates in metaphysics, natural philosophy, and theology that characterize the second half of the seventeenth century. The three pillars of Sturm’s theoretical system are mechanism, occasionalism, and final causes.",
+     "url": "https://plato.stanford.edu/entries/johann-sturm/"
+    },
+    {
+     "title": "Scientific Representation",
+     "description": "First published Oct 10, 2016; revised May 20, 2026",
+     "extract": "Science provides us with representations of atoms, elementary particles, polymers, populations, pandemics, economies, rational decisions, aeroplanes, earthquakes, forest fires, irrigation systems, and the world’s climate. It’s through these representations that we learn about the world. This entry explores various different accounts of scientific representation, with a particular focus on how scientific models represent their target systems. As philosophers of science are increasingly acknowledging the importance, if not the primacy, of scientific models as representational units of science, it’s important to stress that how they represent plays a fundamental role in how we are to answer other questions in the philosophy of science (for instance in the scientific realism debate). This entry begins by disentangling “the” problem of scientific representation, and then critically evaluates the current options available in the literature.",
+     "url": "https://plato.stanford.edu/entries/scientific-representation/"
+    }
+   ],
+   "perPage": 3,
+   "pool": 1877,
+   "id": "sep",
+   "label": "SEP",
+   "pickKey": "",
+   "date": "2026-12-26",
+   "generated": "2026-12-26T13:01:11.802Z"
+  },
+  "attic": {
+   "items": [
+    {
+     "title": "The beth numbers, $\\beth_\\alpha$",
+     "description": "The beth numbers $\\beth\\_\\alpha$ are defined by transfinite recursion:",
+     "extract": "The beth numbers $\\beth\\_\\alpha$ are defined by transfinite recursion:",
+     "url": "https://neugierde.github.io/cantors-attic/Beth"
+    },
+    {
+     "title": "Limit ordinal",
+     "description": "A limit ordinal is an ordinal that is neither [$0$](Zero \"Zero\") nor a successor ordinal.",
+     "extract": "A limit ordinal is an ordinal that is neither [$0$](Zero \"Zero\") nor a successor ordinal. Some authors classify zero as a limit ordinal.",
+     "url": "https://neugierde.github.io/cantors-attic/Limit_ordinal"
+    },
+    {
+     "title": "Supercompact cardinal",
+     "description": "Supercompact cardinals are best motivated as a generalization of measurable cardinals, particularly the characterization of measurable cardinals in terms of elementary embeddings and strong closure properties.",
+     "extract": "Supercompact cardinals are best motivated as a generalization of measurable cardinals, particularly the characterization of measurable cardinals in terms of elementary embeddings and strong closure properties. The notion of supercompactness and its consequences was initially developed by Solovay and Reinhardt and further elaborated on by Magidor and Gitik, among many others. Assuming the existence of a supercompact is a very strong assumption and the large cardinal strength of supercompact cardinals is seen in a wide (and bewildering) array of set-theoretic contexts, especially the development of strong forcing axioms and establishing regularity properties of sets of reals. The inner model program has yet to reach the level of a supercompact cardinal and this is considered a prominent open problem in the program itself. Curiously, by results of Woodin, should the inner program reach the level of a supercompact, there is a sense in which it will have reached all greater large cardinals, a startling contrast to previous advances in the program.",
+     "url": "https://neugierde.github.io/cantors-attic/Supercompact"
+    },
+    {
+     "title": "Shrewd",
+     "description": "(All information from {% cite Rathjen2006 %})",
+     "extract": "(All information from {% cite Rathjen2006 %})",
+     "url": "https://neugierde.github.io/cantors-attic/Shrewd"
+    },
+    {
+     "title": "First steps to infinity and beyond",
+     "description": "In math, there are several philosophical liberties that could be taken.",
+     "extract": "In math, there are several philosophical liberties that could be taken. The axioms declare the absolute rules of math; what can and can't be done, what exists and what doesn't, and what statements are true and false, are all determined by them. There are many different ways to axiomatize mathematics. These different methods are called Set Theories, and there are quite a few. For example: Zermelo-Fraenkel, Morse-Kelley, Peano Arithmetic, Neumann-Bernays-Gödel, Kripke-Platek, and more.",
+     "url": "https://neugierde.github.io/cantors-attic/First_steps"
+    },
+    {
+     "title": "The ordinals of infinite time Turing machines",
+     "description": "The theory of infinite time Turing machines extends the operation of ordinary Turing machines into transfinite ordinal time.",
+     "extract": "The theory of infinite time Turing machines extends the operation of ordinary Turing machines into transfinite ordinal time. At successor stages of computations, the machines compute as expected, according to the rigid instructions of their finite programs, writing on the tape, moving the head to the left or right and changing to a new state. At limit stages, the information the computation was producing is preserved in a sense: each cell of the tape assumes the limsup of its values going into that limit; the head is reset to the left-most cell and the state is placed in the limit state, a distinguished state like the start state and the halt state.",
+     "url": "https://neugierde.github.io/cantors-attic/Infinite_time_Turing_machines"
+    },
+    {
+     "title": "Rank into rank axioms",
+     "description": "A nontrivial elementary embedding $j:V\\_\\lambda\\to V\\_\\lambda$ for some infinite ordinal $\\lambda$ is known as a rank into rank embedding and the axiom asserting that such an embedding exists is usually denoted by $\\text{I3}$, $\\text{I2}$, $\\text{I1}$, $\\mathcal{E}(V\\_\\lambda)\\neq \\emptyset$ or some variant thereof.",
+     "extract": "A nontrivial elementary embedding $j:V\\_\\lambda\\to V\\_\\lambda$ for some infinite ordinal $\\lambda$ is known as a rank into rank embedding and the axiom asserting that such an embedding exists is usually denoted by $\\text{I3}$, $\\text{I2}$, $\\text{I1}$, $\\mathcal{E}(V\\_\\lambda)\\neq \\emptyset$ or some variant thereof. The term applies to a hierarchy of such embeddings increasing in large cardinal strength reaching toward the Kunen inconsistency. The axioms in this section are in some sense a technical restriction falling out of Kunen's proof that there can be no nontrivial elementary embedding $j:V\\to V$ in $\\text{ZFC}$). An analysis of the proof shows that there can be no nontrivial $j:V\\_{\\lambda+2}\\to V\\_{\\lambda+2}$ and that if there is some ordinal $\\delta$ and nontrivial rank to rank embedding $j:V\\_\\delta\\to V\\_\\delta$ then necessarily $\\delta$ must be a strong limit cardinal of cofinality $\\omega$ or the successor of one. By standing convention, it is assumed that rank into rank embeddings are not the identity on their domains.",
+     "url": "https://neugierde.github.io/cantors-attic/Rank_into_rank"
+    },
+    {
+     "title": "Measurable cardinal",
+     "description": "A measurable cardinal $\\kappa$ is an uncountable cardinal such that it is possible to \"measure\" the subsets of $\\kappa$ using a 2-valued measure on the powerset of $\\kappa$, $\\mathcal{P}(\\kappa)$.",
+     "extract": "A measurable cardinal $\\kappa$ is an uncountable cardinal such that it is possible to \"measure\" the subsets of $\\kappa$ using a 2-valued measure on the powerset of $\\kappa$, $\\mathcal{P}(\\kappa)$. There exists several other equivalent definitions: For example, $\\kappa$ can also be the critical point of a nontrivial elementary embedding $j:V\\to M$.",
+     "url": "https://neugierde.github.io/cantors-attic/Measurable"
+    },
+    {
+     "title": "Weakly compact cardinal",
+     "description": "Weakly compact cardinals lie at the focal point of a number of diverse concepts in infinite combinatorics, admitting various characterizations in terms of these concepts.",
+     "extract": "Weakly compact cardinals lie at the focal point of a number of diverse concepts in infinite combinatorics, admitting various characterizations in terms of these concepts. If $\\kappa^{ {<}\\kappa} = \\kappa$, then the following are equivalent:",
+     "url": "https://neugierde.github.io/cantors-attic/Weakly_compact"
+    }
+   ],
+   "perPage": 3,
+   "pool": 125,
+   "id": "attic",
+   "label": "Cantor's Attic",
+   "pickKey": "",
+   "date": "2026-12-26",
+   "generated": "2026-12-26T13:01:14.668Z",
+   "math": true
+  },
+  "oeis": {
+   "items": [
+    {
+     "title": "Generalized multiplicative Jacobsthal sequence.",
+     "description": "A087464 · Paul Barry · easy",
+     "extract": "0, 0, 2, 0, 6, 10, 0, 42, 86, 0, 342, 682, 0, 2730, 5462, 0, 21846, 43690, 0, 174762, 349526, 0, 1398102, 2796202, 0, 11184810, 22369622, 0, 89478486, 178956970, 0, 715827882, 1431655766, 0, 5726623062, 11453246122, 0, 45812984490, 91625968982, 0",
+     "mono": true,
+     "url": "https://oeis.org/A087464"
+    },
+    {
+     "title": "7 times hexagonal numbers: a(n) = 7*n*(2*n-1).",
+     "description": "A195320 · Omar E. Pol · easy",
+     "extract": "0, 7, 42, 105, 196, 315, 462, 637, 840, 1071, 1330, 1617, 1932, 2275, 2646, 3045, 3472, 3927, 4410, 4921, 5460, 6027, 6622, 7245, 7896, 8575, 9282, 10017, 10780, 11571, 12390, 13237, 14112, 15015, 15946, 16905, 17892, 18907, 19950, 21021, 22120, 23247, 24402, 25585",
+     "mono": true,
+     "url": "https://oeis.org/A195320"
+    },
+    {
+     "title": "Primes congruent to 29 mod 32.",
+     "description": "A142047 · N. J. A. Sloane · easy",
+     "extract": "29, 61, 157, 317, 349, 509, 541, 701, 733, 797, 829, 1021, 1117, 1181, 1213, 1277, 1373, 1597, 1693, 1789, 1949, 2141, 2237, 2269, 2333, 2557, 2621, 2749, 2909, 3037, 3229, 3389, 3517, 3581, 3613, 3677, 3709, 4093, 4157, 4253, 4349, 4637, 4733, 4861, 4957",
+     "mono": true,
+     "url": "https://oeis.org/A142047"
+    },
+    {
+     "title": "Sequence (or tree) generated by these rules: 1 is in S, and if x is in S, then x + 1, 3*x - 1 and 3*x + 1 are in S, and duplicates are deleted as they occur.",
+     "description": "A232798 · Clark Kimberling · easy",
+     "extract": "1, 2, 4, 3, 5, 7, 11, 13, 8, 10, 6, 14, 16, 20, 22, 12, 32, 34, 38, 40, 9, 23, 25, 29, 31, 17, 19, 15, 41, 43, 47, 49, 21, 59, 61, 65, 67, 35, 37, 33, 95, 97, 101, 103, 39, 113, 115, 119, 121, 26, 28, 24, 68, 70, 74, 76, 30, 86, 88, 92, 94, 18, 50, 52, 56",
+     "mono": true,
+     "url": "https://oeis.org/A232798"
+    },
+    {
+     "title": "Lexicographically least sequence of nonnegative integers that avoids 13/9-powers.",
+     "description": "A277163 · Eric Rowland",
+     "extract": "0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0",
+     "mono": true,
+     "url": "https://oeis.org/A277163"
+    },
+    {
+     "title": "Expansion of (phi(q^2) * phi(-q^3) - phi(-q) * phi(q^6)) / 2 in powers of q where phi() is a Ramanujan theta function.",
+     "description": "A128581 · Michael Somos",
+     "extract": "1, 1, -1, -1, -2, -1, 2, 1, 1, -2, -2, 1, 0, 2, 2, -1, 0, 1, 0, 2, -2, -2, 0, -1, 3, 0, -1, -2, -2, 2, 2, 1, 2, 0, -4, -1, 0, 0, 0, -2, 0, -2, 0, 2, -2, 0, 0, 1, 3, 3, 0, 0, -2, -1, 4, 2, 0, -2, -2, -2, 0, 2, 2, -1, 0, 2, 0, 0, 0, -4, 0, 1, 2, 0, -3, 0, -4, 0",
+     "mono": true,
+     "url": "https://oeis.org/A128581"
+    },
+    {
+     "title": "Expansion of  1 / (1 - x - x^3 + x^6) in powers of x.",
+     "description": "A193771 · Michael Somos",
+     "extract": "1, 1, 1, 2, 3, 4, 5, 7, 10, 13, 17, 23, 31, 41, 54, 72, 96, 127, 168, 223, 296, 392, 519, 688, 912, 1208, 1600, 2120, 2809, 3721, 4929, 6530, 8651, 11460, 15181, 20111, 26642, 35293, 46753, 61935, 82047, 108689, 143982, 190736, 252672, 334719, 443408, 587391",
+     "mono": true,
+     "url": "https://oeis.org/A193771"
+    },
+    {
+     "title": "Number of 2Xn 0..1 arrays with no 1 equal to more than two of its horizontal, diagonal and antidiagonal neighbors, with the exception of exactly two elements.",
+     "description": "A283785 · R. H. Hardin",
+     "extract": "0, 0, 5, 14, 113, 564, 2410, 10648, 45070, 183756, 737827, 2915310, 11349831, 43690696, 166558192, 629523408, 2361726556, 8802501992, 32617430417, 120233967102, 441127508365, 1611581366764, 5864853582278, 21267822706488",
+     "mono": true,
+     "url": "https://oeis.org/A283785"
+    }
+   ],
+   "perPage": 3,
+   "id": "oeis",
+   "label": "OEIS",
+   "pickKey": "",
+   "date": "2026-12-26",
+   "generated": "2026-12-26T13:01:17.484Z"
+  },
+  "mathoverflow": {
+   "items": [
+    {
+     "title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
+     "description": "▲ 19 · 2 answers ✓ · order-theory",
+     "extract": "Suppose that $\\langle L,\\leq\\rangle$ is a countable linear order for which distinct initial segments are never isomorphic. Must it be a well order? Well orders, of course, do have that property, since the initial segments are characterized by their ordinal order type.",
+     "url": "https://mathoverflow.net/questions/519861/if-a-countable-linear-order-has-all-initial-segments-non-isomorphic-must-it-be",
+     "when": "2026-12-19"
+    },
+    {
+     "title": "Semantics of set theory",
+     "description": "▲ 13 · 2 answers ✓",
+     "extract": "This might be a bit of an odd question, but how do set theorists deal with something like ZFC from a semantics point of view, or is it something that most set theorists don't care about? Like, for instance, assume transitive models, i.e actual set-theoretic models; you can have many different models that are slightly different from the perspective of a stronger theory like ZFC+ or MK, so do set theorists omit that part entirely, or do they reason about \"arbitrary\" structures the same way an algebraist might reason about an arbitrary vector space, even though different vector spaces over different fields might have different properties in other regards? Is set theory studied in this sense? Like we think about arbitrary models and what would hold in all models the same way you might prove facts about all vector spaces, or is it purely conducted with some intended model in mind, most notably V (built from the empty set and upward) Some textbooks omit this entirely. Kunen, for instance, begins with ZFC as a purely syntactic system with some finitistic metatheory, but is this view prevailing among set theorists? Now, as I understand it, in practice it shouldn't really matter, or at least I think, since theorems of ZFC across all models of ZFC are exactly the same, but I guess I am more curious about what is happening under the hood.",
+     "url": "https://mathoverflow.net/questions/519972/semantics-of-set-theory",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "Choiceless large cardinals and Woodin's Ultimate L",
+     "description": "▲ 9 · 0 answers · lo.logic, large-cardinals, axiom-of-choice",
+     "extract": "Is it consistent with choiceless large cardinals (Reinhardt, Berkeley, etc) that all OD reals are $Δ^2_1 \\text{-uB}$ in a countable ordinal, all sets of reals are uB, and HOD satisfies Woodin's $V = \\text{Ultimate-} L$ ? I expect that the answer is 'no' — and a 'yes' answer would kind-of-require solving the inner model problem for these cardinals — but I do not know if anyone has proved it. Large Cardinals Beyond Choice (Bagaria, Koellner, Woodin) suggests a dichotomy, with two likely (according to the authors) possibilities being order ($V = \\text{Ultimate-} L$, or at least $\\text{Ultimate-} L$ being \"close\" to $V$), and chaos (choiceless large cardinals or their HOD analogs, and failure of inner model theory). I personally lean towards a third possibility, namely that canonical inner model theory succeeds for choiceless large cardinals. I do not expect it to take the form of Woodin's $\\text{ultimate-} L$, but I have not seen a refutation. I also suspect being uB (universally Baire) restricts the permitted complexity as opposed to capturing all natural sets of reals, but one can argue both ways (see my FOM postings Natural and universally Baire sets of reals and Uniformization and Natural Sets of Reals). Recently, Alejandro Proveda proved that a supercompact cardinal + a proper class of Woodin cardinals contradicts Woodin's V = Ultimate-L (The failure of the Ultimate-L conjecture). That does not mean that inner model theory fails for supercompact cardinals. Instead, it could be that canonical models with choice go beyond Woodin's $\\text{Ultimate-} L$, which likely corresponds to reals going beyond $Δ^2_1 \\text{-uB}$ in a countable ordinal. And/or (I am leaning towards 'and'), it could be that supercompact cardinals are natively choiceless. What that would mean is that AC (the axiom of choice) would fail in canonical countable models with supercompact cardinals. One can add AC (under certain conditions) by adding a generic well-ordering, but doing so here would destroy some nice structural things, like (likely) the Ultrapower Axiom. Related to this are my questions Weak extender models for supercompactness without choice and Fine structure without choice.",
+     "url": "https://mathoverflow.net/questions/519970/choiceless-large-cardinals-and-woodins-ultimate-l",
+     "when": "2026-12-24"
+    },
+    {
+     "title": "Subcovers of $\\omega$-covers of $\\aleph_1$ with the order topology",
+     "description": "▲ 5 · 2 answers ✓ · lo.logic, gn.general-topology, covering",
+     "extract": "If $(X,\\tau)$ is a topological space, then an open cover is a set ${\\cal U}\\subseteq \\tau$ such that $\\bigcup {\\cal U} = X$ and $X\\notin {\\cal U}$. We call ${\\cal U}$ an $\\omega$-cover if every finite subset of $X$ is a subset of some member $U\\in {\\cal U}$. For $x\\in X$ and an open cover ${\\cal U}$, we let the star of ${\\cal U}$ with respect to $x$ be defined by $${\\cal U}_x = \\{U\\in {\\cal U}: x\\in U\\}.$$ An open cover ${\\cal U}$ is said to be a $t$-cover if for all $x,y\\in X$ we have that at least one of ${\\cal U}_x \\setminus {\\cal U}_y$ and ${\\cal U}_y \\setminus {\\cal U}_x$ is finite. Let the first uncountable cardinal $\\aleph_1$ be endowed with the order topology $\\tau_o(\\aleph_1)$. Question. If ${\\cal U}$ is an (open) $\\omega$-cover of $(\\aleph_1, \\tau_o(\\aleph_1))$, is there always an open $t$-cover ${\\cal T}$ of $\\aleph_1$ with ${\\cal T}\\subseteq \\,{\\cal U}\\,$ ?",
+     "url": "https://mathoverflow.net/questions/519905/subcovers-of-omega-covers-of-aleph-1-with-the-order-topology",
+     "when": "2026-12-21"
+    },
+    {
+     "title": "Consistency strength of bounded Zermelo set theory with a Scott-cardinal shifting automorphism?",
+     "description": "▲ 2 · 0 answers · lo.logic, automorphisms, new-foundations",
+     "extract": "To the language of $\\sf ZF$, add a total unary function symbol $j$, have all axioms of $\\sf M_R$ written in $\\sf FoL(\\in,=)$, then add the following axioms: Bijectivity: $\\forall y \\exists! x: j(x)=y$ Isomorphism: $ x \\in y \\iff j(x) \\in j(y)$ Shift: $\\exists \\kappa: \\operatorname {Sc}(\\kappa) \\land j(\\kappa) = 2^\\kappa$ , where \"$\\operatorname {Sc}$\" means is a Scott cardinal. Here $2^\\kappa$ denotes the Scott cardinal of the powerset of a representative of $\\kappa$, with this operation defined in the pure membership language. $\\sf M_R$ is the set theory written in $\\sf FoL(\\in,=)$, whose axioms are: Extensionality Pairing Power Set Bounded (($\\Delta_0$)) Separation Ranks $(\\forall x \\exists \\alpha: x \\in V_\\alpha)$ There is a proof of: $\\sf Con(M_R+$$j)$ $\\sf \\to Con(NF)$ How this theory compares with $\\sf Z_R$ (i.e. Zermelo + Ranks), as regards consistency strength?",
+     "url": "https://mathoverflow.net/questions/519860/consistency-strength-of-bounded-zermelo-set-theory-with-a-scott-cardinal-shiftin",
+     "when": "2026-12-19"
+    },
+    {
+     "title": "Can there be an internal elementary embedding that sends some cardinal $\\kappa$ to $2^\\kappa$?",
+     "description": "▲ 0 · 0 answers · lo.logic, large-cardinals, axiom-of-choice",
+     "extract": "This question is related to a prior one titled Can we have an external automorphism that sends the cardinality of a set to the cardinality of its powerset?. What happens if we weaken $j$ from an automorphism to an elementary embedding, and in return allow its use in Separation and Replacement/Collection? Work in first-order logic with equality, membership $\\in$, and a primitive unary function symbol $j$. Cardinals are defined after Scott. Axioms ZF, with Separation and Replacement for all formulas of the language, including those that mention $j$. Elementarity. For each formula $\\varphi(x_1,\\dots,x_n)$ in which $j$ does not occur: $$\\forall x_1 \\cdots \\forall x_n \\, [\\varphi(x_1,\\dots,x_n) \\leftrightarrow \\varphi(j(x_1),\\dots,j(x_n))]$$ Power shift. There is a cardinal $\\kappa$ such that $$j(\\kappa) = 2^\\kappa$$ Question: Is this theory consistent relative to ZF with some known choiceless large cardinal, such as a Reinhardt or Berkeley cardinal? Remark. Such a $\\kappa$ cannot be the cardinality of a well-orderable set, nor of any set in $V_\\lambda$, where $\\lambda$ is the supremum of the critical sequence of $j$.",
+     "url": "https://mathoverflow.net/questions/520002/can-there-be-an-internal-elementary-embedding-that-sends-some-cardinal-kappa",
+     "when": "2026-12-26"
+    },
+    {
+     "title": "Understanding NF and NFU as projections of coherent power hierarchies?",
+     "description": "▲ -1 · 0 answers · reference-request, lo.logic, foundations",
+     "extract": "I tend to view Quine's NF as a kind of reducibility principle. This viewpoint is motivated by my constructions of coherent internal power hierarchies, both ascending and $\\mathbb Z$-indexed. These are internally existing hierarchies in models of ZFA, in which each successor tier consists of all nonempty subsets of its predecessor together with a single distinguished representative of the typed empty set. The tiers are disjoint and transitively exclusive, meaning that no descendant (through a membership chain) of an object in a tier belongs to that same tier. An external function $F$ maps each tier bijectively onto its successor, satisfies $F(x)=F``x$ for nonempty sets, shifts the empty representatives accordingly, and fixes objects outside the hierarchy. Such a hierarchy is essentially a hall of mirrors. The same story of typed predication is repeated throughout its tiers. Hence, the entire story can be projected onto any single tier of the hierarchy. However, projection changes the apparent geometry of membership. Just as two circles separated in three-dimensional space may appear one inside the other when projected onto a plane, the projection of typed predication gives rise to universal sets and circular membership phenomena. Stratification is simply what enables us to untwine predication in the projected universe back into its underlying typed structure. NFU admits a similar interpretation, except that it does not demand exhaustive coherence of the underlying power hierarchy. It concentrates on the repeatable pattern of typed predication, while the surplus arising from the failure of exhaustive coherence is discharged as urelements. In this way, the residual incoherence is rendered irrelevant to the projected membership structure. This provides an outlet unavailable in NF. In ordinary ZF-based constructions, the surplus can considerably exceed the coherent set representation, which explains why constructions with sufficiently large cardinal gaps yield strictly more urelements than sets. From this perspective, NF is the pure expression of the projection principle, while NFU accommodates the surplus arising from its imperfect realization. The essential idea is that a universal set is quite natural once we recognize that the universe is a projection of a typed world, and that its comprehension principles can be untwined into coherent typed predication. The underlying argument for projecting typed information from higher tiers onto a single tier is given by Boffa (1988) in his article ZFJ and the Consistency Problem for NF. To quote: NF is what TT becomes when only one domain plays the role of the different type-levels. Here, TT denotes Type Theory. The present viewpoint further develops the formal notions introduced by Boffa into a structural account based on explicit internal powerset hierarchies. The linked repositories report relative consistency proofs for these hierarchies from the consistency of ZFC, developed with the assistance of large language models and subjected to extensive Lean kernel verification and auditing. This provides a structural interpretation of stratification, showing that it is not merely a syntactic device, but rather reflects the underlying geometry of a coherent typed hierarchy that can itself be internalized as a set. Has this structural interpretation of NF, based on internally existing power hierarchies equipped with an external coherent type-shifting function, been explicitly developed elsewhere in the literature?",
+     "url": "https://mathoverflow.net/questions/519989/understanding-nf-and-nfu-as-projections-of-coherent-power-hierarchies",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "Is this sufficient evidence for the correctness of these AI-proofs of Con(NF)?",
+     "description": "▲ -4 · 0 answers · lo.logic, artificial-intelligence, proof-assistants",
+     "extract": "Below is the Lean verification of a proof written by a LLM (GPT-6.3 Astra Ultra), that proves the consistency of theory \"ZFj\" defined by Boffa at 1988. Which adds primitive total unary function symbol $j$ to the language of ZF, have all axioms of ZF but excludes $j$ from being used in Separation and Replacement, and axiomatize that $j$ is an automorphism on the universe of discourse that shifts a cardinal $\\kappa$ to $2^\\kappa$. Boffa conjectured this to be consistent, and proved that if so then it proves the consistency of Quine's new foundation. The proof of ZFj remained unproven since then, even after Holmes-Wilshaw proof of Con(NF) passed the Lean checks, it couldn't solve this question. The formalization has undergone extensive computational, mathematical and adversarial, verification. My question is whether passing this kind of extensive multi-kernel checks, semantic and adversarial auditing, affords a reasonable claim to correctness of those proofs. And if there are any automated tests that needs to be done before making that claim?",
+     "url": "https://mathoverflow.net/questions/519947/is-this-sufficient-evidence-for-the-correctness-of-these-ai-proofs-of-connf",
+     "when": "2026-12-23"
+    }
+   ],
+   "perPage": 5,
+   "window": 7,
+   "daily": false,
+   "id": "mathoverflow",
+   "label": "MathOverflow",
+   "pickKey": "",
+   "date": "2026-12-26",
+   "generated": "2026-12-26T13:01:17.599Z",
+   "math": true
+  },
+  "arxiv": {
+   "items": [
+    {
+     "title": "Ordinal ranks of Skolem functions and Gurevic's exponential-constant problem",
+     "description": "Andreas Weiermann · 2026-12-25",
+     "extract": "Skolem's exponential functions form a well-order under eventual dominance. We study how their ordinal ranks record equalities between positive exponential constants. For two expressions built from $1$ by addition, multiplication, division and the real exponential, let $h$ be the greatest number of nested exponentials in either one. We construct Skolem functions $f,g<2^{2^x}$ for which the first $2h+3$ coefficient positions in the leading Cantor exponents of $\\rho(f)$ and $\\rho(g)$ suffice to decide equality. The bound on $f,g$ is independent of $h$. Under the real Schanuel inequality we give a direct proof of Gurevič's specialization assertion and an equality algorithm. We explain how specialization also follows from Macintyre's universal exponential field. Section~8 and Appendix~A announce results from three unpublished manuscripts extending the bounds of arXiv:2609.12740. For the iterates $E_n$ of $u\\mapsto2^u$ and $\\omega_n$ of $\\alpha\\mapsto\\omega^\\alpha$, these include $\\rho(E_n(x^d))=\\omega_{n+1}(2d)$ for $n,d\\ge2$ and $\\rho(E_n(x^x))=\\omega_{n+2}(3)$ for $n\\ge1$. Taking the rank companion's assignment through $2^{(x+1)2^x}$ and its structural lemmas as inputs, Appendix~B extends the assignment through $F=2^{(x+1)2^x+x}+2^{x2^x}x^x$. On $0<f\\le F$, computing ranks and recovering canonical terms from ranks are each Turing equivalent to equality of positive exponential constants. The extension requires no Schanuel hypothesis.",
+     "url": "https://arxiv.org/abs/2612.40058",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "On Meyer's Minimal Indices Question",
+     "description": "David J. Webb · 2026-12-25",
+     "extract": "In 1972, Meyer showed that the set of minimal indices $\\mathrm{MIN}_\\varphi$ of any acceptable numbering $\\varphi$ is Turing equivalent to $K'$, and asked whether the same holds for truth-table equivalence. We answer this question negatively by providing an acceptable numbering such that $K'\\equiv_\\mathrm{wtt}\\mathrm{MIN}_\\varphi$, but $K\\nleq_{\\mathrm{tt}}\\mathrm{MIN}_\\varphi$.",
+     "url": "https://arxiv.org/abs/2612.40960",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "Determinacy and Epistemic Game Theory",
+     "description": "Stuart Zoble · 2026-12-25",
+     "extract": "We show that for a pair $\\mathrm{E}$ of relations between strategies and beliefs, under determinacy hypotheses which depend on the complexity of $\\mathrm{E}$, a strategy belongs to a mutually $\\mathrm{E}$-justified rectangle if and only if it can be played at a state where $\\mathrm{E}$ holds and is common belief. As an application, we extend the fundamental theorem of epistemic game theory to games definable over $\\mathrm{HC}$ under projective determinacy. We show that a strategy in such a game is rationalizable if and only if it is consistent with rationality and common belief in rationality, and is iteratively belief undominated if and only if it is consistent with undominatedness and common belief in undominatedness. Without determinacy hypotheses, we establish the first equivalence for games with Baire class one payoffs, and the second for games with continuous payoffs. We give examples illustrating a jump in complexity at the level of Baire class two and semicontinuous payoffs, respectively. Our analysis provides a descriptive set-theoretic explanation of the fundamental theorem in terms of normed induction and measurable uniformization.",
+     "url": "https://arxiv.org/abs/2612.41107",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "Pseudo-minimax and pseudo-finitely generated abelian groups",
+     "description": "Zhebey G. Fazyl, Nurlan D. Markhabatov · 2026-12-25",
+     "extract": "We show that every abelian group is elementarily equivalent to a non-principal ultraproduct of minimax abelian groups; the factors can be taken to be finite direct sums of groups of the forms $\\mathbb{Z}(p^n)$, $\\mathbb{Z}(p^{\\infty})$ and $\\mathbb{Z}[1/N]$. Consequently, a first-order sentence holds in all abelian groups if and only if it holds in all minimax abelian groups. Among the classes of abelian groups closed under isomorphism and under subgroups, the class of minimax groups is the least one with this property. Finitely generated groups do not suffice: we prove that an abelian group $A$ is elementarily equivalent to an ultraproduct of finitely generated abelian groups if and only if there is $k\\in\\omega\\cup\\{\\infty\\}$ such that $Tf(p;A)=Dd(p;A)+k$ for all primes $p$, where $Tf$ and $Dd$ are the Szmielew invariants; equivalently, $A\\equiv \\mathbb{Z}^{(\\kappa)}\\oplus B$ for some $\\kappa\\le\\omega$ and some pseudofinite abelian group $B$. This gives an explicit axiomatization of the elementary theory of the class of finitely generated abelian groups. Analogous criteria are obtained for Artinian groups, for groups with finite torsion subgroup, and for direct sums of finitely generated and Artinian groups; the first two classes are shown to have the same theories as the classes of torsion and of profinite abelian groups.",
+     "url": "https://arxiv.org/abs/2612.41135",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "The Epistemic Representation Principle",
+     "description": "Stuart Zoble · 2026-12-25",
+     "extract": "We propose the Epistemic Representation Principle (ERP), according to which strategic solutions admit epistemic representations. We formulate this general principle of strategic--epistemic equivalence in the framework of interactive epistemics. Formally, for every pair $\\mathrm{E}$ of relations between strategies and beliefs on underlying Polish spaces, a strategy belongs to a mutually $\\mathrm{E}$-justified rectangle if and only if it can be played at a state where $\\mathrm{E}$ holds and is common belief. We show that ERP is equivalent over ZF + DC to the Measurable Uniformization Principle (MUP) and to the Measure Extension Axiom (MEA), both consequences of the Axiom of Determinacy (AD). We show that $\\mathsf{ERP}$ for coanalytic relations implies the Lebesgue measurable of ${\\bf{\\Delta}}^1_2$ sets and so fails in $\\mathsf{L}$. We also show that the Continuum Hypothesis (CH) implies that ERP fails for universally measurable relations. We discuss two paradigmatic applications to game theory, showing how correlated equilibrium, Aumann's classic generalization of Nash equilibrium, and rationalizability, admit epistemic representations in terms of rationality and common belief in rationality under ERP.",
+     "url": "https://arxiv.org/abs/2612.41186",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "Possibilities and Actuality",
+     "description": "Yifeng Ding, Wesley H. Holliday · 2026-12-25",
+     "extract": "Humberstone's classic paper, \"From Worlds to Possibilities,\" proposes a possibility semantics for classical modal logic that allows models in which every possibility can be further refined, so there are no possible worlds. In this paper, we consider an argument due to Fine for what has been called the Fundamental Theorem of World Theory: if $\\Diamond p$ is true, then there is a possible world at which $p$ is true, contrary to Humberstone's worldless picture. Fine's argument makes use of an actuality operator and propositional quantification. From $\\Diamond p$ it derives the existence of a world proposition $w$ entailing $p$. In this paper, we introduce possibility semantics for modal logic with actuality and propositional quantification, which facilitates discussion of the ways in which Fine's argument for worlds may be rejected.",
+     "url": "https://arxiv.org/abs/2612.41398",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "Varying-prime rigidity for $p$-adic exponentials and abelian formal groups",
+     "description": "Ali Bleybel · 2026-12-25 · cross-list from math.NT",
+     "extract": "Let $V/\\overline{\\mathbb{Q}} \\subset (\\mathbb{G}_a\\times\\mathbb{G}_m)^n$ be a closed subvariety of dimension $d < n$. We prove that for all sufficiently large primes $p$, the additive coordinates of every exponential point $(x,\\exp_p x) \\in V(\\mathbb{C}_p)$ on the full convergence domain $D_p^n$ lie in finitely many fixed rational $d$-dimensional subspaces. The proof passes to an ultraproduct of $\\mathcal{O}_{\\mathbb{C}_p}/(p)$ to retain the degree-$p$ Frobenius term of the logarithm at the boundary $1/(p-1)$, combined with a finite valuation filtration and Ax's theorem. When $\\dim V \\le n$, there is a constant $B_V > 0$ such that every exponential point outside finitely many fixed rational hyperplanes satisfies $v_p(x_i) \\le B_V/(p-1)$ for all $i$ and $v_p(x_i) - 1/(p-1) \\le B_V/(p(p-1))$ for some $i$ (sharp via $Y = 1 + X$, which also refutes Theorem 1.1 of our 2018 paper); we also obtain a uniform approximation theorem and an eventual count $Ap + B$ for curves. The method extends to formal exponentials of geometrically simple abelian varieties with $\\mathrm{End}(A_{\\overline{\\mathbb{Q}}}) = \\mathbb{Z}$ and to CM elliptic curves, where restricted $p$-powers govern boundary contact counts.",
+     "url": "https://arxiv.org/abs/2612.39936",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "A proof of the density Hales-Jewett theorem",
+     "description": "Jan Hubička, Matěj Konečný, Stevo Todorčević · 2026-12-25 · cross-list from math.CO",
+     "extract": "We give a fully self-contained combinatorial proof of the density Hales-Jewett theorem by induction on the alphabet size, packing subspaces in individual sections of insensitive sets and using double counting of substitutions.",
+     "url": "https://arxiv.org/abs/2612.40705",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "The Ziegler spectrum of a discrete valuation ring",
+     "description": "Pablo S. Ocal · 2026-12-25 · cross-list from math.RT",
+     "extract": "In this expository note we describe the Ziegler spectrum of a discrete valuation ring, culminating with its quasi-compactness. We emphasize the interconnection between model theory and representation theory.",
+     "url": "https://arxiv.org/abs/2612.40888",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "Finite approximation and quasicontinuity of formal balls with discrete radii",
+     "description": "Chongyun Zhao, Xiaoquan Xu · 2026-12-25 · cross-list from math.GN",
+     "extract": "Let $X$ be a nonempty complete metric space and $S$ consist of zero and a strictly decreasing sequence of positive radii tending to zero. For the formal-ball poset $B_S(X)=X\\times S$, we characterize the finite-set way-below relation by an order condition and a metric covering condition, and identify its finite approximation numbers with open-ball covering numbers of spheres. Quasicontinuity is equivalent to compactness of all admissible positive-radius spheres, and also to first-countability, core-compactness and local compactness of the Scott space. The latter space is always sober and Fréchet--Urysohn, even without quasicontinuity. For proper metric spaces, we characterize Scott-compact saturated sets and show that the Scott space is coherent exactly when the base is discrete. Two radius levels suffice for finite approximation in the quasicontinuous case; one suffices exactly when the poset is continuous, equivalently algebraic. For locally compact $X$, quasialgebraicity is equivalent to zero-dimensionality and compactness of the admissible spheres; for complete ultrametric spaces, quasicontinuity already implies quasialgebraicity. Proper metric spaces that are not zero-dimensional thus yield geometric counterexamples to both of Xu's interval questions. We also relate the interval counterexamples of Shen, Xi and Zhao and of Chen, Kou and Yang to the dyadic formal-ball model by sub-dcpo embeddings. We characterize finite-dimensional Banach spaces by quasicontinuity, recover the real dimension from the growth of approximation numbers, and show how to recover the metric of a geodesic space from the order and the prescribed radii.",
+     "url": "https://arxiv.org/abs/2612.40920",
+     "when": "2026-12-25"
+    }
+   ],
+   "perPage": 5,
+   "daily": false,
+   "listed": "2026-12-25T23:59:54.454Z",
+   "id": "arxiv",
+   "label": "arXiv",
+   "pickKey": "",
+   "date": "2026-12-26",
+   "generated": "2026-12-26T13:01:17.717Z",
+   "math": true
+  }
+ }
+}
