@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-27",
+  "title": "Three albums for 27 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "John Coltrane",
+      "album": "Ballads",
+      "year": 1963,
+      "genres": [
+        "jazz",
+        "jazz ballads"
+      ],
+      "spotify_url": "https://open.spotify.com/album/2fdnSzyVkyG5R0VJgo9Gv5",
+      "link_is_search": false,
+      "blurb": "Released by Impulse! in January 1963, Ballads finds Coltrane's classic quartet — McCoy Tyner on piano, Jimmy Garrison (with Reggie Workman on one session) on bass and Elvin Jones on drums — setting aside the long, searching modal performances of its live sets for eight compact standards. Bob Thiele produced it at Rudy Van Gelder's studio in sessions between December 1961 and November 1962; Gene Lees reported that the band read the tunes from sheet music, sketched the changes on the spot and cut all but \"All or Nothing at All\" in a single take. It belongs to a run of 1962–63 Impulse! standards records alongside Duke Ellington & John Coltrane and John Coltrane and Johnny Hartman, and runs just over 32 minutes.",
+      "reception": "Early ratings were mixed (DownBeat gave it three stars or fewer, AllMusic now gives four), but the album was inducted into the Grammy Hall of Fame in 2008."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Weyes Blood",
+      "album": "And in the Darkness, Hearts Aglow",
+      "year": 2022,
+      "genres": [
+        "chamber pop",
+        "folk rock"
+      ],
+      "spotify_url": "https://open.spotify.com/album/1hngVRZt95TrqPqXoJzQ4A",
+      "link_is_search": false,
+      "blurb": "Weyes Blood is the project of singer-songwriter Natalie Mering, and this Sub Pop release from November 2022 is the second installment of a planned trilogy that began with Titanic Rising (2019); Mering described it as her \"personal response to being in the thick of it.\" She co-produced it with Jonathan Rado, with additional production from Ben Babbitt and Rodaidh McDonald, keeping the lush, 1970s-inflected orchestral pop of its predecessor while turning toward isolation and connection after the pandemic years.",
+      "reception": "It scored 87 on Metacritic from 25 reviews, topped Spin's albums-of-2022 list, and reached No. 27 in the UK and No. 1 on Billboard's Heatseekers chart."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Lewis Taylor",
+      "album": "Lewis Taylor",
+      "year": 1996,
+      "genres": [
+        "neo soul",
+        "psychedelic soul"
+      ],
+      "spotify_url": "https://open.spotify.com/album/7zHb1sg7v6f9Wue8XFbDzG",
+      "link_is_search": false,
+      "blurb": "Lewis Taylor is an English singer and multi-instrumentalist whose self-produced debut, released by Island on 19 August 1996, layers falsetto soul vocals over dense, guitar-heavy arrangements that borrow from psychedelic rock as much as from Marvin Gaye-era soul; several songs were co-written with Sabina Smyth. Island struggled to market the mix, and after Lewis II (2000) the label rejected his follow-up, later issued as The Lost Album. Taylor stepped away from music in the mid-2000s and returned in 2022 with NUMB.",
+      "reception": "Critics embraced it more than buyers did: AllMusic gives it 4.5 stars, David Bowie praised Taylor as \"the most exciting sound of contemporary soul music,\" and Pitchfork scored it 8.7 in a 2021 retrospective review."
+    }
+  ]
+}

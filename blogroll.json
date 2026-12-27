@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T10:13:53.622Z",
+ "updated": "2026-12-27T10:09:01.692Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -795,10 +795,13 @@
     "climate",
     "sci"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-15",
    "addedBy": "task",
-   "note": "Eric Berger and Matt Lanza's hurricane and extreme-weather blog, posting weekly - pairs with the liked hurricane-season wiki reading"
+   "note": "Eric Berger and Matt Lanza's hurricane and extreme-weather blog, posting weekly - pairs with the liked hurricane-season wiki reading",
+   "archived": "2026-12-27",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "The Eclectic Light Company",
@@ -1205,6 +1208,20 @@
    "added": "2026-12-25",
    "addedBy": "task",
    "note": "Melbourne art historian's long-running blog on art, architecture and design history, posting every few days - beside the liked Lines and Colors art reading"
+  },
+  {
+   "name": "Sustain What",
+   "author": "Andrew Revkin",
+   "site": "https://revkin.substack.com",
+   "feed": "https://revkin.substack.com/feed",
+   "topics": [
+    "climate",
+    "sci"
+   ],
+   "status": "active",
+   "added": "2026-12-27",
+   "addedBy": "task",
+   "note": "Veteran climate journalist Andrew Revkin's personal newsletter on climate, environment and science communication, posting weekly - takes the climate slot The Eyewall leaves"
   }
  ]
 }

@@ -1,50 +1,51 @@
 {
-  "date": "2026-12-25",
-  "title": "Three albums for 25 December",
+  "date": "2026-12-27",
+  "title": "Three albums for 27 December",
   "albums": [
     {
       "category": "focus",
       "header": "Focus",
-      "artist": "Jean-Luc Ponty",
-      "album": "Enigmatic Ocean",
-      "year": 1977,
+      "artist": "John Coltrane",
+      "album": "Ballads",
+      "year": 1963,
       "genres": [
-        "jazz fusion",
-        "progressive jazz-rock"
+        "jazz",
+        "jazz ballads"
       ],
-      "spotify_url": "https://open.spotify.com/album/7Der8eY3aiNi3cieeMBRFB",
+      "spotify_url": "https://open.spotify.com/album/2fdnSzyVkyG5R0VJgo9Gv5",
       "link_is_search": false,
-      "blurb": "The French violinist moved from bebop on acoustic violin to electric fusion via stints with Frank Zappa and the Mahavishnu Orchestra, then signed to Atlantic as a bandleader. Enigmatic Ocean, recorded in Burbank in mid-1977, followed Imaginary Voyage and preceded Cosmic Messenger; it is built around two multi-part suites (the four-part title piece and \"The Struggle of the Turtle to the Sea\"), with Ponty on electric violin and violectra, Allan Holdsworth and Daryl Stuermer on guitars, Allan Zavod on keyboards, Ralphe Armstrong on bass and Steve Smith on drums. All eleven tracks are Ponty compositions and wholly instrumental.",
-      "reception": "It reached No. 1 on Billboard's Jazz Albums chart and No. 35 on the Billboard pop albums chart in 1977."
+      "blurb": "Released by Impulse! in January 1963, Ballads finds Coltrane's classic quartet — McCoy Tyner on piano, Jimmy Garrison (with Reggie Workman on one session) on bass and Elvin Jones on drums — setting aside the long, searching modal performances of its live sets for eight compact standards. Bob Thiele produced it at Rudy Van Gelder's studio in sessions between December 1961 and November 1962; Gene Lees reported that the band read the tunes from sheet music, sketched the changes on the spot and cut all but \"All or Nothing at All\" in a single take. It belongs to a run of 1962–63 Impulse! standards records alongside Duke Ellington & John Coltrane and John Coltrane and Johnny Hartman, and runs just over 32 minutes.",
+      "reception": "Early ratings were mixed (DownBeat gave it three stars or fewer, AllMusic now gives four), but the album was inducted into the Grammy Hall of Fame in 2008."
     },
     {
       "category": "familiar_artist",
       "header": "Enjoy",
-      "artist": "Tricky",
-      "album": "Maxinquaye",
-      "year": 1995,
+      "artist": "Weyes Blood",
+      "album": "And in the Darkness, Hearts Aglow",
+      "year": 2022,
       "genres": [
-        "trip hop"
+        "chamber pop",
+        "folk rock"
       ],
-      "spotify_url": "https://open.spotify.com/album/7qlZpMib7D0riFPQ5JHDT8",
+      "spotify_url": "https://open.spotify.com/album/1hngVRZt95TrqPqXoJzQ4A",
       "link_is_search": false,
-      "blurb": "Adrian Thaws came up through Bristol's Wild Bunch collective and rapped on Massive Attack's early records before going solo. Maxinquaye, his debut, released in February 1995 on Island's 4th & B'way imprint and named for his late mother Maxine Quaye, was recorded largely in a home studio; much of it is sung by Martina Topley-Bird, then a teenager, with Tricky's murmured rapping set against slow, claustrophobic, sample-heavy beats, including a reworked cover of Public Enemy's \"Black Steel in the Hour of Chaos.\" It established the darker, more fractured strand of what the press was calling trip hop.",
-      "reception": "It peaked at No. 3 on the UK Albums Chart, was shortlisted for the 1995 Mercury Prize, and was named NME's album of the year ahead of Oasis and Radiohead."
+      "blurb": "Weyes Blood is the project of singer-songwriter Natalie Mering, and this Sub Pop release from November 2022 is the second installment of a planned trilogy that began with Titanic Rising (2019); Mering described it as her \"personal response to being in the thick of it.\" She co-produced it with Jonathan Rado, with additional production from Ben Babbitt and Rodaidh McDonald, keeping the lush, 1970s-inflected orchestral pop of its predecessor while turning toward isolation and connection after the pandemic years.",
+      "reception": "It scored 87 on Metacritic from 25 reviews, topped Spin's albums-of-2022 list, and reached No. 27 in the UK and No. 1 on Billboard's Heatseekers chart."
     },
     {
       "category": "new_artist",
       "header": "Explore",
-      "artist": "Jessie Ware",
-      "album": "What's Your Pleasure?",
-      "year": 2020,
+      "artist": "Lewis Taylor",
+      "album": "Lewis Taylor",
+      "year": 1996,
       "genres": [
-        "disco",
-        "dance-pop"
+        "neo soul",
+        "psychedelic soul"
       ],
-      "spotify_url": "https://open.spotify.com/album/1CTm3ARqDETSm7GfvNYNJp",
+      "spotify_url": "https://open.spotify.com/album/7zHb1sg7v6f9Wue8XFbDzG",
       "link_is_search": false,
-      "blurb": "The London singer first appeared as a featured vocalist with SBTRKT and Joker before her 2012 debut Devotion set her up as a cool, melancholy electronic soul artist. After the weak sales of 2017's Glasshouse she considered quitting, and her fourth album pivoted to disco, post-disco and house, made over two years with co-producer James Ford alongside contributors including Joseph Mount of Metronomy, Kindness and Morgan Geist. Released in June 2020 on PMR and Virgin EMI, it was later expanded as The Platinum Pleasure Edition (2021).",
-      "reception": "It debuted at No. 3 on the UK Albums Chart, her highest peak, earned a Brit Award nomination for Album of the Year, and placed ninth on both Pitchfork's and Rolling Stone's 2020 year-end lists."
+      "blurb": "Lewis Taylor is an English singer and multi-instrumentalist whose self-produced debut, released by Island on 19 August 1996, layers falsetto soul vocals over dense, guitar-heavy arrangements that borrow from psychedelic rock as much as from Marvin Gaye-era soul; several songs were co-written with Sabina Smyth. Island struggled to market the mix, and after Lewis II (2000) the label rejected his follow-up, later issued as The Lost Album. Taylor stepped away from music in the mid-2000s and returned in 2022 with NUMB.",
+      "reception": "Critics embraced it more than buyers did: AllMusic gives it 4.5 stars, David Bowie praised Taylor as \"the most exciting sound of contemporary soul music,\" and Pitchfork scored it 8.7 in a 2021 retrospective review."
     }
   ]
 }

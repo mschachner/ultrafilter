@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "artwork": {
+    "wikidata": "Q64515039",
+    "title": "Hemlock (painting)",
+    "interest": "abex"
+  },
+  "wikis": {
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/decidable+object",
+      "title": "decidable object"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/peirce-logic/",
+      "title": "Peirce's Logic"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Continuum",
+      "title": "Continuum"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A091901",
+      "title": "Values of n for which sigma(n) < e^gamma * n * log(log(n))."
+    }
+  }
+}

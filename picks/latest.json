@@ -1,43 +1,26 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-27",
   "artwork": {
-    "wikidata": "Q3937647",
-    "title": "Portrait of Paulette Jourdain",
-    "interest": "modern"
+    "wikidata": "Q64515039",
+    "title": "Hemlock (painting)",
+    "interest": "abex"
   },
   "wikis": {
-    "wikipedia": [
-      {
-        "url": "https://en.wikipedia.org/wiki/Small_set_expansion_hypothesis",
-        "title": "Small set expansion hypothesis",
-        "topic": "math"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/A_History_of_British_Birds_(Yarrell_book)",
-        "title": "A History of British Birds (Yarrell book)",
-        "topic": "sci"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Rashid_Johnson",
-        "title": "Rashid Johnson",
-        "topic": "arthist"
-      }
-    ],
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/Bourbaki",
-      "title": "Bourbaki"
+      "url": "https://ncatlab.org/nlab/show/decidable+object",
+      "title": "decidable object"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/nonwellfounded-set-theory/",
-      "title": "Non-wellfounded Set Theory"
+      "url": "https://plato.stanford.edu/entries/peirce-logic/",
+      "title": "Peirce's Logic"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Slow-growing_hierarchy",
-      "title": "Slow-growing hierarchy"
+      "url": "https://neugierde.github.io/cantors-attic/Continuum",
+      "title": "Continuum"
     },
     "oeis": {
-      "url": "https://oeis.org/A331700",
-      "title": "Binary XOR of squares of divisors of n."
+      "url": "https://oeis.org/A091901",
+      "title": "Values of n for which sigma(n) < e^gamma * n * log(log(n))."
     }
   }
 }
