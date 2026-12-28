@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-28",
+  "artwork": {
+    "wikidata": "Q20268741",
+    "title": "American Collectors (Fred and Marcia Weisman)",
+    "interest": "popart"
+  },
+  "wikis": {
+    "wikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+        "title": "Pythagorean theorem",
+        "topic": "math"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Canons_of_page_construction",
+        "title": "Canons of page construction",
+        "topic": "arthist"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/History_of_numerical_weather_prediction",
+        "title": "History of numerical weather prediction",
+        "topic": "climate"
+      }
+    ],
+    "nlab": {
+      "url": "https://ncatlab.org/nlab/show/continuous+poset",
+      "title": "continuous poset"
+    },
+    "sep": {
+      "url": "https://plato.stanford.edu/entries/turing-machine/",
+      "title": "Turing machines"
+    },
+    "attic": {
+      "url": "https://neugierde.github.io/cantors-attic/Jonsson",
+      "title": "Jonsson"
+    },
+    "oeis": {
+      "url": "https://oeis.org/A091930",
+      "title": "Write Pi = Sum_{n>=1} 1/sqrt(a(n)), where each a(n) is minimal and unique and the sum approaches Pi from below."
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-28",
+  "title": "Three albums for 28 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Antônio Carlos Jobim",
+      "album": "The Composer of Desafinado, Plays",
+      "year": 1963,
+      "genres": [
+        "bossa nova",
+        "Latin jazz"
+      ],
+      "spotify_url": "https://open.spotify.com/album/3tW43cUkPyYkzzntfPwm4A",
+      "link_is_search": false,
+      "blurb": "Jobim's first album under his own name and his first US release, recorded at A&R Studios in New York on 9–10 May 1963 for Verve, with Creed Taylor producing. It recasts twelve of his own songs as instrumentals, among them \"The Girl from Ipanema\", \"Corcovado\", \"Chega de Saudade\" and \"Desafinado\". Jobim plays piano and guitar alongside Leo Wright on flute, George Duvivier on bass and Edison Machado on drums, with strings on most tracks. It also began his long partnership with the arranger Claus Ogerman, who went on to arrange Wave (1967) and Urubu (1976).",
+      "reception": "It was inducted into the Latin Grammy Hall of Fame in 2001, and Rolling Stone Brasil ranked it 58th on its 2007 list of the 100 greatest Brazilian records."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Fiona Apple",
+      "album": "When the Pawn...",
+      "year": 1999,
+      "genres": [
+        "alternative pop",
+        "singer-songwriter"
+      ],
+      "spotify_url": "https://open.spotify.com/album/3o5EnVZNJXtfPV8tCoagjI",
+      "link_is_search": false,
+      "blurb": "Apple's second album, released on Epic in November 1999, three years after her debut Tidal. It was her first collaboration with the producer Jon Brion, whose denser, more eccentric arrangements surround songs such as \"Fast as You Can\", \"Paper Bag\" and \"Limp\", and critics noted the jazz phrasing in her singing and piano. The full title is a poem Apple wrote in response to reactions to a Spin cover story. At 444 characters it briefly held the record for the longest album title. Her next album, Extraordinary Machine, did not follow until 2005.",
+      "reception": "It debuted and peaked at No. 13 on the Billboard 200 with 103,000 first-week sales, earned a Grammy nomination for Best Alternative Music Album, and placed 108th on Rolling Stone's 2020 list of the 500 Greatest Albums of All Time."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Taeko Ohnuki",
+      "album": "Sunshower",
+      "year": 1977,
+      "genres": [
+        "city pop",
+        "jazz pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/1tirkouCp0ofWI1IADUvy2",
+      "link_is_search": false,
+      "blurb": "Taeko Ohnuki (now usually romanised Onuki) is a Tokyo singer-songwriter who began in the band Sugar Babe alongside Tatsuro Yamashita and went solo after it broke up in 1975. Sunshower, her second album, was recorded in Tokyo in May and June 1977. Every song was arranged by a young Ryuichi Sakamoto, and the players included Haruomi Hosono, Yamashita and the guitarist Kazumi Watanabe. Chris Parker was brought over from New York to play drums after the producers saw him perform with Stuff. It was her last album of new material for the PANAM label, and it sits between Grey Skies (1976) and Mignonne (1978).",
+      "reception": "It sold poorly on release, and Onuki later recalled that her label was \"not too keen on it\". It has since been reissued many times, from a 1990 CD to a numbered 2020 double LP, as international interest in city pop has grown."
+    }
+  ]
+}

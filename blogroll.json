@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T10:09:01.692Z",
+ "updated": "2026-12-28T10:14:02.565Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -811,10 +811,13 @@
    "topics": [
     "arthist"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-16",
    "addedBy": "task",
-   "note": "Howard Oakley's daily blog - his painting series on Impressionists and narrative art sits right next to the liked Lines and Colors posts"
+   "note": "Howard Oakley's daily blog - his painting series on Impressionists and narrative art sits right next to the liked Lines and Colors posts",
+   "archived": "2026-12-28",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "The Aperiodical",
@@ -1222,6 +1225,19 @@
    "added": "2026-12-27",
    "addedBy": "task",
    "note": "Veteran climate journalist Andrew Revkin's personal newsletter on climate, environment and science communication, posting weekly - takes the climate slot The Eyewall leaves"
+  },
+  {
+   "name": "ArtWatch UK",
+   "author": "Michael Daley",
+   "site": "https://artwatch.org.uk",
+   "feed": "https://artwatch.org.uk/feed/",
+   "topics": [
+    "arthist"
+   ],
+   "status": "active",
+   "added": "2026-12-28",
+   "addedBy": "task",
+   "note": "Michael Daley's long-running critical writing on picture restoration, attribution and the condition of old master paintings."
   }
  ]
 }
