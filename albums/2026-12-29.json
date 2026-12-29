@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-29",
+  "title": "Three albums for 29 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Bohren & der Club of Gore",
+      "album": "Sunset Mission",
+      "year": 2000,
+      "genres": [
+        "dark jazz",
+        "ambient"
+      ],
+      "spotify_url": "https://open.spotify.com/album/3CrWNG2oqbEBHKAqfZP6CO",
+      "link_is_search": false,
+      "blurb": "Formed in 1988 in Mülheim an der Ruhr, Germany, Bohren & der Club of Gore are the best-known exponents of what came to be called doom jazz: extremely slow, sparse instrumental music for piano, bass, drums and saxophone. Sunset Mission, their third full-length, was the first to feature tenor saxophonist Christoph Clöser, whose horn replaced the guitar of Gore Motel and Midnight Radio and pushed the band explicitly toward jazz. Its nine long pieces, the 16-minute \"Nightwolf\" among them, run past 73 minutes. [PIAS] reissued it in 2016, which is the edition on Spotify.",
+      "reception": "AllMusic rated it 3.5 out of 5 stars, and it holds a 4.53 average from 27 ratings on Prog Archives."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Hope Tala",
+      "album": "Hope Handwritten",
+      "year": 2025,
+      "genres": [
+        "R&B",
+        "bossa nova"
+      ],
+      "spotify_url": "https://open.spotify.com/album/3QTYU8CnWg0tOnnIxfrLDq",
+      "link_is_search": false,
+      "blurb": "Hope Tala, born Hope McDonald in West London in 1997, built her following with three EPs, Starry Ache (2018), Sensitive Soul (2019) and Girl Eats Sun (2020), that set R&B and neo-soul against nylon-string bossa nova guitar; \"All My Girls Like to Fight\" made Barack Obama's list of favourite songs of 2020. Hope Handwritten, released on 28 February 2025 through PMR Records, is her debut studio album: 16 tracks, eight of them released beforehand as singles, with producers including Greg Kurstin and Lophiile alongside Tala herself. Only two songs, \"Growing Pains\" and \"Jumping the Gun\", survived from the first draft she began in January 2021.",
+      "reception": "It peaked at No. 35 on the UK Albums Chart and holds a Metacritic score of 72, with 4/5 from NME and 5/5 from Dork."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Silvana Estrada",
+      "album": "Marchita",
+      "year": 2022,
+      "genres": [
+        "Latin folk",
+        "singer-songwriter"
+      ],
+      "spotify_url": "https://open.spotify.com/album/0Y1tsEnH5gN8TEJRQ9xOLi",
+      "link_is_search": false,
+      "blurb": "Silvana Estrada grew up in Coatepec, Veracruz, the daughter of two luthiers, and writes on the Venezuelan cuatro, her father's instrument. Before Marchita she made two records with the American guitarist Charlie Hunter, including Lo Sagrado (2017), recorded at her parents' cabin in Coatepec. Marchita, produced by Gustavo Guerrero and released on Glassnote on 21 January 2022, is her first solo album: eleven Spanish-language songs about a love affair withering, arranged sparsely around her voice. Her second solo album, Vendrán Suaves Lluvias, followed in 2025.",
+      "reception": "At the 2022 Latin Grammys, Estrada shared Best New Artist with Angela Álvarez, and Marchita was nominated for Best Singer-Songwriter Album."
+    }
+  ]
+}

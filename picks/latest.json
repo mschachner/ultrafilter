@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "artwork": {
-    "wikidata": "Q20268741",
-    "title": "American Collectors (Fred and Marcia Weisman)",
-    "interest": "popart"
+    "wikidata": "Q3492138",
+    "title": "Under Hampton Court Bridge",
+    "interest": "implandscape"
   },
   "wikis": {
     "wikipedia": [
       {
-        "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
-        "title": "Pythagorean theorem",
+        "url": "https://en.wikipedia.org/wiki/Circle_packing_theorem",
+        "title": "Circle packing theorem",
         "topic": "math"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Canons_of_page_construction",
-        "title": "Canons of page construction",
-        "topic": "arthist"
+        "url": "https://en.wikipedia.org/wiki/Termite",
+        "title": "Termite",
+        "topic": "sci"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/History_of_numerical_weather_prediction",
-        "title": "History of numerical weather prediction",
-        "topic": "climate"
+        "url": "https://en.wikipedia.org/wiki/Floating_Clouds_(artwork)",
+        "title": "Floating Clouds (artwork)",
+        "topic": "arthist"
       }
     ],
     "nlab": {
-      "url": "https://ncatlab.org/nlab/show/continuous+poset",
-      "title": "continuous poset"
+      "url": "https://ncatlab.org/nlab/show/product-regular+cardinal",
+      "title": "product-regular cardinal"
     },
     "sep": {
-      "url": "https://plato.stanford.edu/entries/turing-machine/",
-      "title": "Turing machines"
+      "url": "https://plato.stanford.edu/entries/logic-normative/",
+      "title": "Logic, normative status of"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Jonsson",
-      "title": "Jonsson"
+      "url": "https://neugierde.github.io/cantors-attic/Strong",
+      "title": "Strong"
     },
     "oeis": {
-      "url": "https://oeis.org/A091930",
-      "title": "Write Pi = Sum_{n>=1} 1/sqrt(a(n)), where each a(n) is minimal and unique and the sum approaches Pi from below."
+      "url": "https://oeis.org/A344500",
+      "title": "a(n) = Sum_{k=0..n} binomial(n, k)*CT(n, k) = Sum_{k=0..n} (-1)^(n-k)*binomial(n, k)*CT(n, k), where CT(n, k) is the Catalan triangle A053121."
     }
   }
 }
