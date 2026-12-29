@@ -1,0 +1,63 @@
+name: Spotify playlists
+
+on:
+  schedule:
+    # The morning task usually publishes its picks between 10:05 and 10:20
+    # UTC. The second run catches a late one, and does nothing otherwise.
+    - cron: "35 10 * * *"
+    - cron: "35 12 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: spotify
+  cancel-in-progress: false
+
+# To commit spotify.json, the sync's record of what it has done, to `data`.
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check out the store
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: store
+
+      - name: Sync the playlists
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+        run: node scripts/spotify.mjs
+
+      # Even after a failure: whatever did reach Spotify has to be recorded,
+      # or the next run would add it twice.
+      - name: Record what was synced
+        if: always()
+        working-directory: store
+        run: |
+          [ -f spotify.json ] || exit 0
+          git add spotify.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Record Spotify playlist sync"
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:data && exit 0
+            sleep $((i * 3))
+            git pull -q --rebase origin data
+          done
+          exit 1

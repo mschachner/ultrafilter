@@ -251,6 +251,7 @@ config:
 | `picks/YYYY-MM-DD.json`, `picks/latest.json` | the morning task | the artwork and wikis builders |
 | `likes.json` | the page (`likes.js`) | the build (every section), the morning task |
 | `blogroll.json` | the page (the blogroll menu), the morning task | the blogroll builder |
+| `spotify.json` | the Spotify workflow | the Spotify workflow |
 | `Liked_Songs.csv`, `library_albums.csv`, `taste_profile.md` | you | the morning task |
 
 The workflow checks the branch out into `store/` beside the code
@@ -374,6 +375,47 @@ They write `store/blogroll.json`; committing on `data` and pushing is up
 to you (or the task). Pushes to `data` don't deploy, so a change shows on
 the page after the next scheduled build — or run the workflow from the
 Actions tab.
+
+### Spotify playlists
+
+`.github/workflows/spotify.yml` keeps six private playlists in your Spotify
+account, separately from the site build:
+
+- **Focus**, **Enjoy**, **Explore** hold the day's album in that category,
+  in full, and are replaced when the morning task publishes the next one
+  (on Saturdays, when it doesn't run, Friday's albums stay).
+- **Focus Archive**, **Enjoy Archive**, **Explore Archive** hold every album
+  in `recommendation_history.csv` for that category, oldest first, with each
+  new pick added at the end.
+
+It runs at 10:35 and 12:35 UTC, after the task's usual publishing time. A
+pick with only a search link is looked up by artist and title; an archive
+album that can't be found is listed as a warning on the run and tried again
+the next time, while a daily one fails the run, so GitHub emails you.
+
+What has been synced is recorded in `spotify.json` in the store. Playlists are
+tracked there by id, so you can rename them or file them in folders, and an
+album you delete from an archive stays deleted. To have a playlist made
+afresh, remove its entry under `playlists` and its category under `daily` or
+`archive`.
+
+**Setup** (needs Spotify Premium, and Node on your computer):
+
+1. At [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard),
+   create an app with the *Web API* selected and the redirect URI
+   `http://127.0.0.1:8888/callback`, exactly.
+2. In a checkout of this repository, run `node scripts/spotify-auth.mjs`,
+   give it the app's Client ID and Client Secret, and approve access in the
+   browser. It saves three Actions secrets through the `gh` command, or prints
+   them for you to paste in.
+3. Run the *Spotify playlists* workflow from the Actions tab. The first run
+   fills the archives, which takes a few minutes; if Spotify's usage quota
+   cuts it short, the next run carries on from there.
+
+Spotify's approval lasts six months. When it expires the workflow fails with
+a message saying so; run step 2 again. If Spotify replaces the token in
+between, the new one is kept in `spotify.json`, encrypted with the client
+secret, since a workflow can't update its own secrets.
 
 ### The morning task
 
