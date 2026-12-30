@@ -1,0 +1,24 @@
+name: New picks published
+
+# Starts the Spotify sync as soon as the morning task pushes the day's albums.
+# It lives on `data` because GitHub reads a push trigger from the branch that
+# was pushed; the sync itself is spotify.yml on `main`. GitHub starts this
+# repository's scheduled runs hours late, so spotify.yml's own schedule is
+# only a fallback.
+on:
+  push:
+    branches: [data]
+    paths: [albums/latest.json]
+
+permissions:
+  actions: write
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start the Spotify sync
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run spotify.yml --repo "$GITHUB_REPOSITORY" --ref main
