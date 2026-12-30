@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T10:14:02.565Z",
+ "updated": "2026-12-30T10:12:26.089Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -840,10 +840,13 @@
    "topics": [
     "arts"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-18",
    "addedBy": "task",
-   "note": "Small-team daily blog on contemporary art, craft and visual culture - one striking project at a time, next to the liked Lines and Colors posts"
+   "note": "Small-team daily blog on contemporary art, craft and visual culture - one striking project at a time, next to the liked Lines and Colors posts",
+   "archived": "2026-12-30",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "The Last Word On Nothing",
@@ -1238,6 +1241,19 @@
    "added": "2026-12-28",
    "addedBy": "task",
    "note": "Michael Daley's long-running critical writing on picture restoration, attribution and the condition of old master paintings."
+  },
+  {
+   "name": "Austin Kleon",
+   "author": "Austin Kleon",
+   "site": "https://austinkleon.com/",
+   "feed": "https://austinkleon.com/feed/",
+   "topics": [
+    "arts"
+   ],
+   "status": "active",
+   "added": "2026-12-30",
+   "addedBy": "task",
+   "note": "Writer-artist Austin Kleon's long-running personal blog on drawing, books and creative habit, posting regularly - takes the arts slot Colossal leaves"
   }
  ]
 }
