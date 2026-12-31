@@ -1,22 +1,21 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "artwork": {
-    "wikidata": "Q17003575",
-    "title": "Three Travellers before a Waterfall",
-    "interest": "ukiyoe"
+    "wikidata": "Q1589802",
+    "title": "Highway and Byways"
   },
   "wikis": {
     "sep": {
-      "url": "https://plato.stanford.edu/entries/descriptions/",
-      "title": "descriptions"
+      "url": "https://plato.stanford.edu/entries/schlick/",
+      "title": "Schlick, Moritz"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Filter_property",
-      "title": "Filter property"
+      "url": "https://neugierde.github.io/cantors-attic/Admissible",
+      "title": "Admissible"
     },
     "oeis": {
-      "url": "https://oeis.org/A381629",
-      "title": "Lexicographically earliest sequence of positive integers such that no subsequence of terms at indices in arithmetic progression form an arithmetic progression in any order."
+      "url": "https://oeis.org/A048855",
+      "title": "Number of integers up to n! relatively prime to n!."
     }
   }
 }

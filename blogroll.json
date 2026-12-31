@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T10:12:26.089Z",
+ "updated": "2026-12-31T10:10:26.505Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -856,10 +856,13 @@
    "topics": [
     "sci"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-19",
    "addedBy": "task",
-   "note": "Group blog by a rotating cast of veteran science writers - short personal essays on nature and the practice of science, posting several times a week"
+   "note": "Group blog by a rotating cast of veteran science writers - short personal essays on nature and the practice of science, posting several times a week",
+   "archived": "2026-12-31",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "Machine Logic",
@@ -1254,6 +1257,19 @@
    "added": "2026-12-30",
    "addedBy": "task",
    "note": "Writer-artist Austin Kleon's long-running personal blog on drawing, books and creative habit, posting regularly - takes the arts slot Colossal leaves"
+  },
+  {
+   "name": "Counting Atoms",
+   "author": "Chad Orzel",
+   "site": "https://chadorzel.substack.com",
+   "feed": "https://chadorzel.substack.com/feed",
+   "topics": [
+    "sci"
+   ],
+   "status": "active",
+   "added": "2026-12-31",
+   "addedBy": "task",
+   "note": "Physicist Chad Orzel's personal newsletter on physics, quantum tech and teaching science, posting several times a week - takes the sci slot The Last Word On Nothing leaves"
   }
  ]
 }

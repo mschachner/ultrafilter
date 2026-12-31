@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-31",
+  "title": "Three albums for 31 December",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Larry Young",
+      "album": "Unity",
+      "year": 1966,
+      "genres": [
+        "post-bop",
+        "organ jazz"
+      ],
+      "spotify_url": "https://open.spotify.com/album/48BV5GqQ00nKSLao0E8pKX",
+      "link_is_search": false,
+      "blurb": "Larry Young, an organist from Newark, was nicknamed the \"Coltrane of the organ\" for taking the Hammond B-3 out of the soul-jazz groove and into modal, post-bop territory. Unity, recorded at Van Gelder Studio in November 1965 and released by Blue Note in 1966, was his second album for the label after Into Somethin'. He is joined by trumpeter Woody Shaw, who wrote three of the six tunes, including \"Zoltan\" and \"The Moontrane\", tenor saxophonist Joe Henderson and Coltrane's drummer Elvin Jones. Young later played in the Tony Williams Lifetime and on Miles Davis's Bitches Brew.",
+      "reception": "The Penguin Guide to Jazz gave Unity its rare \"crown\" and put it in its core collection, and AllMusic's Scott Yanow called it Young's finest recording."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Tom Misch & Yussef Dayes",
+      "album": "What Kinda Music",
+      "year": 2020,
+      "genres": [
+        "jazz fusion",
+        "neo soul"
+      ],
+      "spotify_url": "https://open.spotify.com/album/6iOCv7oGL5sGi2aVnRz2BI",
+      "link_is_search": false,
+      "blurb": "Tom Misch followed his 2018 debut album Geography with this joint record with the South London drummer Yussef Dayes, formerly half of the jazz duo Yussef Kamaal. It came out in April 2020 on Blue Note, through Misch's own Beyond the Groove label. The album moves away from Geography's polished pop-soul toward looser, jam-based jazz: Dayes's broken-beat drumming carries the record, Misch's guitar and vocals sit within the band, and Freddie Gibbs and Rocco Palladino appear as guests.",
+      "reception": "It entered the UK Official Albums Chart as the week's highest new entry and peaked at No. 4, Misch's first UK Top 5 album."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "José González",
+      "album": "Veneer",
+      "year": 2003,
+      "genres": [
+        "indie folk",
+        "acoustic"
+      ],
+      "spotify_url": "https://open.spotify.com/album/5n7X5fHKzG6QaKAHGB7Y8A",
+      "link_is_search": false,
+      "blurb": "José González, a Gothenburg-born singer-guitarist of Argentine parentage, played in hardcore bands and co-founded Junip before recording this solo debut on a four-track, largely while still studying biochemistry. Veneer came out in Sweden on Imperial Recordings in 2003 and reached the rest of Europe and the US in 2005. It is built almost entirely from his nylon-string guitar and quiet, close-miked voice, with fingerpicking shaped by classical guitar and Latin American folk. His hushed cover of The Knife's \"Heartbeats\" became its breakout track.",
+      "reception": "On its 2005 international release it reached No. 7 on the UK Albums Chart and No. 1 on the UK Independent Albums Chart."
+    }
+  ]
+}
