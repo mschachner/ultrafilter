@@ -449,6 +449,16 @@ rows appended to `recommendation_history.csv`:
 }
 ```
 
+No album is recommended twice, and an artist rests 90 days between picks.
+`scripts/history-cli.mjs` checks both against the history, matching everyone
+an artist credit names, so that "Yussef Dayes" finds "Tom Misch & Yussef
+Dayes" and "Oscar Peterson" the "Oscar Peterson Trio":
+
+```sh
+node scripts/history-cli.mjs artists "Yussef Dayes" "Oscar Peterson"   # past picks, and whether each artist is free
+node scripts/history-cli.mjs verify store/albums/2027-01-03.json       # exits 1 if a day's pick breaks a rule
+```
+
 **Picks** — `picks/<date>.json`, copied to `picks/latest.json`: one artwork
 and, per wiki tab, a URL. Every key is optional; a tab or the artwork with
 no pick falls back to its random draw, and picks are honoured only on their
