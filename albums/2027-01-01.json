@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-01",
+  "title": "Three albums for 1 January",
+  "albums": [
+    {
+      "category": "focus",
+      "header": "Focus",
+      "artist": "Pat Metheny",
+      "album": "Watercolors",
+      "year": 1977,
+      "genres": [
+        "jazz",
+        "jazz fusion"
+      ],
+      "spotify_url": "https://open.spotify.com/album/2mcq0Nn4Vt6kE3FOZRULDz",
+      "link_is_search": false,
+      "blurb": "Watercolors was Pat Metheny's second album, recorded in Oslo in February 1977 with Manfred Eicher producing and released by ECM that June, a year after his trio debut Bright Size Life. It was his first recording with pianist Lyle Mays, who became his closest collaborator and co-founded the Pat Metheny Group, whose self-titled debut followed in 1978 with drummer Danny Gottlieb also aboard; bassist Eberhard Weber was an ECM regular with his own records on the label. Metheny wrote every tune and plays 6- and 12-string electric guitar and a 15-string harp guitar.",
+      "reception": "It reached No. 28 on Billboard's Jazz Albums chart, and AllMusic rated it four stars out of five."
+    },
+    {
+      "category": "familiar_artist",
+      "header": "Enjoy",
+      "artist": "Minnie Riperton",
+      "album": "Perfect Angel",
+      "year": 1974,
+      "genres": [
+        "soul",
+        "R&B"
+      ],
+      "spotify_url": "https://open.spotify.com/album/3TFzRE2Mm1uZcJeu91UNs9",
+      "link_is_search": false,
+      "blurb": "Minnie Riperton came up in Chicago singing with the psychedelic soul group Rotary Connection and released her first solo album, Come to My Garden, in 1970. Perfect Angel, her second and her first for Epic, was produced by Stevie Wonder under the pseudonym El Toro Negro together with her husband Richard Rudolph; Wonder also arranged the album and wrote the title track and \"Take a Little Trip\". \"Lovin' You\", written by Riperton and Rudolph, became the showcase for the whistle-register top of her famously wide range.",
+      "reception": "It topped Billboard's R&B albums chart, reached No. 4 on its pop albums chart and went gold, while \"Lovin' You\" became a No. 1 pop single."
+    },
+    {
+      "category": "new_artist",
+      "header": "Explore",
+      "artist": "Broadcast",
+      "album": "Tender Buttons",
+      "year": 2005,
+      "genres": [
+        "indie electronic",
+        "dream pop"
+      ],
+      "spotify_url": "https://open.spotify.com/album/28RiDrxACWNtbrUNy9Ks1X",
+      "link_is_search": false,
+      "blurb": "Broadcast formed in Birmingham in the mid-1990s around singer Trish Keenan and bassist James Cargill, and on Warp they built an English take on 1960s psychedelic pop and library-music electronics. After several members left, their third studio album, Tender Buttons, was made largely by Keenan and Cargill as a duo, swapping the fuller band sound of Haha Sound (2003) for drum machines and analogue synths; the title is borrowed from Gertrude Stein's 1914 poetry collection. It turned out to be their last conventional studio album: the 2009 collaboration Broadcast and The Focus Group Investigate Witch Cults of the Radio Age followed before Keenan's death in 2011.",
+      "reception": "It scored 76 on Metacritic, and Pitchfork later ranked it seventh on its 2018 list of the 30 best dream pop albums."
+    }
+  ]
+}

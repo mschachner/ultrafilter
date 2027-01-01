@@ -1,21 +1,22 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "artwork": {
-    "wikidata": "Q1589802",
-    "title": "Highway and Byways"
+    "wikidata": "Q97190375",
+    "title": "At 4 O'Clock in the Summer, Hope",
+    "interest": "surrealism"
   },
   "wikis": {
     "sep": {
-      "url": "https://plato.stanford.edu/entries/schlick/",
-      "title": "Schlick, Moritz"
+      "url": "https://plato.stanford.edu/entries/qt-nvd/",
+      "title": "Quantum Theory and Mathematical Rigor"
     },
     "attic": {
-      "url": "https://neugierde.github.io/cantors-attic/Admissible",
-      "title": "Admissible"
+      "url": "https://neugierde.github.io/cantors-attic/Singular",
+      "title": "Singular"
     },
     "oeis": {
-      "url": "https://oeis.org/A048855",
-      "title": "Number of integers up to n! relatively prime to n!."
+      "url": "https://oeis.org/A218383",
+      "title": "Number of nonempty subsets S of the powerset of a set of size n, that have the odd intersection property."
     }
   }
 }

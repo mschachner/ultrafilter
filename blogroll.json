@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T10:10:26.505Z",
+ "updated": "2027-01-01T10:10:49.674Z",
  "feeds": [
   {
    "name": "Joel David Hamkins",
@@ -872,10 +872,13 @@
    "topics": [
     "math"
    ],
-   "status": "active",
+   "status": "archived",
    "added": "2026-11-20",
    "addedBy": "task",
-   "note": "Lawrence Paulson, creator of Isabelle, writing weekly on logic, formal proof and foundations - matches the set-theory and logic likes"
+   "note": "Lawrence Paulson, creator of Isabelle, writing weekly on logic, formal proof and foundations - matches the set-theory and logic likes",
+   "archived": "2027-01-01",
+   "archivedBy": "task",
+   "reason": "no liked posts in 42 days"
   },
   {
    "name": "Talking Climate",
@@ -1270,6 +1273,19 @@
    "added": "2026-12-31",
    "addedBy": "task",
    "note": "Physicist Chad Orzel's personal newsletter on physics, quantum tech and teaching science, posting several times a week - takes the sci slot The Last Word On Nothing leaves"
+  },
+  {
+   "name": "Matt Baker's Math Blog",
+   "author": "Matt Baker",
+   "site": "https://mattbaker.blog",
+   "feed": "https://mattbaker.blog/feed/",
+   "topics": [
+    "math"
+   ],
+   "status": "active",
+   "added": "2027-01-01",
+   "addedBy": "task",
+   "note": "Georgia Tech mathematician Matt Baker's personal blog of expository essays on number theory, combinatorics and algebra, posting several times a week; takes the math slot Machine Logic leaves"
   }
  ]
 }
