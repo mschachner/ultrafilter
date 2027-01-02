@@ -1,0 +1,533 @@
+{
+ "generated": "2027-01-02T19:27:28.801Z",
+ "date": "2027-01-02",
+ "order": [
+  "wikipedia",
+  "nlab",
+  "sep",
+  "attic",
+  "oeis",
+  "mathoverflow",
+  "arxiv"
+ ],
+ "tabs": {
+  "wikipedia": {
+   "generated": "2027-01-02T06:04:16.711Z",
+   "date": "2027-01-02",
+   "topics": [
+    {
+     "id": "math",
+     "label": "Mathematics",
+     "articleTopics": [
+      "mathematics"
+     ]
+    },
+    {
+     "id": "sci",
+     "label": "Sciences",
+     "articleTopics": [
+      "physics",
+      "chemistry",
+      "biology",
+      "space"
+     ]
+    },
+    {
+     "id": "arthist",
+     "label": "Art history",
+     "articleTopics": [
+      "visual-arts",
+      "architecture"
+     ]
+    },
+    {
+     "id": "arts",
+     "label": "Arts",
+     "articleTopics": [
+      "performing-arts",
+      "music"
+     ]
+    },
+    {
+     "id": "climate",
+     "label": "Climate",
+     "articleTopics": [
+      "earth-and-environment"
+     ]
+    }
+   ],
+   "pickKey": "",
+   "tfa": {
+    "title": "History of education in Wales (1870–1939)",
+    "description": "",
+    "extract": "Education was expanded greatly in Wales, a country in the United Kingdom, between the passage of the Elementary Education Act 1870 and the outbreak of the Second World War. This included the development of compulsory and publicly funded education, the creation of a national administrative framework for schools, and increasing opportunities for secondary and higher education. The period was marked by debates about religion, language, national identity and the relationship between Welsh institutions and the wider British state.",
+    "url": "https://en.wikipedia.org/wiki/History_of_education_in_Wales_(1870%E2%80%931939)",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Yr_Ysgol_Gymraeg_%28Hwiangerddi%29.jpg/960px-Yr_Ysgol_Gymraeg_%28Hwiangerddi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   "picks": [
+    {
+     "topicId": "math",
+     "topicLabel": "Mathematics",
+     "title": "Greedy coloring",
+     "description": "One-by-one assignment of colors to graph vertices",
+     "extract": "In the study of graph coloring problems in mathematics and computer science, a greedy coloring or sequential coloring is a coloring of the vertices of a graph formed by a greedy algorithm that considers the vertices of the graph in sequence and assigns each vertex its first available color. Greedy colorings can be found in linear time, but they do not, in general, use the minimum number of colors possible.",
+     "url": "https://en.wikipedia.org/wiki/Greedy_coloring",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Greedy_colourings.svg/330px-Greedy_colourings.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+     "topicId": "sci",
+     "topicLabel": "Sciences",
+     "title": "Clathrus archeri",
+     "description": "Species of fungus",
+     "extract": "Clathrus archeri, commonly known as octopus stinkhorn or devil's fingers, is a species of fungus in the family Phallaceae. First described by Miles Joseph Berkeley in 1859 from specimens collected in Tasmania, its current binomial name, Clathrus archeri, was established in 1980.",
+     "url": "https://en.wikipedia.org/wiki/Clathrus_archeri",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Clathrus_archeri.jpg/330px-Clathrus_archeri.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+     "topicId": "arthist",
+     "topicLabel": "Art history",
+     "title": "Low-key photography",
+     "description": "Photography genre consisting of shooting dark-colored scenes",
+     "extract": "Low-key photography is a genre of photography consisting of shooting dark-colored scenes by lowering or dimming the \"key\" or front light illuminating the scene, and emphasizing natural or artificial light only on specific areas in the frame. This photographic style is usually used to create a mysterious atmosphere, that only suggests various shapes, often graphic, letting the viewer experience the photograph through subjective interpretation and often implies painting objects or the human body with black non-toxic dyes or pigments.",
+     "url": "https://en.wikipedia.org/wiki/Low-key_photography",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/MyGrad.jpg/330px-MyGrad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+   ],
+   "id": "wikipedia",
+   "label": "Wikipedia"
+  },
+  "nlab": {
+   "items": [
+    {
+     "title": "pointed object",
+     "description": "In a category $C$ with a terminal object $\\ast \\,\\in\\, C$, a pointed object $(X,x)$ is an object $X$ equipped with a global element, hence with a morphism of the form $x \\,\\colon\\, \\ast \\to X$, often called the basepoint.",
+     "extract": "In a category $C$ with a terminal object $\\ast \\,\\in\\, C$, a pointed object $(X,x)$ is an object $X$ equipped with a global element, hence with a morphism of the form $x \\,\\colon\\, \\ast \\to X$, often called the basepoint. Pointed objects are distinguished from inhabited objects in that the chosen point is structure rather than a property. In particular, a homomorphism of pointed objects is a morphism in the original category which preserves the basepoints. In other words, the category of pointed objects in $C$ is the co-slice category $\\ast/C$ under the terminal object.",
+     "url": "https://ncatlab.org/nlab/show/pointed+object"
+    },
+    {
+     "title": "electron-photon interaction",
+     "description": "In quantum electrodynamics the interaction between the Dirac field $\\Psi$, whose quanta are electrons, and the electromagnetic field $A$, whose quanta are photons, is encoded by the interaction Lagrangian density (with notation as as used at A first idea of quantum field theory, see this example).",
+     "extract": "In quantum electrodynamics the interaction between the Dirac field $\\Psi$, whose quanta are electrons, and the electromagnetic field $A$, whose quanta are photons, is encoded by the interaction Lagrangian density (with notation as as used at A first idea of quantum field theory, see this example). For $g_{sw} \\in C^\\infty_{cp}(\\Sigma)$ a bump function on spacetime thought of as an adiabatically switched coupling constant, the corresponding interaction action functional is the local observable where in the first line we have the integral over a pointwise product (this def.) of three field observables (this def.), which in the second line we write equivalently as a normal ordered product, by the discusssion at Wick algebra (this def.).",
+     "url": "https://ncatlab.org/nlab/show/electron-photon+interaction"
+    },
+    {
+     "title": "stereotype space",
+     "description": "In functional analysis and related areas of mathematics stereotype spaces are topological vector spaces defined by a special variant of reflexivity condition.",
+     "extract": "In functional analysis and related areas of mathematics stereotype spaces are topological vector spaces defined by a special variant of reflexivity condition. They form a class of spaces with a series of remarkable properties, in particular, this class is very wide (for instance, it contains all Fréchet spaces and thus, all Banach spaces), it consists of spaces satisfying a natural condition of completeness, and it forms a closed monoidal category with the standard analytical tools for constructing new spaces, like taking closed subspace, quotient space, projective and injective limits, the space of operators, tensor products, etc.",
+     "url": "https://ncatlab.org/nlab/show/stereotype+space"
+    },
+    {
+     "title": "quasinormal mode",
+     "description": "Quasinormal modes are analogues of normal modes for physical systems in the presence of dissipation.",
+     "extract": "Quasinormal modes are analogues of normal modes for physical systems in the presence of dissipation. In other words, these are the eigenstates of linearized equations of motion, e.g. of nonlinear wave equations. The eigenvalues become complex, signifying nonconservation of energy. This notion is especially prevalent recently in black hole physics.",
+     "url": "https://ncatlab.org/nlab/show/quasinormal+mode"
+    },
+    {
+     "title": "persistent homotopy",
+     "description": "Persistent homotopy studies homotopy types (of topological spaces) as a parameter varies, hence filtered homotopy types (of filtered topological spaces), with focus on which elements of homotopy groups at given stage persist how far through the filtering to later stages.",
+     "extract": "Persistent homotopy studies homotopy types (of topological spaces) as a parameter varies, hence filtered homotopy types (of filtered topological spaces), with focus on which elements of homotopy groups at given stage persist how far through the filtering to later stages. A key application is to Vietoris-Rips complexes of discrete subsets in a metric space. Notably in topological data analysis (TDA) these VR complexes arise as “point clouds” of datapoints, and the corresponding persistent homotopy is thought to detect relevant structure hidden in such data. As such, persistent homotopy refines the traditional use of persistent homology in TDA.",
+     "url": "https://ncatlab.org/nlab/show/persistent+homotopy"
+    },
+    {
+     "title": "hearing the shape of a drum",
+     "description": "Physical oscillations (of elastic bodies) are described via a wave equation and hence by the spectrum of a Laplace operator on a Riemannian manifold.",
+     "extract": "Physical oscillations (of elastic bodies) are described via a wave equation and hence by the spectrum of a Laplace operator on a Riemannian manifold. The phrase hearing the shape of a drum in this context refers to the issue of recovering a Riemannian manifold from just the spectrum of the Laplace operator on it (“spectral geometry”). In plain Riemannian geometry there are counter-examples to the possibility of recovering Riemannian manifolds from just the spectrum of their Laplace operator. But from a little bit more of information, enhancing the Laplace operator to a spectral triple it becomes possible in general. This theorem due to Alain Connes is the motivation for the formulation of all of metric geometry via spectral triples, a program which is known as Connes’ noncommutative geometry.",
+     "url": "https://ncatlab.org/nlab/show/hearing+the+shape+of+a+drum"
+    },
+    {
+     "title": "cartesian closed 2-category",
+     "description": "The notion of cartesian closed 2-category is the analog in 2-category theory (hence the categorification) of the notion of cartesian closed category in category theory: A cartesian closed 2-category is a 2-category, $\\mathcal{B}$, with finite products and a cartesian closed structure: For any $A$, $B$ in $\\mathcal{B}$, there is an exponential object $B^A$, an evaluation 1-morphism, $eval_{A, B}: B^A \\times A \\to B$, and for every $X$ an adjoint equivalence between $\\mathcal{B}(X, B^A)$ and $\\mathcal{B}(X \\times A, B)$.",
+     "extract": "The notion of cartesian closed 2-category is the analog in 2-category theory (hence the categorification) of the notion of cartesian closed category in category theory: A cartesian closed 2-category is a 2-category, $\\mathcal{B}$, with finite products and a cartesian closed structure: For any $A$, $B$ in $\\mathcal{B}$, there is an exponential object $B^A$, an evaluation 1-morphism, $eval_{A, B}: B^A \\times A \\to B$, and for every $X$ an adjoint equivalence between $\\mathcal{B}(X, B^A)$ and $\\mathcal{B}(X \\times A, B)$.",
+     "url": "https://ncatlab.org/nlab/show/cartesian+closed+2-category"
+    },
+    {
+     "title": "matrix equivalence",
+     "description": "Two matrices $A_1,A_2 \\in Mat_{n \\times m}(R)$ are called matrix equivalent if there exist invertible matrices $P \\in GL(n,R)$, $Q \\in GL(m,R)$ such that $A_2$ equals the matrix product",
+     "extract": "Two matrices $A_1,A_2 \\in Mat_{n \\times m}(R)$ are called matrix equivalent if there exist invertible matrices $P \\in GL(n,R)$, $Q \\in GL(m,R)$ such that $A_2$ equals the matrix product",
+     "url": "https://ncatlab.org/nlab/show/matrix+equivalence"
+    },
+    {
+     "title": "quantum computation",
+     "description": "Quantum computation is computation in terms of quantum information theory, possibly implemented on quantum computers, hence on physical systems for which phenomena of quantum mechanics are not negligible: quantum systems such as consisting of fundamental particles like photons or electrons but also often of quantum-quasiparticles such as Cooper pairs in superconductors.",
+     "extract": "Quantum computation is computation in terms of quantum information theory, possibly implemented on quantum computers, hence on physical systems for which phenomena of quantum mechanics are not negligible: quantum systems such as consisting of fundamental particles like photons or electrons but also often of quantum-quasiparticles such as Cooper pairs in superconductors. In terms of the computational trilogy, quantum computation is the computation corresponding to (some kind of) quantum logic/(dependent) linear type theory.",
+     "url": "https://ncatlab.org/nlab/show/quantum+computation"
+    },
+    {
+     "title": "normed division algebra",
+     "description": "A normed division algebra is a not-necessarily associative algebra over the real numbers that is: unital (there is an element $1$ such that $1a = a = a1$ for all $a$), a division algebra $\\big( \\text{i.e.}\\, (a \\cdot b = 0) \\Rightarrow (a = 0 \\,\\text{ or }\\, b = 0) \\big)$, and a normed algebra such that $\\|a b\\| = \\|a\\| \\|b\\|$ for all $a,b$.",
+     "extract": "A normed division algebra is a not-necessarily associative algebra over the real numbers that is: unital (there is an element $1$ such that $1a = a = a1$ for all $a$), a division algebra $\\big( \\text{i.e.}\\, (a \\cdot b = 0) \\Rightarrow (a = 0 \\,\\text{ or }\\, b = 0) \\big)$, and a normed algebra such that $\\|a b\\| = \\|a\\| \\|b\\|$ for all $a,b$. It turns out (by Hurwitz' theorem) that over the real numbers there are precisely only four finite-dimensional normed division algebras up to isomorphism: the algebras of",
+     "url": "https://ncatlab.org/nlab/show/normed+division+algebra"
+    },
+    {
+     "title": "TopMfd",
+     "description": "The category $TopMfd$ is that whose objects are topological manifolds; morphisms are continuous functions between these.",
+     "extract": "The category $TopMfd$ is that whose objects are topological manifolds; morphisms are continuous functions between these.",
+     "url": "https://ncatlab.org/nlab/show/TopMfd"
+    },
+    {
+     "title": "asymptotic expansion",
+     "description": "An asymptotic expansion of a function is a formal power series that may not converge, but whose terms decrease fast enough such that the truncation of the series at any finite order still provides a controlled approximation to a given function.",
+     "extract": "An asymptotic expansion of a function is a formal power series that may not converge, but whose terms decrease fast enough such that the truncation of the series at any finite order still provides a controlled approximation to a given function. A key class of examples of asymptotic expansions are the Taylor series of smooth functions (example below) around any point. Beware that by Borel's theorem this means that every formal power series is the asymptotic expansion of some smooth function and of more than one smooth function (remark below).",
+     "url": "https://ncatlab.org/nlab/show/asymptotic+expansion"
+    }
+   ],
+   "perPage": 3,
+   "pool": 20236,
+   "id": "nlab",
+   "label": "nLab",
+   "pickKey": "",
+   "date": "2027-01-02",
+   "generated": "2027-01-02T06:04:32.026Z",
+   "math": true
+  },
+  "sep": {
+   "items": [
+    {
+     "title": "Reliabilist Epistemology",
+     "description": "First published Apr 21, 2008; revised May 21, 2021",
+     "extract": "One of the main goals of epistemologists is to provide a substantive and explanatory account of the conditions under which a belief has some desirable epistemic status (typically, justification or knowledge). According to the reliabilist approach to epistemology, any adequate account will need to mention the reliability of the process responsible for the belief, or truth-conducive considerations more generally. Historically, one major motivation for reliabilism—and one source of its enduring interest—is its naturalistic potential. According to reliabilists, epistemic properties can be explained in terms of reliability, which in turn can be understood without reference to any unreduced epistemic notions, such as evidence or knowledge.",
+     "url": "https://plato.stanford.edu/entries/reliabilism/"
+    },
+    {
+     "title": "Kant’s Philosophy of Science",
+     "description": "First published Oct 21, 2003; revised Sep 18, 2023",
+     "extract": "Kant’s philosophy of science has received attention from several different audiences and for a variety of reasons. It is of interest to contemporary philosophers of science because of the way in which Kant attempts to articulate a philosophical framework that places substantive conditions on our scientific knowledge of the world while still respecting the autonomy and diverse claims of particular sciences. Of enduring interest is also his doctrine of laws, including those of scientific theories. Kant’s scientific writings are also of interest to historians of modern philosophy, historians of science, and historians of philosophy of science. Historians of modern philosophy are especially interested in determining how Kant’s views on science might complement or clarify his distinctive metaphysical and epistemological doctrines (e.g., as expressed in the Critique of Pure Reason). Historians of science reflect on how Kant’s position fits in with the views of other natural philosophers of the period, such as Newton and Leibniz. Historians of philosophy of science investigate, among other things, Kant’s work in the conceptual foundations of physics — in particular, his matter theory, his theory of motion, and his account of the basic laws of mechanics.",
+     "url": "https://plato.stanford.edu/entries/kant-science/"
+    },
+    {
+     "title": "Autonomy in Moral and Political Philosophy",
+     "description": "First published Jul 28, 2003; revised Aug 22, 2025",
+     "extract": "Individual autonomy is an idea that is generally understood to refer to the capacity to be one’s own person, to live one’s life according to reasons and motives that are taken as one’s own and not the product of manipulative or distorting external forces, to be in this way independent. It is a central value in the Kantian tradition of moral philosophy, but it is also given fundamental status in John Stuart Mill’s version of utilitarian liberalism (Kant 1785/1983, Mill 1859/1975, ch. III). Examination of the concept of autonomy also figures centrally in debates over education policy, biomedical ethics, various legal freedoms and rights (such as freedom of speech and the right to privacy), as well as moral and political theory more broadly. In the realm of moral theory, seeing autonomy as a central value can be contrasted with alternative frameworks such an ethic of care, utilitarianism of some kinds, and an ethic of virtue. Autonomy has traditionally been thought to connote independence and hence to reflect assumptions of individualism in both moral thinking and designations of political status. For this reason, certain philosophical movements, such as certain strains of feminism, have resisted seeing autonomy as a value (Jaggar 1983, chap. 3; for a downgrading of autonomy for different reasons, see Conly 2012). However, in recent decades, theorists have increasingly tried to structure the concept so as to sever its ties to this brand of individualism.",
+     "url": "https://plato.stanford.edu/entries/autonomy-moral/"
+    },
+    {
+     "title": "Logicism and Neologicism",
+     "description": "First published Aug 21, 2013; revised Dec 2, 2023",
+     "extract": "Logicism is a philosophical, foundational, and foundationalist doctrine that can be advanced with respect to any branch of mathematics. Traditionally, logicism has concerned itself especially with arithmetic and real analysis. It comes in a stronger and a weaker version. The strong version of logicism maintains that all mathematical truths in the chosen branch(es) form a species of logical truth. The weak version of logicism, by contrast, maintains only that all the theorems do. (By ‘theorems’ we mean results that are provable within the branch of mathematics in question.) The foundationalism is with respect to those parts of mathematics that the logicist reconstructs. Success in this regard is compatible, however, with a non-foundationalist (e.g., coherentist) view of the parts of mathematics that cannot be so reconstructed.",
+     "url": "https://plato.stanford.edu/entries/logicism/"
+    },
+    {
+     "title": "Mysticism in Arabic and Islamic Philosophy",
+     "description": "First published Mar 7, 2009; revised Jan 19, 2021",
+     "extract": "Mysticism in the Islamic context has traditionally been intertwined with the notion of Ḥikmah, which is at once both wisdom and philosophy (Nasr 1996). The source of mysticism and the mystical elements in Islam are to be traced to the Qur’an and the Islamic doctrine itself. Some of the Qur’anic verses have been viewed by the mystics and philosopher-mystics of Islam as allegorical and esoteric hints for those who can see them. “God is the Outward and the Inward” (Qu’ran 57:3), “he for whom wisdom is given, he truly has received abundant good” (Qu’ran 2:269), and the famous light verses",
+     "url": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/"
+    },
+    {
+     "title": "Clarence Irving Lewis",
+     "description": "First published Sep 25, 2007; revised May 19, 2025",
+     "extract": "Clarence Irving (C.I.) Lewis was perhaps the most important American academic philosopher active in the 1930s and 1940s. He made major contributions in epistemology and logic, and, to a lesser degree, ethics. Lewis was also a key figure in the rise of analytic philosophy in the United States, both through the development and influence of his own writings and through his influence, direct and indirect, on graduate students at Harvard, including some of the leading analytic philosophers of the last half of the 20th century.",
+     "url": "https://plato.stanford.edu/entries/lewis-ci/"
+    },
+    {
+     "title": "Set Theory",
+     "description": "First published Oct 8, 2014; revised Jan 31, 2023",
+     "extract": "Set theory is the mathematical theory of well-determined collections, called sets, of objects that are called members, or elements, of the set. Pure set theory deals exclusively with sets, so the only sets under consideration are those whose members are also sets. The theory of the hereditarily-finite sets, namely those finite sets whose elements are also finite sets, the elements of which are also finite, and so on, is formally equivalent to arithmetic. So, the essence of set theory is the study of infinite sets, and therefore it can be defined as the mathematical theory of the actual—as opposed to potential—infinite.",
+     "url": "https://plato.stanford.edu/entries/set-theory/"
+    },
+    {
+     "title": "Judah Halevi",
+     "description": "First published Jul 30, 2026",
+     "extract": "Judah Halevi (died 1141) was a Jewish poet, thinker, physician, and public figure. He was one of the exemplary figures of the period known as the “Golden Age of Spanish Jewry.” He lived and worked in the Iberian peninsula during the final decades of the eleventh century and the first decades of the twelfth century. He is considered one of the greatest Hebrew poets of all time (Gil and Fleischer 2001, 17; Scheindlin 2008, 5–6). He is also known as the author of a book whose long title is Book of Refutation and Proof on Behalf of the Despised Religion (Kitāb al-radd waʾl-dalīl fīʾl-dīn al-dhalīl), but which has been known to its readers throughout the generations as The Book of the Kuzari or simply The Kuzari (after the Hebrew namesake of the book’s Khazar king character). In accordance with the conventions of the specific Jewish culture in which he active, Judah Halevi composed this scholarly work in Judeo-Arabic (Arabic written in Hebrew characters, interspersed with citations and words from Jewish tradition in their original languages). The Kuzari is a unique work unlike any other in Jewish thought. In its standard pre-modern Hebrew translation made by Judah ibn Tibbon (d. c. 1190), it became one of the most widespread and influential works in Jewish theology (Shear 2008). Halevi was the premier formulator of Jewish fideism vis-à-vis rationalistic trends in general and the philosophical trend in particular. He distinguishes himself in employing skeptical philosophical measures to support his fideistic attitude (Arieli 1988; Krinis 2020).",
+     "url": "https://plato.stanford.edu/entries/halevi/"
+    },
+    {
+     "title": "Space and Time: Inertial Frames",
+     "description": "First published Mar 30, 2002; revised Apr 15, 2020",
+     "extract": "A “frame of reference” is a standard relative to which motion and rest may be measured; any set of points or objects that are at rest relative to one another enables us, in principle, to describe the relative motions of bodies. A frame of reference is therefore a purely kinematical device, for the geometrical description of motion without regard to the masses or forces involved. A dynamical account of motion leads to the idea of an “inertial frame,” or a reference frame relative to which motions have distinguished dynamical properties. For that reason an inertial frame has to be understood as a spatial reference frame together with some means of measuring time, so that uniform motions can be distinguished from accelerated motions. The laws of Newtonian dynamics provide a simple definition: an inertial frame is a reference-frame with a time-scale, relative to which the motion of a body not subject to forces is always rectilinear and uniform, accelerations are always proportional to and in the direction of applied forces, and applied forces are always met with equal and opposite reactions. It follows that, in an inertial frame, the center of mass of a closed system of interacting bodies is always at rest or in uniform motion. It also follows that any other frame of reference moving uniformly relative to an inertial frame is also an inertial frame. For example, in Newtonian celestial mechanics, taking the “fixed stars” as a frame of reference, we can, in principle, determine an (approximately) inertial frame whose center is the center of mass of the solar system; relative to this frame, every acceleration of every planet can be accounted for (approximately) as a gravitational interaction with some other planet in accord with Newton’s laws of motion.",
+     "url": "https://plato.stanford.edu/entries/spacetime-iframes/"
+    }
+   ],
+   "perPage": 3,
+   "pool": 1877,
+   "id": "sep",
+   "label": "SEP",
+   "pickKey": "",
+   "date": "2027-01-02",
+   "generated": "2027-01-02T06:04:32.622Z"
+  },
+  "attic": {
+   "items": [
+    {
+     "title": "The aleph numbers, $\\aleph_\\alpha$",
+     "description": "The aleph function, denoted $\\aleph$, provides a 1 to 1 correspondence between the ordinal and the cardinal numbers.",
+     "extract": "The aleph function, denoted $\\aleph$, provides a 1 to 1 correspondence between the ordinal and the cardinal numbers. In fact, it is the only order-isomorphism between the ordinals and cardinals, with respect to membership. It is a strictly monotone ordinal function which can be defined via transfinite recursion in the following manner:",
+     "url": "https://neugierde.github.io/cantors-attic/Aleph"
+    },
+    {
+     "title": "Forcing",
+     "description": "Forcing is a method for extending a transitive model $M$ of $\\text{ZFC}$ (the ground model) by adjoining a new set $G$ (the generic set) to produce a new, larger model $M\\[G\\]$ called a generic extension.",
+     "extract": "Forcing is a method for extending a transitive model $M$ of $\\text{ZFC}$ (the ground model) by adjoining a new set $G$ (the generic set) to produce a new, larger model $M\\[G\\]$ called a generic extension. In short, the set $G$ can be constructed a certain way using a partially ordered set $(\\mathbb{P},\\leq)\\in M$ (the forcing notion) so that the following holds:",
+     "url": "https://neugierde.github.io/cantors-attic/Forcing"
+    },
+    {
+     "title": "Stable",
+     "description": "Stability was developed as a large countable ordinal property in order to try to generalize the different strengthened variants of admissibility.",
+     "extract": "Stability was developed as a large countable ordinal property in order to try to generalize the different strengthened variants of admissibility. More specifically, they capture the various assertions that $L\\_\\alpha\\models\\text{KP}+A$ for different axioms $A$ by saying that $L\\_\\alpha\\models\\text{KP}+A$ for many axioms $A$. One could also argue that stability is a weakening of [$\\Sigma\\_1$-correctness](Reflecting \"Reflecting\") (which is trivial) to a nontrivial form.",
+     "url": "https://neugierde.github.io/cantors-attic/Stable"
+    },
+    {
+     "title": "Berkeley",
+     "description": "A cardinal $\\kappa$ is a Berkeley cardinal, if for any transitive set $M$ with $\\kappa\\in M$ and any ordinal $\\alpha\\lt\\kappa$ there is an elementary embedding $j:M\\prec M$ with $\\alpha<\\text{crit }j<\\kappa$.",
+     "extract": "A cardinal $\\kappa$ is a Berkeley cardinal, if for any transitive set $M$ with $\\kappa\\in M$ and any ordinal $\\alpha\\lt\\kappa$ there is an elementary embedding $j:M\\prec M$ with $\\alpha<\\text{crit }j<\\kappa$. These cardinals are defined in the context of ZF set theory without the axiom of choice.",
+     "url": "https://neugierde.github.io/cantors-attic/Berkeley"
+    },
+    {
+     "title": "Mahlo cardinal",
+     "description": "A cardinal $\\kappa$ is Mahlo if and only if it is inaccessible and the regular cardinals below $\\kappa$ form a stationary subset of $\\kappa$.",
+     "extract": "A cardinal $\\kappa$ is Mahlo if and only if it is inaccessible and the regular cardinals below $\\kappa$ form a stationary subset of $\\kappa$. Equivalently, $\\kappa$ is Mahlo if it is regular and the inaccessible cardinals below $\\kappa$ are stationary.",
+     "url": "https://neugierde.github.io/cantors-attic/Mahlo"
+    },
+    {
+     "title": "Knuth's up-arrow notation",
+     "description": "Knuth's up-arrow notation is a notation for expressing large numbers.",
+     "extract": "Knuth's up-arrow notation is a notation for expressing large numbers. However, there are some numbers so large that even this up-arrow notation is not enough. You have to use Extended arrow notation.",
+     "url": "https://neugierde.github.io/cantors-attic/Knuth's_up-arrow_notation"
+    },
+    {
+     "title": "Strong cardinal",
+     "description": "Strong cardinals were created as a weakening of supercompact cardinals introduced by Dodd and Jensen in 1982 {% cite Jech2003 %}.",
+     "extract": "Strong cardinals were created as a weakening of supercompact cardinals introduced by Dodd and Jensen in 1982 {% cite Jech2003 %}. They are defined as a strengthening of measurability, being that they are critical points of elementary embeddings $j:V\\rightarrow M$ for some transitive inner model of ZFC $M$. Hypermeasurability is a weakening of strongness (the property of being a strong cardinal is often called strongness), although if $\\lambda=\\beth\\_\\lambda$ then a cardinal is $\\lambda$-strong iff it is $\\lambda$-hypermeasurable.",
+     "url": "https://neugierde.github.io/cantors-attic/Strong"
+    },
+    {
+     "title": "Extended Veblen function",
+     "description": "The Extended Veblen function is a function with more than 2 arguments to express ordinals from \\(\\Gamma\\_0\\) to \\(\\psi(\\Omega^{\\Omega^\\omega})\\), the small Veblen ordinal.",
+     "extract": "The Extended Veblen function is a function with more than 2 arguments to express ordinals from \\(\\Gamma\\_0\\) to \\(\\psi(\\Omega^{\\Omega^\\omega})\\), the small Veblen ordinal.",
+     "url": "https://neugierde.github.io/cantors-attic/Extended_Veblen_function"
+    },
+    {
+     "title": "Cardinality",
+     "description": "Cardinality is the bare notion of size, we measure \"how many elements\" are in a given set.",
+     "extract": "Cardinality is the bare notion of size, we measure \"how many elements\" are in a given set. Finite sets are simple that way, a set $A$ is finite it there is a natural number $k$ such that $A=\\{a\\_1,\\ldots,a\\_k\\}$. That is to say that there exists a bijection between $A$ and $\\{0,\\ldots,k-1\\}$. We generalize this idea and say that two sets are of the same cardinality if there exists a bijection between them (often we say \"equinumerous\" or \"equipotent\").",
+     "url": "https://neugierde.github.io/cantors-attic/Cardinality"
+    }
+   ],
+   "perPage": 3,
+   "pool": 125,
+   "id": "attic",
+   "label": "Cantor's Attic",
+   "pickKey": "",
+   "date": "2027-01-02",
+   "generated": "2027-01-02T06:04:35.040Z",
+   "math": true
+  },
+  "oeis": {
+   "items": [
+    {
+     "title": "Fixed point of the morphism 0->1, 1->1011.",
+     "description": "A284368 · Clark Kimberling · easy",
+     "extract": "1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1",
+     "mono": true,
+     "url": "https://oeis.org/A284368"
+    },
+    {
+     "title": "Expansion of (4*x^5 - 9*x^4 + 17*x^3 - 15*x^2 + 6*x - 1)/((2*x - 1)^2*(x - 1)^3).",
+     "description": "A339032 · Peter Luschny · easy",
+     "extract": "1, 1, 3, 10, 31, 86, 219, 526, 1215, 2734, 6043, 13190, 28527, 61270, 130875, 278302, 589567, 1244894, 2621115, 5504662, 11533935, 24116806, 50331163, 104857070, 218103231, 452984206, 939523419, 1946156326, 4026531055, 8321498294, 17179868283, 35433479230",
+     "mono": true,
+     "url": "https://oeis.org/A339032"
+    },
+    {
+     "title": "Numbers whose base-9 representation has the same nonzero number of 2's and 3's.",
+     "description": "A039372 · Olivier Gérard · easy",
+     "extract": "21, 29, 102, 110, 165, 174, 189, 190, 193, 194, 195, 196, 197, 201, 210, 219, 228, 237, 245, 254, 261, 262, 265, 266, 267, 268, 269, 281, 290, 299, 308, 317, 345, 353, 426, 434, 507, 515, 588, 596, 669, 677, 750, 758, 831, 839, 894, 903, 918, 919, 922, 923",
+     "mono": true,
+     "url": "https://oeis.org/A039372"
+    },
+    {
+     "title": "a(1)=1, a(2)=2. a(n), for every positive integer n, is such that Product_{k=1..n} (Sum_{j=1..k} a(j)) = Sum_{k=1..n} Product_{j=1..k} a(j).",
+     "description": "A132076 · Leroy Quet · easy",
+     "extract": "1, 2, -6, -12, -240, -65280, -4294901760, -18446744069414584320, -340282366920938463444927863358058659840, -115792089237316195423570985008687907852929702298719625575994209400481361428480",
+     "mono": true,
+     "url": "https://oeis.org/A132076"
+    },
+    {
+     "title": "Number of ways to write the numbers 1 through 3n on the faces of three n-sided dice, so that the 1st die beats the 2nd with probability > 1/2, the 2nd beats the 3rd with probability > 1/2 and the 3rd beats the 1st with probability > 1/2, and the first die contains the number 1.",
+     "description": "A121228 · Mikhail Dvorkin (dvorkinm(AT)yahoo.com)",
+     "extract": "0, 0, 5, 13, 1732, 10705, 697733, 6539451, 320055263, 3757649717, 159846296757, 2168151028368, 84710946309286, 1271782693566515, 46887132021495098, 758979280972648162, 26825721979648877998, 460233727565745799839, 15752977776622170172890, 283061660420599350271338",
+     "mono": true,
+     "url": "https://oeis.org/A121228"
+    },
+    {
+     "title": "Number of ordered ways to write n as x^2 + y^2 + z^2 + w^2 with x^4 + y^3*z a square, where x,y,z,w are nonnegative integers with z > 0.",
+     "description": "A272336 · Zhi-Wei Sun",
+     "extract": "1, 3, 2, 1, 4, 5, 1, 3, 5, 5, 5, 3, 4, 7, 3, 1, 10, 10, 4, 5, 8, 5, 1, 5, 6, 12, 7, 1, 10, 7, 1, 3, 11, 8, 6, 6, 4, 11, 2, 5, 15, 11, 4, 5, 12, 6, 2, 3, 8, 15, 8, 4, 13, 16, 2, 7, 11, 6, 10, 4, 11, 13, 4, 1, 15, 20, 5, 10, 15, 9, 1, 10, 10, 18, 11, 4, 15, 9, 1, 5",
+     "mono": true,
+     "url": "https://oeis.org/A272336"
+    },
+    {
+     "title": "Composite numbers m such that Sum_{i=1..k} (p_i/(p_i+1)) + Product_{i=1..k} (p_i/(p_i-1)) is an integer, where p_i are the k prime factors of m (with multiplicity).",
+     "description": "A230110 · Paolo P. Lava",
+     "extract": "8, 10, 30, 63, 64, 512, 588, 720, 800, 1320, 3960, 4096, 5184, 5760, 6400, 7200, 21600, 27720, 27900, 32768, 35280, 41472, 46080, 51200, 70840, 84672, 92400, 95040, 105600, 151200, 188160, 262144, 331776, 368640, 376320, 409600, 504000, 518400, 576000, 640000",
+     "mono": true,
+     "url": "https://oeis.org/A230110"
+    },
+    {
+     "title": "E.g.f. A(x) satisfies A(x) = exp(x^3 * (1+x)^2 * A(x)).",
+     "description": "A389787 · Seiichi Manyama",
+     "extract": "1, 0, 0, 6, 48, 120, 1080, 30240, 362880, 3144960, 63504000, 1596672000, 28041552000, 508540032000, 14108353459200, 399015038822400, 9887761787904000, 276606256582656000, 9380606786475724800, 315034453620452966400, 10382287674793402368000, 380907748942210473984000",
+     "mono": true,
+     "url": "https://oeis.org/A389787"
+    }
+   ],
+   "perPage": 3,
+   "id": "oeis",
+   "label": "OEIS",
+   "pickKey": "",
+   "date": "2027-01-02",
+   "generated": "2027-01-02T06:04:37.189Z"
+  },
+  "mathoverflow": {
+   "items": [
+    {
+     "title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
+     "description": "▲ 21 · 2 answers ✓ · order-theory",
+     "extract": "Suppose that $\\langle L,\\leq\\rangle$ is a countable linear order for which distinct initial segments are never isomorphic. Must it be a well order? Well orders, of course, do have that property, since the initial segments are characterized by their ordinal order type.",
+     "url": "https://mathoverflow.net/questions/519861/if-a-countable-linear-order-has-all-initial-segments-non-isomorphic-must-it-be",
+     "when": "2026-12-19"
+    },
+    {
+     "title": "Semantics of set theory",
+     "description": "▲ 16 · 3 answers ✓",
+     "extract": "This might be a bit of an odd question, but how do set theorists deal with something like ZFC from a semantics point of view, or is it something that most set theorists don't care about? Like, for instance, assume transitive models, i.e actual set-theoretic models; you can have many different models that are slightly different from the perspective of a stronger theory like ZFC+ or MK, so do set theorists omit that part entirely, or do they reason about \"arbitrary\" structures the same way an algebraist might reason about an arbitrary vector space, even though different vector spaces over different fields might have different properties in other regards? Is set theory studied in this sense? Like we think about arbitrary models and what would hold in all models the same way you might prove facts about all vector spaces, or is it purely conducted with some intended model in mind, most notably V (built from the empty set and upward) Some textbooks omit this entirely. Kunen, for instance, begins with ZFC as a purely syntactic system with some finitistic metatheory, but is this view prevailing among set theorists? Now, as I understand it, in practice it shouldn't really matter, or at least I think, since theorems of ZFC across all models of ZFC are exactly the same, but I guess I am more curious about what is happening under the hood.",
+     "url": "https://mathoverflow.net/questions/519972/semantics-of-set-theory",
+     "when": "2026-12-25"
+    },
+    {
+     "title": "Choiceless large cardinals and Woodin's Ultimate L",
+     "description": "▲ 12 · 0 answers · lo.logic, large-cardinals, axiom-of-choice",
+     "extract": "Is it consistent with choiceless large cardinals (Reinhardt, Berkeley, etc) that all OD reals are $Δ^2_1 \\text{-uB}$ in a countable ordinal, all sets of reals are uB, and HOD satisfies Woodin's $V = \\text{Ultimate-} L$ ? I expect that the answer is 'no' — and a 'yes' answer would kind-of-require solving the inner model problem for these cardinals — but I do not know if anyone has proved it. Large Cardinals Beyond Choice (Bagaria, Koellner, Woodin) suggests a dichotomy, with two likely (according to the authors) possibilities being order ($V = \\text{Ultimate-} L$, or at least $\\text{Ultimate-} L$ being \"close\" to $V$), and chaos (choiceless large cardinals or their HOD analogs, and failure of inner model theory). I personally lean towards a third possibility, namely that canonical inner model theory succeeds for choiceless large cardinals. I do not expect it to take the form of Woodin's $\\text{ultimate-} L$, but I have not seen a refutation. I also suspect being uB (universally Baire) restricts the permitted complexity as opposed to capturing all natural sets of reals, but one can argue both ways (see my FOM postings Natural and universally Baire sets of reals and Uniformization and Natural Sets of Reals). Recently, Alejandro Poveda proved that a supercompact cardinal + a proper class of Woodin cardinals contradicts Woodin's V = Ultimate-L (The failure of the Ultimate-L conjecture). That does not mean that inner model theory fails for supercompact cardinals. Instead, it could be that canonical models with choice go beyond Woodin's $\\text{Ultimate-} L$, which likely corresponds to reals going beyond $Δ^2_1 \\text{-uB}$ in a countable ordinal. And/or (I am leaning towards 'and'), it could be that supercompact cardinals are natively choiceless. What that would mean is that AC (the axiom of choice) would fail in canonical countable models with supercompact cardinals. One can add AC (under certain conditions) by adding a generic well-ordering, but doing so here would destroy some nice structural things, like (likely) the Ultrapower Axiom. Related to this are my questions Weak extender models for supercompactness without choice and Fine structure without choice.",
+     "url": "https://mathoverflow.net/questions/519970/choiceless-large-cardinals-and-woodins-ultimate-l",
+     "when": "2026-12-24"
+    },
+    {
+     "title": "Continuously \"moving\" injections in a concrete manner",
+     "description": "▲ 7 · 1 answer ✓ · descriptive-set-theory, borel-sets",
+     "extract": "TL;DR: if $E\\subseteq\\mathbb R^2$ is a Borel set and $f:E\\to \\mathbb R^2$ is a Borel injection, then can we always find a Borel map $\\Gamma:E\\times[0,1]\\to \\mathbb R^2$, continuous in time, such that $\\Gamma(x,0) = x$, $\\Gamma(x,1) = f(x)$, and $\\Gamma(\\cdot,t)$ is injective for every $t\\in (0,1)$? Moreover, if so, what is the minimum number of linear interpolations we need to use in order to achieve such a Borel $\\Gamma$ in general? Context: A long time ago, I was introduced to the following problem by Thomas Lam: if $E\\subseteq \\mathbb R^2$ is a set and $f:E\\to \\mathbb R^2$ is injective, then we can always find a map $\\Gamma: E\\times [0,1]\\to \\mathbb R^2$ such that $\\Gamma(x,0) = x$, $\\Gamma(x,1) = f(x)$, $\\Gamma(x,\\cdot)$ is continuous for each $x\\in E$, and $\\Gamma(\\cdot,t)$ is injective for every $t\\in (0,1)$. In some sense, $\\Gamma$ \"moves\" the points of $E$ to their corresponding points of $f(E)$ continuously without any crossings, and so I'll say that $\\Gamma$ is a \"continuous motion through injections\" from the inclusion map $\\Gamma(\\cdot,0) = \\iota_E:E\\to \\mathbb R^2$ to $f$. (I'm intentionally not calling it a \"homotopy\" because that usually implies some joint continuity, and here we are explicitly not assuming continuity of $\\Gamma$ in $x$.) There are a few constructions, some more concrete than others. A particularly nice one is as follows, by transfinite induction. We will cook up a map $v:E\\to S^1\\subseteq\\mathbb R^2$ such that the Bézier curve $$\\Gamma(x,t) = (1-t)^2x+2t(1-t)v(x)+t^2 f(x) = (1-t)((1-t)x+tv(x))+t((1-t)v(x)+t f(x))$$ does what we want, and we'll do it by transfinite induction. Well-order $E = \\{x_\\alpha: \\alpha<|E|\\}$, fix $\\alpha < |E|$, and suppose $v(x_\\beta)$ has been specified for all $\\beta < \\alpha$. Then, for $t\\in (0,1)$, we'll have $\\Gamma(x_\\alpha,t) = \\Gamma(x_\\beta,t)$ iff $$2t(1-t)v(x_\\alpha) = 2t(1-t)v(x_\\beta) + (1-t)^2(x_\\beta-x_\\alpha) + t^2(f(x_\\beta)-f(x_\\alpha)),$$ so we'll need to choose $v(x_\\alpha)$ so that this doesn't happen. $v$ should map into $S^1$, so taking squared norms on both sides yields $$4t^2(1-t)^2 = p(t)$$ where $p$ is a polynomial in $t$ of degree at most $4$. This can't hold identically, since $p(0) = x_\\beta-x_\\alpha \\neq 0$ for every $\\beta < \\alpha$, so there are at most four problematic $t\\in (0,1)$ where we could fail. Each of those collision times then determines exactly one problematic direction $v(x_\\alpha)$, so there are at most $4|\\alpha| < |S^1|$ problematic directions to choose from at stage $\\alpha$. In particular, we may always choose $v(x_\\alpha)$ such that the partially-defined $\\Gamma$ does what we want on $\\{x_\\beta: \\beta \\leq \\alpha\\}.$ By transfinite induction, we have our desired map $\\Gamma$. This $\\Gamma$ is nice in some ways and nasty in others. On one hand, we only use two linear interpolations here, so it's pretty simple in time; all the work goes into cooking up this map $v: E\\to S^1$. On the other, the map $v$, being constructed by transfinite induction, has no hope of being measurable, for example. So we ask the following: if $E\\subseteq\\mathbb R^2$ is a Borel set and $f:E\\to \\mathbb R^2$ is a Borel injection, then can we always find a Borel map $\\Gamma:E\\times[0,1]\\to \\mathbb R^2$, continuous in time, such that $\\Gamma(x,0) = x$, $\\Gamma(x,1) = f(x)$, and $\\Gamma(\\cdot,t)$ is injective for every $t\\in (0,1)$? If so, what is the minimum number of linear interpolations required to construct such a $\\Gamma$ in general? For instance, can the Bézier curve construction be done in a Borel way, using a Borel map $v: E\\to \\mathbb R^2$ instead of our transfinite-induction-constructed $v: E\\to S^1$? That would give us a minimum of $2$. My friend Edward H pointed out to me that there is an explicit (Borel) construction with $6$ linear interpolations, doing some funny business with Cantor sets. I'll let him explain that one, since this post is getting a bit long.",
+     "url": "https://mathoverflow.net/questions/521107/continuously-moving-injections-in-a-concrete-manner",
+     "when": "2026-12-30"
+    },
+    {
+     "title": "Subcovers of $\\omega$-covers of $\\aleph_1$ with the order topology",
+     "description": "▲ 6 · 2 answers ✓ · lo.logic, gn.general-topology, covering",
+     "extract": "If $(X,\\tau)$ is a topological space, then an open cover is a set ${\\cal U}\\subseteq \\tau$ such that $\\bigcup {\\cal U} = X$ and $X\\notin {\\cal U}$. We call ${\\cal U}$ an $\\omega$-cover if every finite subset of $X$ is a subset of some member $U\\in {\\cal U}$. For $x\\in X$ and an open cover ${\\cal U}$, we let the star of ${\\cal U}$ with respect to $x$ be defined by $${\\cal U}_x = \\{U\\in {\\cal U}: x\\in U\\}.$$ An open cover ${\\cal U}$ is said to be a $t$-cover if for all $x,y\\in X$ we have that at least one of ${\\cal U}_x \\setminus {\\cal U}_y$ and ${\\cal U}_y \\setminus {\\cal U}_x$ is finite. Let the first uncountable cardinal $\\aleph_1$ be endowed with the order topology $\\tau_o(\\aleph_1)$. Question. If ${\\cal U}$ is an (open) $\\omega$-cover of $(\\aleph_1, \\tau_o(\\aleph_1))$, is there always an open $t$-cover ${\\cal T}$ of $\\aleph_1$ with ${\\cal T}\\subseteq \\,{\\cal U}\\,$ ?",
+     "url": "https://mathoverflow.net/questions/519905/subcovers-of-omega-covers-of-aleph-1-with-the-order-topology",
+     "when": "2026-12-21"
+    },
+    {
+     "title": "Can there be an internal elementary embedding that sends some cardinal $\\kappa$ to $2^\\kappa$?",
+     "description": "▲ 4 · 0 answers · lo.logic, large-cardinals, axiom-of-choice",
+     "extract": "This question is related to a prior one titled Can we have an external automorphism that sends the cardinality of a set to the cardinality of its powerset?. What happens if we weaken $j$ from an automorphism to an elementary embedding, and in return allow its use in Separation and Replacement/Collection? Work in first-order logic with equality, membership $\\in$, and a primitive unary function symbol $j$. Cardinals are defined after Scott. Axioms ZF, with Separation and Replacement for all formulas of the language, including those that mention $j$. Elementarity. For each formula $\\varphi(x_1,\\dots,x_n)$ in which $j$ does not occur: $$\\forall x_1 \\cdots \\forall x_n \\, [\\varphi(x_1,\\dots,x_n) \\leftrightarrow \\varphi(j(x_1),\\dots,j(x_n))]$$ Power shift. There is a cardinal $\\kappa$ such that $$j(\\kappa) = 2^\\kappa$$ Question: Is this theory consistent relative to ZF with some known choiceless large cardinal, such as a Reinhardt or a Rank Berkeley, etc.. Remark. Such a $\\kappa$ cannot be the cardinality of a well-orderable set, nor of any set in $V_\\lambda$, where $\\lambda$ is the supremum of the critical sequence of $j$.",
+     "url": "https://mathoverflow.net/questions/520002/can-there-be-an-internal-elementary-embedding-that-sends-some-cardinal-kappa",
+     "when": "2026-12-26"
+    },
+    {
+     "title": "Consistency strength of bounded Zermelo set theory with a Scott-cardinal shifting automorphism?",
+     "description": "▲ 3 · 0 answers · lo.logic, automorphisms, new-foundations",
+     "extract": "To the language of $\\sf ZF$, add a total unary function symbol $j$, have all axioms of $\\sf M_R$ written in $\\sf FoL(\\in,=)$, then add the following axioms: Bijectivity: $\\forall y \\exists! x: j(x)=y$ Isomorphism: $ x \\in y \\iff j(x) \\in j(y)$ Shift: $\\exists \\kappa: \\operatorname {Sc}(\\kappa) \\land j(\\kappa) = 2^\\kappa$ , where \"$\\operatorname {Sc}$\" means is a Scott cardinal. Here $2^\\kappa$ denotes the Scott cardinal of the powerset of a representative of $\\kappa$, with this operation defined in the pure membership language. $\\sf M_R$ is the set theory written in $\\sf FoL(\\in,=)$, whose axioms are: Extensionality Pairing Power Set Bounded (($\\Delta_0$)) Separation Ranks $(\\forall x \\exists \\alpha: x \\in V_\\alpha)$ There is a proof of: $\\sf Con(M_R+$$j)$ $\\sf \\to Con(NF)$ How this theory compares with $\\sf Z_R$ (i.e. Zermelo + Ranks), as regards consistency strength?",
+     "url": "https://mathoverflow.net/questions/519860/consistency-strength-of-bounded-zermelo-set-theory-with-a-scott-cardinal-shiftin",
+     "when": "2026-12-19"
+    },
+    {
+     "title": "What other large cardinals would be lost because of inconsistency of Berkeley cardinals with ZF?",
+     "description": "▲ 2 · 0 answers · lo.logic, large-cardinals",
+     "extract": "It appears that existence of Berkeley cardinals is proven to be inconsistent with $\\sf ZF$. There is a Lean kernel verified, heavily audited LLM proof of that result. So, if this is true, which most likely it is, then does that affect any of the Reinhardt cardinal versions, like the Super-Reinhardt, and Totally-Reinhardt cardinals. I know that a Rank Berkeley which is weaker than Reinhardt cardinals, is spared as of today.",
+     "url": "https://mathoverflow.net/questions/521028/what-other-large-cardinals-would-be-lost-because-of-inconsistency-of-berkeley-ca",
+     "when": "2026-12-27"
+    }
+   ],
+   "perPage": 5,
+   "window": 14,
+   "daily": false,
+   "id": "mathoverflow",
+   "label": "MathOverflow",
+   "pickKey": "",
+   "date": "2027-01-02",
+   "generated": "2027-01-02T19:27:28.619Z",
+   "math": true
+  },
+  "arxiv": {
+   "items": [
+    {
+     "title": "Strings First, then Arithmetic Can Make Incompleteness Much Easier",
+     "description": "Antti Valmari · 2027-01-01",
+     "extract": "We prove three versions of Gödel's first incompleteness theorem, including Rosser's variant, in a technically much simpler way than in standard proofs. We establish them first for character strings and then as corollaries for natural numbers. The diagonal lemma becomes almost trivial. The most complicated result needed from number theory is that every divisor of a prime power is a prime power. The only major ingredient left to be proved elsewhere is that Turing machines can compute any partial function whose computation can be described precisely in words. Along the way, we present a remarkably simple proof of a version of Tarski's undefinability theorem for character strings.",
+     "url": "https://arxiv.org/abs/2612.49278",
+     "when": "2027-01-01"
+    },
+    {
+     "title": "True Second-order Arithmetic in the Real-Algebraic Structure of Models of Intuitionistic Elementary Analysis (version 2)",
+     "description": "Miklós Erdélyi-Szabó · 2027-01-01",
+     "extract": "We show that true second-order arithmetic is interpretable over the real-algebraic structure of models of intuitionistic analysis built upon a certain class of complete Heyting algebras.",
+     "url": "https://arxiv.org/abs/2612.49287",
+     "when": "2027-01-01"
+    },
+    {
+     "title": "Algebraic Criteria for Pseudofiniteness and Saturated Pseudofinite Abelian Groups",
+     "description": "Fazyl Zhebey, Markhabatov Nurlan · 2027-01-01",
+     "extract": "We study two questions about an infinite abelian group $A$: when is $A$ pseudofinite, and when is $A$ \\emph{isomorphic}, not merely elementarily equivalent, to a nonprincipal ultraproduct of finite abelian groups indexed by $\\mathbb{N}$. For the first question we prove that $A$ is pseudofinite if and only if, for every prime $p$ and every $k\\ge 0$, multiplication by $p$ on $p^kA$ has kernel and cokernel that are both infinite or both finite of the same order. Equivalent forms use integer matrices acting on pp-definable subgroups, or the Ulm invariants of $A$ and the dimensions of $A/(tA+pA)$ and $Div(A)[p]$. All these criteria are stated directly in terms of $A$; the proofs use Szmielew's classification and explicit finite abelian groups built from $\\lambda$--$L$ tables. For the second question we show that $A$ is such an ultraproduct if and only if $A$ is algebraically compact, its Ulm invariants and its $p$-adic and Prüfer multiplicities lie in $\\mathbb{N}_0\\cup\\{\\mathfrak{c}\\}$, the four invariants $b_p,c_p,s_p,q_p$ coincide for every $p$, and the torsion-free rank of the divisible part of $A$ is $0$ or $\\mathfrak{c}$ according as $A$ has bounded or unbounded exponent. These groups are exactly the saturated pseudofinite abelian groups of cardinality continuum (in ZFC); each complete pseudofinite theory of abelian groups has exactly one such model up to isomorphism, and one explicit sequence of finite factors can be used for all nonprincipal ultrafilters on $\\mathbb{N}$. We compute the U-rank of pseudofinite abelian groups with finitely many infinite layers. We prove a recent conjecture on classes of finite $p$-width and obtain a general characterization of $N$-dimensional asymptotic classes of finite abelian groups. Our criterion uses the rows of the $L$-tables. We also show that an infinite abelian group is MS-measurable if and only if it is pseudofinite and superstable.",
+     "url": "https://arxiv.org/abs/2612.49357",
+     "when": "2027-01-01"
+    },
+    {
+     "title": "Strong Borel Asymptotic Dimension and Commuting Function Graphs",
+     "description": "Su Gao, Xiangxi Hu, Jie Zou · 2027-01-01",
+     "extract": "In this paper we study the strong Borel asymptotic dimension and some related notions. The strong Borel asymptotic dimension is a natural generalization of Borel asymptotic dimension, which was originally introduced to study hyperfiniteness and combinatorial properties of locally finite Borel graphs. In this paper we consider locally countable Borel graphs. We first establish some equivalent characterizations of finite strong Borel asymptotic dimension in the context of Borel extended metric spaces with countable finite-distance equivalence relations. Then we obtain further characterizations in the context of graphs generated by commuting countable-to-one Borel functions. We also characterize the finiteness of a related notion, the Borel asymptotic separation index, for commuting function graphs. These characterizations give many sufficient conditions for the relevant equivalence relations to be hyperfinite; in both contexts we prove some more sufficient conditions for hyperfiniteness which do not involve strong Borel asymptotic dimension.",
+     "url": "https://arxiv.org/abs/2612.49509",
+     "when": "2027-01-01"
+    },
+    {
+     "title": "Kolmogorov complexity of prime ratios and the prime number theorem",
+     "description": "Liang Yu · 2027-01-01",
+     "extract": "We prove the prime number theorem by studying limits of rescaled Liouville averages. For each oracle we choose ratios of primes that converge to a multiplicative period whose fractional part is Martin-Löf random relative to that oracle. Two such periods have incommensurable logarithms if the second is chosen relative to the first. This forces the limiting average to vanish. We also study the prefixes of $q/p-1$ for primes $p<q$ in $[2^j,2^{j+1})$. Let $p$ be the least prime in the interval and let $(h_j)$ be a nondecreasing sequence of nonnegative integers. If $\\sum_j 2^{-h_j}/j$ diverges, then for every oracle there are infinitely many $j$ admitting a $q$ with bounded deficiency through $j+h_j$ bits relative to that oracle. If the series converges, one oracle rules out every fixed deficiency bound. When both primes vary, an arbitrarily large proportion of pairs have bounded deficiency through $(2-\\eps)j$ bits for each fixed $0<\\eps<1$.",
+     "url": "https://arxiv.org/abs/2612.50320",
+     "when": "2027-01-01"
+    },
+    {
+     "title": "On the complexity of finite-fold and singlefold Diophantine representations of exponentiation",
+     "description": "Domenico Cantone, Eugenio G. Omodeo · 2027-01-01",
+     "extract": "We construct two systems of polynomial equations over the natural numbers representing exponentiation $c=b^n$ with variable base $b\\geqslant2$: the first is finite-fold, with five equations in eleven auxiliary unknowns, and the second singlefold, with six equations in twelve. Both have maximum total degree five, including the parameters. Combined with Matiyasevich's singlefold exponential Diophantine representation theorem, the second yields a new proof that every listable set admits a singlefold Diophantine representation. We compare two Lucas terms of the same index with parameters $2+bu$ and $2+u$, where $u=2^{16}(c+n+1)$. A corrected comparison tests the proposed power and bounds the admissible indices of multiples of $(4,5)$ on $y^2=x^3-15x+21$. An identity involving three consecutive numerators of their abscissae lets us select a unique index using only two reduced abscissae. We count the witnesses of the first system to within one without evaluating the Lucas terms, give sufficient conditions for an exact count, and determine the asymptotic growth of their number. We also give two growth conditions under which a Diophantine relation yields a representation of exponentiation, with an explicit bijection from admissible witnesses of that relation to witnesses of exponentiation, and conditions under which elliptic curves yield such relations.",
+     "url": "https://arxiv.org/abs/2612.50358",
+     "when": "2027-01-01"
+    },
+    {
+     "title": "Characterizing finitely generated algebras by a first-order sentence",
+     "description": "Philip Dittmann, Arno Fehm, Aaron Iden · 2027-01-01",
+     "extract": "Extending work of Aschenbrenner, Khélif, Naziazeno and Scanlon for finitely generated rings, we show that for many rings $A$, every finitely generated $A$-algebra is characterized up to isomorphism within the class of such algebras by a single first-order sentence in the language of rings with constants from $A$. We prove this by first showing that for any finitely presented extension $A\\subseteq B$ of infinite integral domains with transcendental fraction field extension $L/K$, the pair $(B,A)$ is bi-interpretable with $A$ together with a structure encoding the finite subsets of $K$.",
+     "url": "https://arxiv.org/abs/2612.50362",
+     "when": "2027-01-01"
+    },
+    {
+     "title": "One Incorrect Guess: Hat-Guessing Games on Arbitrary Linear Orders",
+     "description": "Dániel Hegedűs · 2027-01-01 · cross-list from math.CO",
+     "extract": "A prisoner stands at each point of a nonempty linearly ordered set. Each prisoner sees the hats to the right and hears the guesses to the left. Even on $[0,1]$, a fixed strategy can admit several compatible guess sequences for the same hats. We prove that, for any set of at least two colours, the prisoners can choose their rules so that every hat assignment admits a unique compatible guess sequence and at most one guess is incorrect. This settles a conjecture of Hegedűs and Kovács for subsets of the real line. If there is a first prisoner, every strategy attaining this bound makes all later prisoners guess correctly. If there is no first prisoner, we can arrange that exactly one guess is incorrect on every assignment and that its possible positions form any prescribed coinitial set. The main ingredient is a linear extension of finite summation whose values on the initial segments of a sequence determine the sequence.",
+     "url": "https://arxiv.org/abs/2612.49686",
+     "when": "2027-01-01"
+    },
+    {
+     "title": "Ten existential witnesses for the integers in the rationals",
+     "description": "Mihai Prunescu, Radu Negulescu · 2027-01-01 · cross-list from math.NT",
+     "extract": "We specify an integer polynomial with one free variable and ten existentially quantified rational variables whose projection is $\\{0,1,2,\\ldots\\}$. Substituting the square of the free variable gives a definition of $\\mathbb Z$ in $\\mathbb Q$ with the same ten witnesses. The recent rational $abc$ theorem gives a quantitative height estimate for a sum of twelfth powers. The truncated Vojta inequality applied to a marked surface and to finitely many lines supplies the second height estimate. In a specialization of Sun's elliptic comparison, each of twelve marks tests the same integer. Thus every prime at which the comparison succeeds divides a single numerator unless the comparison is exact. We give a finite prescription for the coefficients, including the treatment of the identity point and of repeated algebraic roots.",
+     "url": "https://arxiv.org/abs/2612.50279",
+     "when": "2027-01-01"
+    },
+    {
+     "title": "Convex models and quantitative structures of approximate groups",
+     "description": "Yifan Jing, Chieu-Minh Tran · 2027-01-01 · cross-list from math.GR",
+     "extract": "We announce a convex model theorem for approximate groups and sketch the proofs. Suppose $A$ is a $K$-approximate group and admits a finitely additive invariant measure. We show that for every accuracy $\\theta$, there are a symmetric $K^C$-approximate group $A'$ which is a subset of $A^C$ and an approximate homomorphism with error $\\theta$, \\[ \\varphi:A'\\to \\mathscr{K}\\ltimes\\mathbb R^n,\\qquad n\\le\\log_2K, \\] where $\\mathscr K$ is a compact connected Lie group which acts on $\\mathbb R^n$ by rotations, and a tube $\\mathscr T$ in $\\mathscr K$ with a convex cross section, such that the image of $A'$ is the product of $\\mathscr T$ and the unit ball of $\\mathbb R^n$. For fixed $\\theta$, a quasipolynomial number of translates of $A'$ covers $A$. The bound $\\log_2K$ is sharp. In particular, this applies to finite approximate groups and to approximate identity neighborhoods in all unimodular locally compact groups. As applications, we obtain a uniform structure theorem for finite approximate groups and for open and precompact approximate groups, with the sharp rank and quasipolynomial bounds.",
+     "url": "https://arxiv.org/abs/2612.50744",
+     "when": "2027-01-01"
+    }
+   ],
+   "perPage": 5,
+   "daily": false,
+   "listed": "2027-01-02T03:25:09.302Z",
+   "id": "arxiv",
+   "label": "arXiv",
+   "pickKey": "",
+   "date": "2027-01-02",
+   "generated": "2027-01-02T19:27:28.801Z",
+   "math": true
+  }
+ }
+}

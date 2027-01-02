@@ -1,0 +1,125 @@
+{
+ "generated": "2027-01-02T06:04:43.433Z",
+ "date": "2027-01-02",
+ "interests": [
+  {
+   "id": "modern",
+   "label": "Modern art",
+   "movements": [
+    "Q38166"
+   ],
+   "weight": 3,
+   "viaCreator": true
+  },
+  {
+   "id": "implandscape",
+   "label": "Impressionist landscapes",
+   "movements": [
+    "Q40415"
+   ],
+   "genres": [
+    "Q191163"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "abex",
+   "label": "Abstract Expressionism",
+   "movements": [
+    "Q177725"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "surrealism",
+   "label": "Surrealism",
+   "movements": [
+    "Q39427"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "ukiyoe",
+   "label": "Ukiyo-e",
+   "genres": [
+    "Q185905"
+   ],
+   "classes": [
+    "Q3305213",
+    "Q11060274",
+    "Q28913685",
+    "Q18219090",
+    "Q19960510"
+   ]
+  },
+  {
+   "id": "popart",
+   "label": "Pop Art",
+   "movements": [
+    "Q134147"
+   ],
+   "viaCreator": true
+  },
+  {
+   "id": "contemporary",
+   "label": "Contemporary",
+   "movements": [
+    "Q186030"
+   ],
+   "from": 1960,
+   "viaCreator": true
+  },
+  {
+   "id": "sculpture",
+   "label": "Sculpture",
+   "classes": [
+    "Q860861"
+   ],
+   "from": 1900
+  }
+ ],
+ "interestId": "sculpture",
+ "interestLabel": "Sculpture",
+ "picked": false,
+ "pickKey": "",
+ "recent": [
+  "Q5477689",
+  "Q673984",
+  "Q673984",
+  "Q6416932",
+  "Q6416932",
+  "Q17021663",
+  "Q17021663",
+  "Q3492138",
+  "Q3492138",
+  "Q4802886",
+  "Q4802886",
+  "Q17003575",
+  "Q17003575",
+  "Q1589802",
+  "Q1589802",
+  "Q36366565",
+  "Q36366565",
+  "Q97190375",
+  "Q97190375",
+  "Q8027104"
+ ],
+ "artwork": {
+  "wikidata": "Q8027104",
+  "title": "Wisconsin (statue)",
+  "description": "Monument on the Wisconsin Capitol",
+  "extract": "Wisconsin is a statue on top of the Wisconsin Capitol Building created by Daniel Chester French. The statue is the highest point in Madison, on top of the tallest building in Madison.",
+  "url": "https://en.wikipedia.org/wiki/Wisconsin_(statue)",
+  "year": 1920,
+  "location": "Wisconsin State Capitol",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Wisconsin.jpg?width=1100",
+  "imageLarge": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Wisconsin.jpg?width=1800"
+ },
+ "artist": {
+  "name": "Daniel Chester French",
+  "wikidata": "Q720910",
+  "description": "American sculptor (1850–1931)",
+  "extract": "Daniel Chester French was an American sculptor in the late 19th and early 20th centuries. His works include The Minute Man, an 1874 statue in Concord, Massachusetts, and his 1920 monumental statue of Abraham Lincoln at the Lincoln Memorial in Washington, D.C.",
+  "url": "https://en.wikipedia.org/wiki/Daniel_Chester_French"
+ }
+}
