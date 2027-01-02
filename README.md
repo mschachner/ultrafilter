@@ -105,9 +105,12 @@ published after the earlier run.
   `wikipedia.topics` maps an interest area to one or more
   [articletopic values](https://www.mediawiki.org/wiki/Help:CirrusSearch#articletopic);
   add or reweight areas there. The die re-rolls the three side picks live.
-- **nLab.** The nLab has no random page and no API, but it does list every
-  page name at `/nlab/all_pages`. The build shuffles that list with a seed
-  fixed by the date, fetches pages in that order, and keeps the ones with a
+- **nLab.** ncatlab.org refuses requests from GitHub's runners (HTTP 403), so
+  the build reads the nLab's own mirror,
+  [ncatlab/nlab-content-html](https://github.com/ncatlab/nlab-content-html),
+  which can run some days behind the site. It collects every page name with a
+  partial git clone, shuffles them with a seed fixed by the date, fetches
+  pages in that order, and keeps the ones with a
   real *Idea* section (falling back to *Definition*), skipping people,
   reference, and meta pages. Formulas come through as their TeX, rendered
   down to Unicode where it's just Greek letters and common symbols.
