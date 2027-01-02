@@ -1,39 +1,72 @@
 /**
  * nLab tab: a handful of random nLab entries with their "Idea" sections.
  *
- * The nLab has no random-page endpoint and no API, but it does publish the
- * full list of page names at /nlab/all_pages (one long HTML page). The build
- * draws candidates from that list, shuffled with a seed fixed by the date so
- * the same day's rebuilds agree even before anything is published, then
- * fetches each page and keeps the ones that have a real Idea section and
- * aren't people, reference, or meta pages. ncatlab.org sends no CORS headers,
- * so the page can't re-roll against it: the build fetches a pool of several
- * entries and the die on the page draws from that pool instead.
+ * ncatlab.org answers 403 to GitHub Actions runners (since 2026-12-31), so
+ * the build never contacts it. It reads the nLab's own file mirror,
+ * github.com/ncatlab/nlab-content-html, which holds one directory per page:
+ * `name` is the page's name and `content.html` the page as the site renders
+ * it. Directories are numbered, not named, so the build first collects every
+ * `name` with a partial git clone (the names alone, a few MB), then reads the
+ * pages it wants from raw.githubusercontent.com. Links still go to the nLab.
+ *
+ * Candidates are shuffled with a seed fixed by the date, so the same day's
+ * rebuilds agree even before anything is published; the build keeps the ones
+ * that have a real Idea section and aren't people, reference, or meta pages.
+ * The die on the page draws from the pool fetched here.
  *
  * `resolve(url)` turns a page URL the morning task picked into the same
  * item shape, through the same extractor; `candidates(n)` lists page names
  * for the task to choose from.
  */
 
+import { execFile } from "node:child_process";
+import { mkdtemp, readdir, readFile, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { promisify } from "node:util";
 import { fetchText, htmlToText, shuffled, firstSentence } from "../../lib.mjs";
 
 const BASE = "https://ncatlab.org";
-const UA = "UltrafilterBuild/1.0 (https://github.com/mschachner/ultrafilter)";
+const MIRROR = "ncatlab/nlab-content-html";
+const RAW = `https://raw.githubusercontent.com/${MIRROR}/HEAD/`;
+
+const run = promisify(execFile);
+const pageUrl = name => `${BASE}/nlab/show/${encodeURIComponent(name).replace(/%20/g, "+")}`;
 
 // Page-name patterns that are never articles.
 const SKIP_NAME = /( > history| > (comments|discussion)|^Sandbox|^HomePage$|^Home Page$|^nlab\b|\bSandbox\b|^Reference$|^Latest changes|^\d{4}$)/i;
 const SKIP_CATEGORY = /^(people|reference|meta|redirect|empty|nlab|svg|maths and physics|joke)$/i;
 
-async function allPages() {
-  const html = await fetchText(`${BASE}/nlab/all_pages`, { "User-Agent": UA });
-  const names = [];
-  for (const m of html.matchAll(/href="\/nlab\/show\/([^"]+)"/g)) {
-    let name;
-    try { name = decodeURIComponent(m[1].replace(/\+/g, " ")); } catch { continue; }
-    if (SKIP_NAME.test(name)) continue;
-    names.push(name);
+/** Every page in the mirror, as a Map from its name to its directory. */
+async function readMirror() {
+  const dir = await mkdtemp(join(tmpdir(), "nlab-"));
+  const git = (...args) => run("git", args, {
+    timeout: 120000, env: { ...process.env, GIT_TERMINAL_PROMPT: "0" },
+  });
+  try {
+    await git("clone", "-q", "--depth", "1", "--filter=blob:none", "--no-checkout",
+      `https://github.com/${MIRROR}.git`, dir);
+    await git("-C", dir, "sparse-checkout", "set", "--no-cone", "/pages/**/name");
+    await git("-C", dir, "checkout", "-q", "HEAD");
+    const paths = (await readdir(join(dir, "pages"), { recursive: true }))
+      .filter(p => p.endsWith("/name"));
+    const pages = new Map();
+    for (const p of paths) {
+      const name = (await readFile(join(dir, "pages", p), "utf8")).trim();
+      if (name) pages.set(name, `pages/${dirname(p)}`);
+    }
+    return pages;
+  } finally {
+    await rm(dir, { recursive: true, force: true });
   }
-  return [...new Set(names)];
+}
+
+// One clone serves both the draw and the morning task's lead.
+let mirror;
+const mirrorPages = () => (mirror ??= readMirror());
+
+async function allPages() {
+  return [...(await mirrorPages()).keys()].filter(name => !SKIP_NAME.test(name));
 }
 
 /** The Idea section (falling back to Definition) as text, or null. Its
@@ -66,8 +99,9 @@ function ideaText(page) {
 }
 
 async function entry(name) {
-  const url = `${BASE}/nlab/show/${encodeURIComponent(name).replace(/%20/g, "+")}`;
-  const html = await fetchText(url, { "User-Agent": UA });
+  const path = (await mirrorPages()).get(name);
+  if (!path) throw new Error(`"${name}" isn't a page name in the nLab mirror`);
+  const html = await fetchText(`${RAW}${path}/content.html`);
   const cat = html.match(/class="property">category:\s*(?:<a[^>]*>)?\s*([^<]+)/);
   if (cat && cat[1].split(/,\s*/).some(c => SKIP_CATEGORY.test(c.trim()))) return null;
   if (/This page is a redirect/i.test(html)) return null;
@@ -75,7 +109,7 @@ async function entry(name) {
   if (!extract || extract.length < 80) return null;
   const titleMatch = html.match(/<title>\s*([\s\S]*?)\s+in nLab\s*<\/title>/);
   const title = htmlToText(titleMatch ? titleMatch[1] : name);
-  return { title, description: firstSentence(extract), extract, url };
+  return { title, description: firstSentence(extract), extract, url: pageUrl(name) };
 }
 
 /** The page name an nLab URL points at, or null. */
@@ -101,14 +135,14 @@ export async function candidates(n, seed) {
   const names = await allPages();
   return shuffled(names, seed).slice(0, n).map(name => ({
     title: name,
-    url: `${BASE}/nlab/show/${encodeURIComponent(name).replace(/%20/g, "+")}`,
+    url: pageUrl(name),
   }));
 }
 
 export async function build(cfg, { today }) {
   const want = cfg.poolSize ?? 12;
   const names = await allPages();
-  if (names.length < 100) throw new Error(`all_pages listed only ${names.length} names`);
+  if (names.length < 100) throw new Error(`mirror listed only ${names.length} names`);
   const order = shuffled(names, `nlab:${today.key}`);
   const items = [];
   let tried = 0;
